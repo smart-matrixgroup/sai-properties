@@ -206,7 +206,7 @@ export default function Contact() {
                 Portfolio
               </a>
               {" "}
-              <a className="act" href="#" id="saveContact">
+              <a className="act" href="assets/K-Vaikunthan-SAI-Properties.vcf" download="" id="saveContact">
                 <svg>
                   <use href="#i-user" />
                 </svg>

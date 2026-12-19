@@ -46,7 +46,7 @@ export default function Florence() {
                 <img src="assets/img/florence-1.webp" alt="Azizi Florence standalone villa on a tree-lined street" loading="lazy" className="is-on" />
                 <img src="assets/img/fl-v-c.webp" alt="" aria-hidden="true" loading="lazy" />
                 <img src="assets/img/fl-v-b.webp" alt="" aria-hidden="true" loading="lazy" />
-                <img src="assets/img/fl-v-a.webp" alt="" aria-hidden="true" loading="lazy" />
+                <img src="assets/img/fl-v-a.webp" alt="Azizi Florence villa" aria-hidden="true" loading="lazy" />
                 <span>Villas</span>
               </button>
               {" "}
@@ -435,13 +435,13 @@ export default function Florence() {
                   <img src="assets/img/partners/srk-lagoon.webp" alt="" loading="lazy" />
                 </button>
                 <button type="button" aria-pressed="false" aria-label="Show living room" data-alt="Bright living room with blue armchairs and a sea view" data-cap="Living room">
-                  <img src="assets/img/partners/srk-living.webp" alt="" loading="lazy" />
+                  <img src="assets/img/partners/srk-living.webp" alt="Living room at Shahrukhz Residences" loading="lazy" />
                 </button>
                 <button type="button" aria-pressed="false" aria-label="Show bedroom suite" data-alt="Bedroom suite with open wardrobes and a sea view" data-cap="Bedroom suite">
-                  <img src="assets/img/partners/srk-suite.webp" alt="" loading="lazy" />
+                  <img src="assets/img/partners/srk-suite.webp" alt="Bedroom suite at Shahrukhz Residences" loading="lazy" />
                 </button>
                 <button type="button" aria-pressed="false" aria-label="Show king's club deck" data-alt="Rooftop club lounge overlooking the sea at sunset" data-cap="King's Club deck">
-                  <img src="assets/img/partners/srk-club.webp" alt="" loading="lazy" />
+                  <img src="assets/img/partners/srk-club.webp" alt="Rooftop club at Shahrukhz Residences" loading="lazy" />
                 </button>
               </div>
             </div>
@@ -551,16 +551,16 @@ export default function Florence() {
                   <img src="assets/img/partners/v1ter-pool.webp" alt="" loading="lazy" />
                 </button>
                 <button type="button" aria-pressed="false" aria-label="Show pool deck from above" data-alt="View down onto the landscaped pool deck" data-cap="Pool deck from above">
-                  <img src="assets/img/partners/v1ter-aerial.webp" alt="" loading="lazy" />
+                  <img src="assets/img/partners/v1ter-aerial.webp" alt="Aerial view of V1TER in Jumeirah Village Circle" loading="lazy" />
                 </button>
                 <button type="button" aria-pressed="false" aria-label="Show garden seating" data-alt="Shaded garden seating under a white pergola" data-cap="Garden seating">
-                  <img src="assets/img/partners/v1ter-garden.webp" alt="" loading="lazy" />
+                  <img src="assets/img/partners/v1ter-garden.webp" alt="Garden at V1TER" loading="lazy" />
                 </button>
                 <button type="button" aria-pressed="false" aria-label="Show lobby" data-alt="Lobby with stone walls and green armchairs" data-cap="Lobby">
-                  <img src="assets/img/partners/v1ter-lobby.webp" alt="" loading="lazy" />
+                  <img src="assets/img/partners/v1ter-lobby.webp" alt="Lobby at V1TER" loading="lazy" />
                 </button>
                 <button type="button" aria-pressed="false" aria-label="Show shared lounge" data-alt="Shared lounge with blue sofas and work tables" data-cap="Shared lounge">
-                  <img src="assets/img/partners/v1ter-lounge.webp" alt="" loading="lazy" />
+                  <img src="assets/img/partners/v1ter-lounge.webp" alt="Lounge at V1TER" loading="lazy" />
                 </button>
               </div>
             </div>

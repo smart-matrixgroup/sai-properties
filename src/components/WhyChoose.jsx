@@ -86,7 +86,7 @@ export default function WhyChoose() {
             <div className="gw gw--a">
               <b>10+</b>
               <span>
-                years in UAE
+                {"years in UAE "}
                 <br />
                 real estate
               </span>

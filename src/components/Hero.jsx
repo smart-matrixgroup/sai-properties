@@ -9,7 +9,10 @@ export default function Hero() {
         </div>
         {" "}
         <div className="scene" data-level="24" data-name="Private Villas">
-          <img src="assets/img/hero-villas.webp" alt="Modern two-storey villa with glass walls and an infinity pool at blue hour" decoding="async" width="1672" height="941" />
+          <picture>
+            <source media="(max-aspect-ratio: 3/4)" srcSet="assets/img/hero-villas-p.webp" />
+            <img src="assets/img/hero-villas.webp" alt="Modern two-storey villa with glass walls and an infinity pool at blue hour" decoding="async" width="1672" height="941" />
+          </picture>
           {" "}
           <span className="hot" style={{ "--x": "52%", "--y": "70%" }}>
             <i />
@@ -23,7 +26,10 @@ export default function Hero() {
         </div>
         {" "}
         <div className="scene scene--time" data-level="48" data-name="The Residence">
-          <img src="assets/img/hero-residence.webp" alt="Penthouse living room with gold ring chandeliers and a view of the Dubai skyline at dusk" decoding="async" width="1672" height="941" />
+          <picture>
+            <source media="(max-aspect-ratio: 3/4)" srcSet="assets/img/hero-residence-p.webp" />
+            <img src="assets/img/hero-residence.webp" alt="Penthouse living room with gold ring chandeliers and a view of the Dubai skyline at dusk" decoding="async" fetchPriority="low" width="1672" height="941" />
+          </picture>
           {" "}
           <span className="hot" style={{ "--x": "28%", "--y": "44%" }}>
             <i />
@@ -37,11 +43,14 @@ export default function Hero() {
         </div>
         {" "}
         <div className="scene scene--camp" data-level="96" data-name="Maritime City">
-          <img src="assets/img/partners/shahrukhz-campaign.webp" alt="Shahrukhz Residences by Danube, Dubai Maritime City: the official campaign with the waterfront tower" decoding="async" width="1920" height="1080" />
+          <img src="assets/img/partners/shahrukhz-campaign.webp" fetchPriority="low" alt="Shahrukhz Residences by Danube, Dubai Maritime City: the official campaign with the waterfront tower" decoding="async" width="1920" height="1080" />
         </div>
         {" "}
         <div className="scene" data-level="131" data-name="Sky Level">
-          <img src="assets/img/hero-sky.webp" alt="Sheikh Zayed Road towers and light trails at night" decoding="async" width="1672" height="941" />
+          <picture>
+            <source media="(max-aspect-ratio: 3/4)" srcSet="assets/img/hero-sky-p.webp" />
+            <img src="assets/img/hero-sky.webp" alt="Sheikh Zayed Road towers and light trails at night" decoding="async" fetchPriority="low" width="1672" height="941" />
+          </picture>
         </div>
         {" "}
         <div className="journey__shade" />
@@ -55,9 +64,11 @@ export default function Hero() {
             <span className="line">
               <span>Your gateway</span>
             </span>
+            {" "}
             <span className="line">
               <span>to luxury living</span>
             </span>
+            {" "}
             <span className="line">
               <span>
                 <em className="gold-text">in Dubai.</em>
@@ -71,7 +82,7 @@ export default function Hero() {
         <div className="jtext" data-step="1">
           <p className="eyebrow">Level 24 · Villas & townhouses</p>
           <h2 className="h-scene">
-            Trusted property experts
+            {"Trusted property experts "}
             <br />
             <em className="gold-text">since day one.</em>
           </h2>
@@ -80,7 +91,7 @@ export default function Hero() {
         <div className="jtext" data-step="2">
           <p className="eyebrow">Level 48 · Residences</p>
           <h2 className="h-scene">
-            Homes made for
+            {"Homes made for "}
             <br />
             <em className="gold-text">everyday luxury.</em>
           </h2>
@@ -116,7 +127,7 @@ export default function Hero() {
         <div className="jtext" data-step="4">
           <p className="eyebrow">Sky Level · Sheikh Zayed Road</p>
           <h2 className="h-scene">
-            Invest smart.
+            {"Invest smart. "}
             <br />
             <em className="gold-text">Live better.</em>
           </h2>

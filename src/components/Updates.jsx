@@ -37,19 +37,19 @@ export default function Updates() {
               </div>
               {" "}
               <div className="cu__info">
-                <h3 id="sName" />
+                <h3 id="sName">Shahrukhz Residences</h3>
                 {" "}
                 <p className="cu__loc">
                   <svg>
                     <use href="#i-pin" />
                   </svg>
-                  <span id="sLoc" />
+                  <span id="sLoc">Dubai Maritime City, Dubai</span>
                 </p>
                 {" "}
                 <dl className="cu__facts">
                   <div>
                     <dt>Handover</dt>
-                    <dd id="sDel" />
+                    <dd id="sDel">Q4 2029</dd>
                   </div>
                   <div>
                     <dt>Stage</dt>
@@ -58,9 +58,9 @@ export default function Updates() {
                 </dl>
               </div>
               {" "}
-              <p className="cu__txt" id="sTxt" />
+              <p className="cu__txt" id="sTxt">Shoring is complete, piling is nearly done and excavation is in progress. The main contractor is on board and has started work.</p>
               {" "}
-              <a className="cu__link" id="sLink" href="#" target="_blank" rel="noopener">
+              <a className="cu__link" id="sLink" href="https://danubeproperties.com/construction/shahrukhz/" target="_blank" rel="noopener">
                 {"Official progress page "}
                 <svg>
                   <use href="#i-arrow" />
@@ -92,7 +92,80 @@ export default function Updates() {
               </button>
             </div>
             {" "}
-            <div className="cu__rows" id="urows" />
+            <div className="cu__rows" id="urows">
+              <article>
+                <h3>Burj Azizi</h3>
+                <p>Sheikh Zayed Road, Dubai. Under Construction. 18% built. Handover: Q4 2028. As of May 2026: Raft foundation & 9-basement automated car park underway with ~750 workers on site daily. Extensive foundation & structural work progressing. Tower to reach 725m — world's 2nd tallest.</p>
+              </article>
+              <article>
+                <h3>RA1N</h3>
+                <p>Jumeirah Village Circle, Dubai. Completed. 100% built. Handover: Completed. The 25-storey building in JVC is finished. Ask us which homes are available now.</p>
+              </article>
+              <article>
+                <h3>Oceanz</h3>
+                <p>Dubai Maritime City, Dubai. Advanced Construction. 56% built. Handover: Q1 2027. Tower 1 slabs are complete. Tower 2 has reached level 41 and Tower 3 level 18, with block work, plaster and paint following behind.</p>
+              </article>
+              <article>
+                <h3>Azizi Venice</h3>
+                <p>Dubai South, Dubai. Under Construction. 50% built. Handover: Q4 2025 – 2027 (Phases). 24/7 round-the-clock construction schedule. 1,503 homes sold in August 2026 alone (13.5% of all Dubai home sales). Won Best Luxury Residential Development — Luxury Lifestyle Awards 2025.</p>
+              </article>
+              <article>
+                <h3>1WOOD</h3>
+                <p>Jumeirah Village Circle, Dubai. Under Construction. Handover: Ask us. Work is under way on the 17-storey building. Object 1 shares progress by video, so you can see the site for yourself.</p>
+              </article>
+              <article>
+                <h3>Fashionz</h3>
+                <p>Jumeirah Village Triangle, Dubai. Advanced Construction. 50% built. Handover: July 2027. The 29th floor slab is being cast. Block work has reached the 23rd floor and internal finishes have started.</p>
+              </article>
+              <article>
+                <h3>Azizi Riviera Beachfront I</h3>
+                <p>Meydan, MBR City, Dubai. Advanced Construction. 58% built. Handover: Q4 2027. Official milestone: 58% construction complete. Mediterranean-inspired community advancing rapidly with KONE elevator installations underway across multiple buildings.</p>
+              </article>
+              <article>
+                <h3>LUM1NAR Towers</h3>
+                <p>Jumeirah Village Triangle, Dubai. Under Construction. Handover: Ask us. Work is under way on the LUM1NAR towers. Watch the latest site video from Object 1.</p>
+              </article>
+              <article>
+                <h3>Diamondz</h3>
+                <p>Jumeirah Lake Towers, Dubai. Under Construction. 35% built. Handover: Nov 2027. Foundations are complete. Podium 10 of Wing A and podium 6 of Wing B are cast, with all major subcontractors on board.</p>
+              </article>
+              <article>
+                <h3>Azizi Creek Views III</h3>
+                <p>Dubai Healthcare City, Dubai. Under Construction. 55% built. Handover: Q3 2027. KONE elevator systems being installed. Panoramic Creek Views III advancing in Dubai Healthcare City. Modern finishes and premium interiors taking shape.</p>
+              </article>
+              <article>
+                <h3>EVERGR1N House</h3>
+                <p>Jumeirah Garden City, Dubai. Under Construction. Handover: Ask us. Work is under way in Jumeirah Garden City. Watch the latest site video from Object 1.</p>
+              </article>
+              <article>
+                <h3>Bayz101</h3>
+                <p>Business Bay, Dubai. Under Construction. 27% built. Handover: June 2028. Shoring, piling and excavation are complete. The main contractor is building the substructure.</p>
+              </article>
+              <article>
+                <h3>Azizi Rivière Rêve</h3>
+                <p>Meydan, MBR City, Dubai. Advanced Construction. 62% built. Handover: Q2 2027. Advancing rapidly alongside Riviera Beachfront. Hotel-inspired luxury development with KONE elevator integration confirmed. Infinity pool & five-star amenities installation in progress.</p>
+              </article>
+              <article>
+                <h3>Sparklz</h3>
+                <p>Al Furjan, Dubai. Under Construction. 18% built. Handover: Q2 2028. Enabling works are complete, the substructure is nearly finished and the first podium slab is partly cast.</p>
+              </article>
+              <article>
+                <h3>Azizi Central</h3>
+                <p>Dubai Sports City, Dubai. Under Construction. 35% built. Handover: Q2 2027. Official milestone: 35% construction complete. Structure and interiors progressing in Dubai Sports City with commissioning, landscaping and quality audits commencing.</p>
+              </article>
+              <article>
+                <h3>Azizi Florence</h3>
+                <p>Um Fanain, Sharjah. New Launch. 5% built. Handover: Q3 2029. Sharjah's largest masterplan — New Launch 2026. Site preparation underway across 30M sqft. Expression of Interest phase open. 30/70 payment plan. Golden Visa eligible.</p>
+              </article>
+              <article>
+                <h3>Azizi Mina</h3>
+                <p>Palm Jumeirah, Dubai. Completed. 100% built. Handover: Completed. 178 apartments & 4 penthouses fully handed over. Residents enjoying beachfront lifestyle on Palm Jumeirah. Ready to move in units available for resale.</p>
+              </article>
+              <article>
+                <h3>Azizi Royal Bay</h3>
+                <p>Palm Jumeirah, Dubai. Completed. 100% built. Handover: Completed. 90 luxury units & 2 penthouses successfully handed over. Iconic 45° rotated tower offering exclusive sea views. Ready to move in units available for resale.</p>
+              </article>
+            </div>
           </div>
         </div>
         {" "}

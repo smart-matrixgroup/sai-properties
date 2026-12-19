@@ -65,7 +65,7 @@ export default function SiteHeader() {
                     <img src="assets/img/florence-park.webp" alt="" loading="lazy" />
                     <b>Azizi Florence</b>
                     <span>
-                      Sharjah
+                      {"Sharjah "}
                       <br />
                       From AED 2.12M
                     </span>
@@ -75,7 +75,7 @@ export default function SiteHeader() {
                     <img src="assets/img/u2.webp" alt="" loading="lazy" />
                     <b>Burj Azizi</b>
                     <span>
-                      Sheikh Zayed Road
+                      {"Sheikh Zayed Road "}
                       <br />
                       From AED 7.5M
                     </span>
@@ -85,7 +85,7 @@ export default function SiteHeader() {
                     <img src="assets/img/partners/shahrukhz.webp" alt="" loading="lazy" />
                     <b>Shahrukhz by Danube</b>
                     <span>
-                      Maritime City
+                      {"Maritime City "}
                       <br />
                       From AED 1.65M
                     </span>
@@ -95,7 +95,7 @@ export default function SiteHeader() {
                     <img src="assets/img/partners/sky-level-1.webp" alt="" loading="lazy" />
                     <b>Sky Level 1 by Object 1</b>
                     <span>
-                      JVC
+                      {"JVC "}
                       <br />
                       From AED 945K
                     </span>

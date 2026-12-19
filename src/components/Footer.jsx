@@ -89,7 +89,7 @@ export default function Footer() {
           </div>
           {" "}
           <div>
-            <h4>Quick links</h4>
+            <h4 aria-level="3">Quick links</h4>
             <ul>
               <li>
                 <a href="#home">Home</a>
@@ -113,7 +113,7 @@ export default function Footer() {
           </div>
           {" "}
           <div>
-            <h4>Our services</h4>
+            <h4 aria-level="3">Our services</h4>
             <ul>
               <li>
                 <a href="#services">Residential Sales</a>
@@ -137,7 +137,7 @@ export default function Footer() {
           </div>
           {" "}
           <div>
-            <h4>Contact</h4>
+            <h4 aria-level="3">Contact</h4>
             <ul>
               <li>
                 <a href="tel:+971567986455">

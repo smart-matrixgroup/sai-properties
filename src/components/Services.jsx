@@ -25,14 +25,14 @@ export default function Services() {
             <div className="offer__copy" id="offerCopy" aria-live="polite">
               <span className="offer__big" id="oBig" aria-hidden="true">01</span>
               {" "}
-              <p className="offer__k" id="oKick" />
+              <p className="offer__k" id="oKick">Buy and sell</p>
               {" "}
-              <h3 className="offer__h" id="oTitle" />
+              <h3 className="offer__h" id="oTitle">Residential Sales</h3>
               {" "}
-              <p className="offer__p" id="oDesc" />
+              <p className="offer__p" id="oDesc">Find your dream home from our curated collection of villas, apartments, and townhouses across prime Dubai locations.</p>
               {" "}
               <div className="btn-row">
-                <a className="btn btn--gold magnetic" id="oCta" href="#" target="_blank" rel="noopener">
+                <a className="btn btn--gold magnetic" id="oCta" href="https://wa.me/971567986455" target="_blank" rel="noopener">
                   <svg>
                     <use href="#i-wa" />
                   </svg>
@@ -44,7 +44,28 @@ export default function Services() {
             </div>
             {" "}
             <div className="offer__view" id="offerView">
-              <div className="offer__track" id="offerTrack" />
+              <div className="offer__track" id="offerTrack">
+                <article>
+                  <h3>Commercial Properties</h3>
+                  <p>Office spaces, retail units, and commercial plots strategically located to power your business growth in UAE.</p>
+                </article>
+                <article>
+                  <h3>Property Investment</h3>
+                  <p>Maximise your ROI with our expert investment advisory, from off-plan projects to ready properties with high yield.</p>
+                </article>
+                <article>
+                  <h3>Property Management</h3>
+                  <p>End-to-end property management including tenant sourcing, maintenance coordination, and rental income handling.</p>
+                </article>
+                <article>
+                  <h3>Buyer & Seller Advisory</h3>
+                  <p>Personalised guidance throughout your property journey, from valuation and listing to negotiations and closing.</p>
+                </article>
+                <article>
+                  <h3>Legal & Documentation</h3>
+                  <p>Seamless handling of all property documentation, title deed transfers, and RERA compliance for a stress-free transaction.</p>
+                </article>
+              </div>
             </div>
           </div>
           {" "}

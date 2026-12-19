@@ -116,6 +116,7 @@ const loader = $('#loader'), lc = $('#loaderCount'), lbar = $('#loaderBar');
 const t0 = performance.now();
 let loaded = document.readyState === 'complete'; addEventListener('load', () => loaded = true);
 setTimeout(() => loaded = true, 3500);
+{ const first = $('.scene[data-level="24"] img'); if (first && first.decode) first.decode().then(() => loaded = true, () => {}); }
 const minT = reduced ? 200 : 1700;
 (function tick(now) {
   const t = clamp((now - t0) / minT);
@@ -187,7 +188,7 @@ function updateJourney() {
     if (clip !== null && clip !== c.clip) { sc.style.clipPath = clip; c.clip = clip; }
     const vis = (idx > i + 1.05 || a === 0) ? 'hidden' : 'visible';
     if (vis !== c.vis) { sc.style.visibility = vis; c.vis = vis; }
-    if (vis === 'visible') { const tf = `scale(${((i === 3 ? 1 : 1.04) + (i === 3 ? .06 : .28) * (i === 0 ? clamp(idx / 1) : life)).toFixed(3)})`; if (tf !== c.tf) { sc.firstElementChild.style.transform = tf; c.tf = tf; } }
+    if (vis === 'visible') { const tf = `scale(${((i === 3 ? 1 : 1.04) + (i === 3 ? .06 : .28) * (i === 0 ? clamp(idx / 1) : life)).toFixed(3)})`; if (tf !== c.tf) { (sc._m || (sc._m = sc.querySelector('img,video'))).style.transform = tf; c.tf = tf; } }
   });
   heroPlay(idx < .84);
   setStep(Math.min(N, Math.floor(idx + .2)));

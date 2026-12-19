@@ -5,12 +5,12 @@ export default function Block2() {
       {" "}
       <p className="reach__l" id="reachL" />
       {" "}
-      <h2 className="reach__t" id="reachT" />
+      <h2 className="reach__t" id="reachT">Contact SAI Properties</h2>
       {" "}
       <div className="reach__b">
-        <a className="reach__a reach__a--main" id="reachA" target="_blank" rel="noopener" />
+        <a className="reach__a reach__a--main" id="reachA" href="https://wa.me/971567986455" target="_blank" rel="noopener">Message on WhatsApp</a>
         <button className="reach__a" type="button" id="reachC">Copy</button>
-        <a className="reach__a" id="reachB" />
+        <a className="reach__a" id="reachB" href="tel:+971567986455">Call</a>
       </div>
     </dialog>
   );

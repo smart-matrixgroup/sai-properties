@@ -11,7 +11,7 @@ export default function ProjectDialog() {
         <div className="pdlg__body">
           <p className="kicker" id="dlgK" />
           {" "}
-          <h3 id="dlgT" />
+          <h3 id="dlgT">Project details</h3>
           {" "}
           <p className="muted" id="dlgL" />
           {" "}
@@ -20,13 +20,13 @@ export default function ProjectDialog() {
           <p id="dlgH" className="muted" />
           {" "}
           <div className="btn-row">
-            <a className="btn btn--gold" id="dlgWa" href="#" target="_blank" rel="noopener">
+            <a className="btn btn--gold" id="dlgWa" href="https://wa.me/971567986455" target="_blank" rel="noopener">
               <svg>
                 <use href="#i-wa" />
               </svg>
               {" Enquire on WhatsApp"}
             </a>
-            <a className="btn btn--line" id="dlgSite" href="#" target="_blank" rel="noopener">Official site</a>
+            <a className="btn btn--line" id="dlgSite" href="https://www.azizidevelopments.com/en" target="_blank" rel="noopener">Official site</a>
           </div>
         </div>
       </div>
