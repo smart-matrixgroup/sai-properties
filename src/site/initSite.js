@@ -132,7 +132,7 @@ const minT = reduced ? 200 : 1700;
   setTimeout(() => loader.classList.add('is-gone'), 1500);
   /* fetch the remaining pictures two at a time while the browser is idle, so nothing is blank later and scrolling never waits */
   const idle = window.requestIdleCallback || (fn => setTimeout(fn, 120));
-  const pending = [...document.querySelectorAll('img[loading=lazy]')];
+  const pending = [...document.querySelectorAll('img[loading=lazy]')].sort((a, b) => !!b.closest('.dv') - !!a.closest('.dv'));
   const feed = () => { pending.splice(0, 2).forEach(im => { im.loading = 'eager'; }); if (pending.length) idle(feed, { timeout: 1500 }); };
   setTimeout(() => idle(feed, { timeout: 1500 }), 1800);
 })(t0);
@@ -166,7 +166,7 @@ const heroVid = $('#heroVid');
 if (heroVid) heroVid.muted = true; // React does not write the muted attribute; autoplay needs it
 function heroPlay(on) {
   if (!heroVid) return;
-  if (on && !reduced && heroVid.paused) heroVid.play().catch(() => {});
+  if (on && !reduced && heroVid.paused && !document.body.classList.contains('is-loading')) heroVid.play().catch(() => {});
   else if ((!on || reduced) && !heroVid.paused) heroVid.pause();
 }
 if (reduced && heroVid) { heroVid.removeAttribute('autoplay'); heroVid.pause(); }

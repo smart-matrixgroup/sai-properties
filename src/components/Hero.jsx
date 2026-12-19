@@ -3,7 +3,7 @@ export default function Hero() {
     <section className="journey" id="home" aria-labelledby="hero-h">
       <div className="journey__stage">
         <div className="scene is-on" data-level="0" data-name="Street Level">
-          <video className="scene__vid" id="heroVid" autoPlay muted loop playsInline preload="auto" poster="assets/img/u1.webp" aria-label="Tour of an Azizi waterfront residence: exterior, living room, bedroom, bathroom and kitchen">
+          <video className="scene__vid" id="heroVid" muted loop playsInline preload="none" poster="assets/img/u1.webp" aria-label="Tour of an Azizi waterfront residence: exterior, living room, bedroom, bathroom and kitchen">
             <source src="assets/video/hero.mp4" type="video/mp4" />
           </video>
         </div>

@@ -98,7 +98,7 @@ export default function About() {
           <div className="mosaic">
             <figure className="mo mo--film">
               <div className="sky__film" id="oval">
-                <video id="ovalVid" src="assets/video/hero.mp4" poster="assets/img/u1.webp" muted loop playsInline preload="metadata" aria-label="Azizi residence film: exterior, living room and bedroom" />
+                <video id="ovalVid" src="assets/video/hero.mp4" poster="assets/img/u1.webp" muted loop playsInline preload="none" aria-label="Azizi residence film: exterior, living room and bedroom" />
               </div>
               {" "}
               <button className="sky__play" id="ovalPlay">
