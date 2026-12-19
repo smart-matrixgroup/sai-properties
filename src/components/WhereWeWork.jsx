@@ -34,9 +34,13 @@ export default function WhereWeWork() {
                 </svg>
                 SAI Properties
               </span>
+              {" "}
               <span className="xp__chip">Ready</span>
+              {" "}
               <b>Palm Jumeirah</b>
+              {" "}
               <span>Beachfront homes, ready to move in: Azizi Mina and Royal Bay.</span>
+              {" "}
               <span className="xp__go">
                 {"See projects "}
                 <svg>
@@ -58,9 +62,13 @@ export default function WhereWeWork() {
                 </svg>
                 SAI Properties
               </span>
+              {" "}
               <span className="xp__chip">Off-plan</span>
+              {" "}
               <b>Sheikh Zayed Road</b>
+              {" "}
               <span>Burj Azizi: 725 m, the world's second tallest tower.</span>
+              {" "}
               <span className="xp__go">
                 {"See projects "}
                 <svg>
@@ -82,9 +90,13 @@ export default function WhereWeWork() {
                 </svg>
                 SAI Properties
               </span>
+              {" "}
               <span className="xp__chip">Off-plan</span>
+              {" "}
               <b>Meydan</b>
+              {" "}
               <span>Crystal lagoon living at Riviera and Rivière Rêve in MBR City.</span>
+              {" "}
               <span className="xp__go">
                 {"See projects "}
                 <svg>
@@ -106,9 +118,13 @@ export default function WhereWeWork() {
                 </svg>
                 SAI Properties
               </span>
+              {" "}
               <span className="xp__chip">Off-plan</span>
+              {" "}
               <b>Dubai South</b>
+              {" "}
               <span>Azizi Venice, a lagoon-front community built on a 24/7 schedule.</span>
+              {" "}
               <span className="xp__go">
                 {"See projects "}
                 <svg>
@@ -130,9 +146,13 @@ export default function WhereWeWork() {
                 </svg>
                 SAI Properties
               </span>
+              {" "}
               <span className="xp__chip">New launch</span>
+              {" "}
               <b>Sharjah</b>
+              {" "}
               <span>Azizi Florence, the emirate's largest masterplan, on the E311.</span>
+              {" "}
               <span className="xp__go">
                 {"See projects "}
                 <svg>

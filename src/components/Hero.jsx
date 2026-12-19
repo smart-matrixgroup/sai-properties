@@ -137,7 +137,7 @@ export default function Hero() {
           <span className="rail__top">131</span>
           {" "}
           <div className="rail__line">
-            <b id="railFill" />
+            <span id="railFill" />
             <i id="railDot" />
           </div>
           {" "}

@@ -57,7 +57,7 @@ export default function Contact() {
                   </svg>
                   {" "}
                   <div className="bc__in bc__mid">
-                    <img className="bc__logo" src="assets/img/logo-emblem.webp" alt="" width="256" height="256" />
+                    <img className="bc__logo" src="assets/img/logo-emblem.webp" alt="SAI Properties logo" width="256" height="256" />
                     <p className="bc__brand">SAI PROPERTIES</p>
                     <p className="bc__fz">FZ-LLC</p>
                     <p className="bc__tag">Premium Real Estate</p>
@@ -86,7 +86,7 @@ export default function Contact() {
                   {" "}
                   <div className="bc__in">
                     <div className="bc__left">
-                      <img className="bc__logo" src="assets/img/logo-emblem.webp" alt="" width="256" height="256" />
+                      <img className="bc__logo" src="assets/img/logo-emblem.webp" alt="SAI Properties logo" width="256" height="256" />
                       <p className="bc__brand">SAI PROPERTIES</p>
                       <p className="bc__tag">Premium Real Estate</p>
                       {" "}

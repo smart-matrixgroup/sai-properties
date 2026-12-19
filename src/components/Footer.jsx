@@ -59,7 +59,7 @@ export default function Footer() {
               </span>
             </a>
             {" "}
-            <p className="muted">Premium real estate solutions in UAE, connecting you to the finest properties and investment opportunities across Dubai and global markets.</p>
+            <p className="muted">Your gateway to luxury living in Dubai, connecting you to the finest properties and investment opportunities across the UAE.</p>
             {" "}
             <div className="footer__soc">
               <a href="https://wa.me/971567986455" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">

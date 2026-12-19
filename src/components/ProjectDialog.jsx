@@ -5,7 +5,7 @@ export default function ProjectDialog() {
       {" "}
       <div className="pdlg__in">
         <div className="pdlg__img">
-          <img id="dlgImg" src="assets/img/florence-park.webp" alt="" />
+          <img id="dlgImg" src="assets/img/florence-park.webp" alt="Park at Azizi Florence" />
         </div>
         {" "}
         <div className="pdlg__body">

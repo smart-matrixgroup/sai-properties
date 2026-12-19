@@ -42,22 +42,22 @@ export default function Videos() {
           {" "}
           <div className="vlist" data-v="Azizi">
             <div className="vitem vreel">
-              <img className="vcover" src="assets/img/reel-1.jpg" alt="" width="853" height="480" loading="lazy" />
+              <img className="vcover" src="assets/img/reel-1.jpg" alt="Azizi Developments reel: Project showcase, video still" width="853" height="480" loading="lazy" />
               <iframe data-src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1602607494683952&show_text=false&width=560&height=315&t=0" title="Azizi Developments reel: Project showcase" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen />
             </div>
             {" "}
             <div className="vitem vreel">
-              <img className="vcover" src="assets/img/reel-2.jpg" alt="" width="853" height="480" loading="lazy" />
+              <img className="vcover" src="assets/img/reel-2.jpg" alt="Azizi Developments reel: Community tour, video still" width="853" height="480" loading="lazy" />
               <iframe data-src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1679734180157167&show_text=false&width=560&height=315&t=0" title="Azizi Developments reel: Community tour" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen />
             </div>
             {" "}
             <div className="vitem vreel">
-              <img className="vcover" src="assets/img/reel-3.jpg" alt="" width="853" height="480" loading="lazy" />
+              <img className="vcover" src="assets/img/reel-3.jpg" alt="Azizi Developments reel: Lifestyle, video still" width="853" height="480" loading="lazy" />
               <iframe data-src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1745548686505877&show_text=false&width=560&height=315&t=0" title="Azizi Developments reel: Lifestyle" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen />
             </div>
             {" "}
             <div className="vitem vreel">
-              <img className="vcover" src="assets/img/reel-4.jpg" alt="" width="853" height="480" loading="lazy" />
+              <img className="vcover" src="assets/img/reel-4.jpg" alt="Azizi Developments reel: Latest update, video still" width="853" height="480" loading="lazy" />
               <iframe data-src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F2157121364876987&show_text=false&width=560&height=315&t=0" title="Azizi Developments reel: Latest update" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen />
             </div>
             {" "}
@@ -79,7 +79,7 @@ export default function Videos() {
           {" "}
           <div className="vlist" data-v="Danube" hidden>
             <button type="button" className="vitem vy" data-yt="YtFPdCZSUuw" data-t="Oceanz, tower 3">
-              <img src="assets/img/partners/oceanz.webp" alt="" loading="lazy" />
+              <img src="assets/img/partners/oceanz.webp" alt="Oceanz, tower 3, video still" loading="lazy" />
               <span>
                 <b>Oceanz, tower 3</b>
               </span>
@@ -89,7 +89,7 @@ export default function Videos() {
             </button>
             {" "}
             <button type="button" className="vitem vy" data-yt="_LSbAwRULfg" data-t="Bayz101, Business Bay">
-              <img src="assets/img/partners/yt_LSbAwRULfg.webp" alt="" loading="lazy" />
+              <img src="assets/img/partners/yt_LSbAwRULfg.webp" alt="Bayz101, Business Bay, video still" loading="lazy" />
               <span>
                 <b>Bayz101, Business Bay</b>
               </span>
@@ -99,7 +99,7 @@ export default function Videos() {
             </button>
             {" "}
             <button type="button" className="vitem vy" data-yt="2k7358XqZHk" data-t="Fashionz, JVT">
-              <img src="assets/img/partners/yt2k7358XqZHk.webp" alt="" loading="lazy" />
+              <img src="assets/img/partners/yt2k7358XqZHk.webp" alt="Fashionz, JVT, video still" loading="lazy" />
               <span>
                 <b>Fashionz, JVT</b>
               </span>
@@ -109,7 +109,7 @@ export default function Videos() {
             </button>
             {" "}
             <button type="button" className="vitem vy" data-yt="NBffziF05Ig" data-t="Aspirz, Dubai Sports City">
-              <img src="assets/img/partners/ytNBffziF05Ig.webp" alt="" loading="lazy" />
+              <img src="assets/img/partners/ytNBffziF05Ig.webp" alt="Aspirz, Dubai Sports City, video still" loading="lazy" />
               <span>
                 <b>Aspirz, Dubai Sports City</b>
               </span>
@@ -130,7 +130,7 @@ export default function Videos() {
           {" "}
           <div className="vlist" data-v="Object 1" hidden>
             <button type="button" className="vitem vy" data-yt="Gtr3YfThVWY" data-t="RA1N Residence">
-              <img src="assets/img/partners/ytGtr3YfThVWY.webp" alt="" loading="lazy" />
+              <img src="assets/img/partners/ytGtr3YfThVWY.webp" alt="RA1N Residence, video still" loading="lazy" />
               <span>
                 <b>RA1N Residence</b>
               </span>
@@ -140,7 +140,7 @@ export default function Videos() {
             </button>
             {" "}
             <button type="button" className="vitem vy" data-yt="D57Pnxuu10k" data-t="1WOOD site update">
-              <img src="assets/img/partners/ytD57Pnxuu10k.webp" alt="" loading="lazy" />
+              <img src="assets/img/partners/ytD57Pnxuu10k.webp" alt="1WOOD site update, video still" loading="lazy" />
               <span>
                 <b>1WOOD site update</b>
               </span>
@@ -150,7 +150,7 @@ export default function Videos() {
             </button>
             {" "}
             <button type="button" className="vitem vy" data-yt="3KelDC3aEDM" data-t="LUM1NAR site update">
-              <img src="assets/img/partners/yt3KelDC3aEDM.webp" alt="" loading="lazy" />
+              <img src="assets/img/partners/yt3KelDC3aEDM.webp" alt="LUM1NAR site update, video still" loading="lazy" />
               <span>
                 <b>LUM1NAR site update</b>
               </span>
@@ -160,7 +160,7 @@ export default function Videos() {
             </button>
             {" "}
             <button type="button" className="vitem vy" data-yt="59AD3FpCLJE" data-t="EVERGR1N site update">
-              <img src="assets/img/partners/yt59AD3FpCLJE.webp" alt="" loading="lazy" />
+              <img src="assets/img/partners/yt59AD3FpCLJE.webp" alt="EVERGR1N site update, video still" loading="lazy" />
               <span>
                 <b>EVERGR1N site update</b>
               </span>

@@ -44,24 +44,24 @@ export default function Florence() {
             <div className="flo__panels">
               <button type="button" className="panel p1" data-k="villas" aria-pressed="false">
                 <img src="assets/img/florence-1.webp" alt="Azizi Florence standalone villa on a tree-lined street" loading="lazy" className="is-on" />
-                <img src="assets/img/fl-v-c.webp" alt="" aria-hidden="true" loading="lazy" />
-                <img src="assets/img/fl-v-b.webp" alt="" aria-hidden="true" loading="lazy" />
+                <img src="assets/img/fl-v-c.webp" alt="Azizi Florence villa, second view" aria-hidden="true" loading="lazy" />
+                <img src="assets/img/fl-v-b.webp" alt="Azizi Florence villa, third view" aria-hidden="true" loading="lazy" />
                 <img src="assets/img/fl-v-a.webp" alt="Azizi Florence villa" aria-hidden="true" loading="lazy" />
                 <span>Villas</span>
               </button>
               {" "}
               <button type="button" className="panel p2" data-k="townhouses" aria-pressed="false">
                 <img src="assets/img/florence-2.webp" alt="Azizi Florence townhouses with carports and gardens" loading="lazy" className="is-on" />
-                <img src="assets/img/fl-t-2.webp" alt="" aria-hidden="true" loading="lazy" />
-                <img src="assets/img/fl-t-3.webp" alt="" aria-hidden="true" loading="lazy" />
+                <img src="assets/img/fl-t-2.webp" alt="Azizi Florence townhouses, second view" aria-hidden="true" loading="lazy" />
+                <img src="assets/img/fl-t-3.webp" alt="Azizi Florence townhouses, third view" aria-hidden="true" loading="lazy" />
                 <span>Townhouses</span>
               </button>
               {" "}
               <button type="button" className="panel p3 is-active" data-k="masterplan" aria-pressed="true">
                 <img src="assets/img/florence-3.webp" alt="Aerial view of the Azizi Florence masterplan" loading="lazy" className="is-on" />
-                <img src="assets/img/fl-m-comm.webp" alt="" aria-hidden="true" loading="lazy" />
-                <img src="assets/img/fl-m-park.webp" alt="" aria-hidden="true" loading="lazy" />
-                <img src="assets/img/florence-park.webp" alt="" aria-hidden="true" loading="lazy" />
+                <img src="assets/img/fl-m-comm.webp" alt="Azizi Florence community" aria-hidden="true" loading="lazy" />
+                <img src="assets/img/fl-m-park.webp" alt="Central park at Azizi Florence" aria-hidden="true" loading="lazy" />
+                <img src="assets/img/florence-park.webp" alt="Park at Azizi Florence" aria-hidden="true" loading="lazy" />
                 <span>Masterplan</span>
               </button>
             </div>
@@ -432,7 +432,7 @@ export default function Florence() {
               {" "}
               <div className="fp__th">
                 <button type="button" aria-pressed="true" aria-label="Show beach lagoon" data-alt="Couple walking beside the beach lagoon with the sea behind" data-cap="Beach lagoon">
-                  <img src="assets/img/partners/srk-lagoon.webp" alt="" loading="lazy" />
+                  <img src="assets/img/partners/srk-lagoon.webp" alt="Couple walking beside the beach lagoon with the sea behind" loading="lazy" />
                 </button>
                 <button type="button" aria-pressed="false" aria-label="Show living room" data-alt="Bright living room with blue armchairs and a sea view" data-cap="Living room">
                   <img src="assets/img/partners/srk-living.webp" alt="Living room at Shahrukhz Residences" loading="lazy" />
@@ -548,7 +548,7 @@ export default function Florence() {
               {" "}
               <div className="fp__th">
                 <button type="button" aria-pressed="true" aria-label="Show pool terrace" data-alt="Pool terrace with palms and a pergola at dusk" data-cap="Pool terrace">
-                  <img src="assets/img/partners/v1ter-pool.webp" alt="" loading="lazy" />
+                  <img src="assets/img/partners/v1ter-pool.webp" alt="Pool terrace with palms and a pergola at dusk" loading="lazy" />
                 </button>
                 <button type="button" aria-pressed="false" aria-label="Show pool deck from above" data-alt="View down onto the landscaped pool deck" data-cap="Pool deck from above">
                   <img src="assets/img/partners/v1ter-aerial.webp" alt="Aerial view of V1TER in Jumeirah Village Circle" loading="lazy" />

@@ -62,8 +62,9 @@ export default function SiteHeader() {
                   </div>
                   {" "}
                   <a className="mcard" href="#florence">
-                    <img src="assets/img/florence-park.webp" alt="" loading="lazy" />
+                    <img src="assets/img/florence-park.webp" alt="Azizi Florence, project photograph" loading="lazy" />
                     <b>Azizi Florence</b>
+                    {" "}
                     <span>
                       {"Sharjah "}
                       <br />
@@ -72,8 +73,9 @@ export default function SiteHeader() {
                   </a>
                   {" "}
                   <a className="mcard" href="#projects">
-                    <img src="assets/img/u2.webp" alt="" loading="lazy" />
+                    <img src="assets/img/u2.webp" alt="Burj Azizi, project photograph" loading="lazy" />
                     <b>Burj Azizi</b>
+                    {" "}
                     <span>
                       {"Sheikh Zayed Road "}
                       <br />
@@ -82,8 +84,9 @@ export default function SiteHeader() {
                   </a>
                   {" "}
                   <a className="mcard" href="#projects">
-                    <img src="assets/img/partners/shahrukhz.webp" alt="" loading="lazy" />
+                    <img src="assets/img/partners/shahrukhz.webp" alt="Shahrukhz by Danube, project photograph" loading="lazy" />
                     <b>Shahrukhz by Danube</b>
+                    {" "}
                     <span>
                       {"Maritime City "}
                       <br />
@@ -92,8 +95,9 @@ export default function SiteHeader() {
                   </a>
                   {" "}
                   <a className="mcard" href="#projects">
-                    <img src="assets/img/partners/sky-level-1.webp" alt="" loading="lazy" />
+                    <img src="assets/img/partners/sky-level-1.webp" alt="Sky Level 1 by Object 1, project photograph" loading="lazy" />
                     <b>Sky Level 1 by Object 1</b>
+                    {" "}
                     <span>
                       {"JVC "}
                       <br />

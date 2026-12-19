@@ -46,23 +46,23 @@ export default function Services() {
             <div className="offer__view" id="offerView">
               <div className="offer__track" id="offerTrack">
                 <article>
-                  <h3>Commercial Properties</h3>
+                  <p>Commercial Properties</p>
                   <p>Office spaces, retail units, and commercial plots strategically located to power your business growth in UAE.</p>
                 </article>
                 <article>
-                  <h3>Property Investment</h3>
+                  <p>Property Investment</p>
                   <p>Maximise your ROI with our expert investment advisory, from off-plan projects to ready properties with high yield.</p>
                 </article>
                 <article>
-                  <h3>Property Management</h3>
+                  <p>Property Management</p>
                   <p>End-to-end property management including tenant sourcing, maintenance coordination, and rental income handling.</p>
                 </article>
                 <article>
-                  <h3>Buyer & Seller Advisory</h3>
+                  <p>Buyer & Seller Advisory</p>
                   <p>Personalised guidance throughout your property journey, from valuation and listing to negotiations and closing.</p>
                 </article>
                 <article>
-                  <h3>Legal & Documentation</h3>
+                  <p>Legal & Documentation</p>
                   <p>Seamless handling of all property documentation, title deed transfers, and RERA compliance for a stress-free transaction.</p>
                 </article>
               </div>
@@ -83,7 +83,7 @@ export default function Services() {
             </button>
             {" "}
             <div className="obar" aria-hidden="true">
-              <b id="oBar" />
+              <span id="oBar" />
             </div>
             {" "}
             <button className="ibtn ibtn--glass ibtn--s" id="oPause" aria-label="Pause automatic slides" aria-pressed="false">
