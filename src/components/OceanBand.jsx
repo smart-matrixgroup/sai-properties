@@ -27,9 +27,9 @@ export default function OceanBand() {
               </linearGradient>
               {" "}
               <linearGradient id="obGreen" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stopColor="#f6e7c4" />
-                <stop offset=".5" stopColor="#d9b77a" />
-                <stop offset="1" stopColor="#a87d3e" />
+                <stop offset="0" stopColor="#d5ebfe" />
+                <stop offset=".5" stopColor="#7bc4ff" />
+                <stop offset="1" stopColor="#0e8dd8" />
               </linearGradient>
               {" "}
               <linearGradient id="obLight" x1="0" y1="0" x2="0" y2="1">

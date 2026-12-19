@@ -26,14 +26,26 @@ const SERVICES = [
   {t:'Legal & Documentation',cat:'Paperwork',d:'Seamless handling of all property documentation, title deed transfers, and RERA compliance for a stress-free transaction.',img:'florence-3'}
 ];
 const PROJECTS = [
-  {t:'Azizi Florence',loc:'Um Fanain, Sharjah — E311',cat:'Azizi',type:'Villa / Townhouse / Apartment',beds:'3–6',area:'30M sq ft',num:2120000,price:'From AED 2,120,000',st:'Off-Plan',del:'Q3 2029',feat:1,hl:"Sharjah's Largest Masterplan · 10,000+ Homes · 1.7M sqft Park · 30/70 Payment Plan",img:'florence-1',local:'#florence',link:'https://aziziflorence.com'},
-  {t:'Burj Azizi',loc:'Sheikh Zayed Road, Dubai',cat:'Azizi',type:'Suites / Apartments / Hotel',beds:'1–5+',area:'786–2,158',num:7500000,price:'From AED 7,500,000',st:'Off-Plan',del:'Q4 2028',feat:1,hl:"World's 2nd Tallest Tower · 725m · 131+ Floors · 7-Star Hotel · 1,047 Residences",img:'u2',link:'https://www.azizidevelopments.com/en'},
-  {t:'Azizi Venice',loc:'Dubai South, Dubai',cat:'Azizi',type:'Apartment / Villa',beds:'Studio–3',area:'332–1,451',num:600000,price:'From AED 600,000',st:'Off-Plan',del:'Q4 2026',hl:'Crystal Lagoon · 36,000+ Units · Opera House · Waterfront Boulevard',img:'p-venice',link:'https://www.azizidevelopments.com/dubai/dubai-south/azizi-venice'},
-  {t:'Azizi Riviera',loc:'Meydan, MBR City, Dubai',cat:'Azizi',type:'Apartment',beds:'Studio–3',area:'325–1,650',num:538000,price:'From AED 538,000',st:'Off-Plan',del:'Q4 2027',hl:'Mediterranean Community · 75 Buildings · Crystal Lagoon · 5-Star Hotel',img:'p-riviera',link:'https://www.azizidevelopments.com/dubai/meydan/riviera-beachfront'},
-  {t:'Azizi Creek Views III',loc:'Dubai Healthcare City, Al Jaddaf',cat:'Azizi',type:'Apartment',beds:'Studio–3',area:'400–1,800',num:538000,price:'From AED 538,000',st:'Off-Plan',del:'Q3 2027',hl:'Panoramic Creek Views · Modern Finishes · Near Downtown Dubai',img:'p-creek',link:'https://www.azizidevelopments.com/dubai/dubai-healthcare-city/creek-views-III'},
-  {t:'Azizi Rivière Rêve',loc:'Meydan, MBR City, Dubai',cat:'Azizi',type:'Apartment',beds:'Studio–3',area:'400–2,000',num:900000,price:'From AED 900,000',st:'Off-Plan',del:'Q2 2027',hl:'5-Star Hotel-Inspired · Infinity Pool · Crystal Lagoon · Retail Boulevard',img:'p-reve',link:'https://www.azizidevelopments.com/Dubai/meydan/riviera-reve'},
-  {t:'Azizi Mina',loc:'Palm Jumeirah, Dubai',cat:'Luxury',type:'Apartment / Penthouse',beds:'1–4',area:'700–3,500',num:3200000,price:'From AED 3,200,000',st:'Ready',del:'Completed',feat:1,hl:'178 Apartments · 4 Penthouses · Beachfront · Ready to Move',img:'p-mina',link:'https://www.azizidevelopments.com/dubai/palm-jumeirah/mina'},
-  {t:'Azizi Royal Bay',loc:'Palm Jumeirah, Dubai',cat:'Luxury',type:'Apartment / Penthouse',beds:'1–4',area:'700–4,000',num:2500000,price:'From AED 2,500,000',st:'Ready',del:'Completed',hl:'90 Units · Sea Views · Private Beach · Gym & Pool',img:'p-royalbay',link:'https://www.azizidevelopments.com/Dubai/palm-jumeirah/royal-bay'}
+  {dev:'Azizi',t:'Azizi Florence',loc:'Um Fanain, Sharjah — E311',cat:'Azizi',type:'Villa / Townhouse / Apartment',beds:'3–6',area:'30M sq ft',num:2120000,price:'From AED 2,120,000',st:'Off-Plan',del:'Q3 2029',feat:1,hl:"Sharjah's Largest Masterplan · 10,000+ Homes · 1.7M sqft Park · 30/70 Payment Plan",img:'florence-1',local:'#florence',link:'https://aziziflorence.com'},
+  {dev:'Azizi',t:'Burj Azizi',loc:'Sheikh Zayed Road, Dubai',cat:'Azizi',type:'Suites / Apartments / Hotel',beds:'1–5+',area:'786–2,158',num:7500000,price:'From AED 7,500,000',st:'Off-Plan',del:'Q4 2028',feat:1,hl:"World's 2nd Tallest Tower · 725m · 131+ Floors · 7-Star Hotel · 1,047 Residences",img:'u2',link:'https://www.azizidevelopments.com/en'},
+  {dev:'Azizi',t:'Azizi Venice',loc:'Dubai South, Dubai',cat:'Azizi',type:'Apartment / Villa',beds:'Studio–3',area:'332–1,451',num:600000,price:'From AED 600,000',st:'Off-Plan',del:'Q4 2026',hl:'Crystal Lagoon · 36,000+ Units · Opera House · Waterfront Boulevard',img:'p-venice',link:'https://www.azizidevelopments.com/dubai/dubai-south/azizi-venice'},
+  {dev:'Azizi',t:'Azizi Riviera',loc:'Meydan, MBR City, Dubai',cat:'Azizi',type:'Apartment',beds:'Studio–3',area:'325–1,650',num:538000,price:'From AED 538,000',st:'Off-Plan',del:'Q4 2027',hl:'Mediterranean Community · 75 Buildings · Crystal Lagoon · 5-Star Hotel',img:'p-riviera',link:'https://www.azizidevelopments.com/dubai/meydan/riviera-beachfront'},
+  {dev:'Azizi',t:'Azizi Creek Views III',loc:'Dubai Healthcare City, Al Jaddaf',cat:'Azizi',type:'Apartment',beds:'Studio–3',area:'400–1,800',num:538000,price:'From AED 538,000',st:'Off-Plan',del:'Q3 2027',hl:'Panoramic Creek Views · Modern Finishes · Near Downtown Dubai',img:'p-creek',link:'https://www.azizidevelopments.com/dubai/dubai-healthcare-city/creek-views-III'},
+  {dev:'Azizi',t:'Azizi Rivière Rêve',loc:'Meydan, MBR City, Dubai',cat:'Azizi',type:'Apartment',beds:'Studio–3',area:'400–2,000',num:900000,price:'From AED 900,000',st:'Off-Plan',del:'Q2 2027',hl:'5-Star Hotel-Inspired · Infinity Pool · Crystal Lagoon · Retail Boulevard',img:'p-reve',link:'https://www.azizidevelopments.com/Dubai/meydan/riviera-reve'},
+  {dev:'Azizi',t:'Azizi Mina',loc:'Palm Jumeirah, Dubai',cat:'Luxury',type:'Apartment / Penthouse',beds:'1–4',area:'700–3,500',num:3200000,price:'From AED 3,200,000',st:'Ready',del:'Completed',feat:1,hl:'178 Apartments · 4 Penthouses · Beachfront · Ready to Move',img:'p-mina',link:'https://www.azizidevelopments.com/dubai/palm-jumeirah/mina'},
+  {dev:'Azizi',t:'Azizi Royal Bay',loc:'Palm Jumeirah, Dubai',cat:'Luxury',type:'Apartment / Penthouse',beds:'1–4',area:'700–4,000',num:2500000,price:'From AED 2,500,000',st:'Ready',del:'Completed',hl:'90 Units · Sea Views · Private Beach · Gym & Pool',img:'p-royalbay',link:'https://www.azizidevelopments.com/Dubai/palm-jumeirah/royal-bay'},
+  {"t":"Shahrukhz Residences","loc":"Dubai Maritime City, Dubai","cat":"Danube","dev":"Danube","type":"Apartment","beds":"Studio–3","area":"","num":1650000,"price":"From AED 1,650,000","st":"Off-Plan","del":"Q4 2029","feat":0,"hl":"Furnished waterfront homes and penthouses · 30/70 payment plan","img":"partners/shahrukhz","link":"https://danubeproperties.com/portfolio/shahrukhz-residences/"},
+  {"t":"Bayz101","loc":"Business Bay, Dubai","cat":"Danube","dev":"Danube","type":"Apartment","beds":"Studio–4","area":"","num":1175000,"price":"From AED 1,175,000","st":"Off-Plan","del":"June 2028","feat":0,"hl":"1,346 apartments · 30/60 payment plan","img":"partners/bayz101","link":"https://danubeproperties.com/portfolio/bayz101/"},
+  {"t":"Diamondz","loc":"Jumeirah Lake Towers, Dubai","cat":"Danube","dev":"Danube","type":"Apartment","beds":"Studio–4","area":"","num":1100000,"price":"From AED 1,100,000","st":"Off-Plan","del":"Nov 2027","feat":0,"hl":"1,219 apartments · 30/60 payment plan","img":"partners/diamondz","link":"https://danubeproperties.com/portfolio/diamondz/"},
+  {"t":"Oceanz","loc":"Dubai Maritime City, Dubai","cat":"Danube","dev":"Danube","type":"Apartment","beds":"Studio–4","area":"","num":1200000,"price":"From AED 1,200,000","st":"Off-Plan","del":"Q1 2027","feat":0,"hl":"1,705 apartments · 30/70 payment plan","img":"partners/oceanz","link":"https://danubeproperties.com/portfolio/oceanz/"},
+  {"t":"Fashionz","loc":"Jumeirah Village Triangle, Dubai","cat":"Danube","dev":"Danube","type":"Apartment","beds":"Studio–3","area":"","num":1513000,"price":"From AED 1,513,000","st":"Off-Plan","del":"July 2027","feat":0,"hl":"788 apartments · 30/70 payment plan","img":"partners/fashionz","link":"https://danubeproperties.com/portfolio/fashionz/"},
+  {"t":"Sparklz","loc":"Al Furjan, Dubai","cat":"Danube","dev":"Danube","type":"Apartment","beds":"Studio–3","area":"","num":900000,"price":"From AED 900,000","st":"Off-Plan","del":"Q2 2028","feat":0,"hl":"356 apartments · 30/60 payment plan","img":"partners/sparklz","link":"https://danubeproperties.com/portfolio/sparklz/"},
+  {"t":"V1TER","loc":"Jumeirah Village Circle, Dubai","cat":"Object 1","dev":"Object 1","type":"Apartment","beds":"Studio–3","area":"","num":560000,"price":"From AED 560,000","st":"Off-Plan","del":"Ask us","feat":0,"hl":"25-storey tower with furnished apartments","img":"partners/v1ter","link":"https://object-1.com/project/v1ter/"},
+  {"t":"1WOOD","loc":"Jumeirah Village Circle, Dubai","cat":"Object 1","dev":"Object 1","type":"Apartment","beds":"Studio–2","area":"","num":635136,"price":"From AED 635,136","st":"Off-Plan","del":"Ask us","feat":0,"hl":"17 storeys · Furnished apartments · Coworking space · Pool","img":"partners/1wood","link":"https://object-1.com/project/1wood/"},
+  {"t":"Sky Level 1","loc":"Jumeirah Village Circle, Dubai","cat":"Object 1","dev":"Object 1","type":"Apartment","beds":"1","area":"","num":945000,"price":"From AED 945,000","st":"Off-Plan","del":"Ask us","feat":0,"hl":"Contemporary one-bedroom homes in JVC","img":"partners/sky-level-1","link":"https://object-1.com/project/sky-level-1/"},
+  {"t":"RA1N","loc":"Jumeirah Village Circle, Dubai","cat":"Object 1","dev":"Object 1","type":"Apartment","beds":"1–2","area":"","num":959936,"price":"From AED 959,936","st":"Ready","del":"Completed","feat":0,"hl":"25-storey building in a quiet part of JVC","img":"partners/ra1n","link":"https://object-1.com/project/ra1n-object-1/"},
+  {"t":"LUM1NAR Tower 1","loc":"Jumeirah Village Triangle, Dubai","cat":"Object 1","dev":"Object 1","type":"Apartment","beds":"Ask us","area":"","num":0,"price":"Price on request","st":"Off-Plan","del":"Ask us","feat":0,"hl":"Modern apartments in JVT","img":"partners/lum1nar","link":"https://object-1.com/project/lum1nar-tower-1/"},
+  {"t":"IR1DIAN Park","loc":"Jumeirah Village Circle, Dubai","cat":"Object 1","dev":"Object 1","type":"Apartment","beds":"Ask us","area":"","num":0,"price":"Price on request","st":"Off-Plan","del":"Ask us","feat":0,"hl":"Low-rise homes with landscaped gardens, pool and gym","img":"partners/ir1dian","link":"https://object-1.com/project/ir1dian-park/"}
 ];
 const UPDATES = [
   {p:'Burj Azizi',loc:'Sheikh Zayed Road, Dubai',pr:18,st:'Under Construction',del:'Q4 2028',u:"As of May 2026: Raft foundation & 9-basement automated car park underway with ~750 workers on site daily. Extensive foundation & structural work progressing. Tower to reach 725m — world's 2nd tallest.",d:'Oct 2026',link:'https://www.azizidevelopments.com/en'},
@@ -77,8 +89,12 @@ if (!reduced && Lenis) {
   lenis = new Lenis({ duration: 1.15, easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smoothWheel: true });
   lenis.stop();
 }
-/* the page opens on Level 24 (the Waterfront); scrolling up from there reaches Level G and the film */
+/* the page opens on Level 24 (the villas); scrolling up from there reaches Level G and the film */
 const level24Y = () => { const j = $('#home'); return Math.round(j.offsetTop + (j.offsetHeight - innerHeight) / (j.querySelectorAll('.scene').length - 1)); };
+let pinnedY = -1;
+const pinOpen = () => { pinnedY = level24Y(); if (lenis) lenis.scrollTo(pinnedY, { immediate: true, force: true }); else window.scrollTo(0, pinnedY); };
+/* a phone's address bar or a rotated screen changes the height: if nobody has scrolled yet, stay exactly on the first picture */
+addEventListener('resize', () => { if (pinnedY >= 0 && Math.abs(scrollY - pinnedY) < 4) requestAnimationFrame(() => { if (lenis) lenis.resize(); pinOpen(); }); });
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 const goTo = target => {
   if (target === '#home') { if (lenis) lenis.scrollTo(level24Y(), { duration: 1.6 }); else window.scrollTo({ top: level24Y(), behavior: reduced ? 'auto' : 'smooth' }); return; }
@@ -112,7 +128,7 @@ const minT = reduced ? 200 : 1700;
   document.body.classList.remove('is-loading');
   document.body.classList.add('is-ready');
   if (lenis) lenis.start();
-  if (!location.hash && scrollY < 5) { if (lenis) lenis.scrollTo(level24Y(), { immediate: true, force: true }); else window.scrollTo(0, level24Y()); }
+  if (!location.hash && scrollY < 5) pinOpen();
   setTimeout(() => loader.classList.add('is-gone'), 1500);
   /* fetch the remaining pictures two at a time while the browser is idle, so nothing is blank later and scrolling never waits */
   const idle = window.requestIdleCallback || (fn => setTimeout(fn, 120));
@@ -135,6 +151,16 @@ function setStep(s) {
   jtexts.forEach((t, i) => t.classList.toggle('is-on', i === s));
   scenes.forEach((sc, i) => sc.classList.toggle('is-active', i === s));
   levelName.textContent = scenes[s].dataset.name;
+  journey.classList.toggle('on-camp', s === 3);
+  if (s === 0) tkCount();
+}
+/* the landing ticket counts up to the number of projects each time the landing text comes on */
+function tkCount() {
+  const el = document.getElementById('tkN'); if (!el) return;
+  const n = PROJECTS.length, pad = v => String(v).padStart(2, '0'), run = (tkCount.run = (tkCount.run || 0) + 1);
+  if (reduced) { el.textContent = pad(n); return; }
+  el.textContent = pad(0);
+  setTimeout(() => { const s = performance.now(); (function f(t) { if (run !== tkCount.run) return; const k = clamp((t - s) / 1100), e = 1 - Math.pow(1 - k, 3); el.textContent = pad(Math.round(n * e)); if (k < 1) requestAnimationFrame(f); })(s); }, 450);
 }
 const heroVid = $('#heroVid');
 if (heroVid) heroVid.muted = true; // React does not write the muted attribute; autoplay needs it
@@ -153,7 +179,7 @@ function updateJourney() {
   if (r.bottom < 0 || r.top > innerHeight) { heroPlay(false); return false; }
   const p = clamp(-r.top / total), idx = p * N;
   scenes.forEach((sc, i) => {
-    const a = i === 0 ? 1 : clamp((idx - (i - .4)) / .4);
+    const a = i === 0 ? 1 : clamp((idx - (i - .46)) / .28);
     const life = clamp((idx - (i - .4)) / 1.4);
     const ea = 1 - Math.pow(1 - a, 3), gap = ((1 - ea) * 50).toFixed(2);
     const c = sc._c || (sc._c = {});
@@ -161,9 +187,9 @@ function updateJourney() {
     if (clip !== null && clip !== c.clip) { sc.style.clipPath = clip; c.clip = clip; }
     const vis = (idx > i + 1.05 || a === 0) ? 'hidden' : 'visible';
     if (vis !== c.vis) { sc.style.visibility = vis; c.vis = vis; }
-    if (vis === 'visible') { const tf = `scale(${(1.04 + .28 * (i === 0 ? clamp(idx / 1) : life)).toFixed(3)})`; if (tf !== c.tf) { sc.firstElementChild.style.transform = tf; c.tf = tf; } }
+    if (vis === 'visible') { const tf = `scale(${((i === 3 ? 1 : 1.04) + (i === 3 ? .06 : .28) * (i === 0 ? clamp(idx / 1) : life)).toFixed(3)})`; if (tf !== c.tf) { sc.firstElementChild.style.transform = tf; c.tf = tf; } }
   });
-  heroPlay(idx < .97);
+  heroPlay(idx < .84);
   setStep(Math.min(N, Math.floor(idx + .2)));
   const lo = Math.floor(idx), hi = Math.min(N, lo + 1);
   const lv = Math.round(lerp(levels[lo], levels[hi], idx - lo));
@@ -188,7 +214,7 @@ function drawDust() {
     p.y -= p.v; p.w += .01; p.x += Math.sin(p.w) * .2;
     if (p.y < -5) { p.y = dH + 5; p.x = Math.random() * dW; }
     dctx.globalAlpha = p.a * (.6 + .4 * Math.sin(p.w * 2));
-    dctx.fillStyle = '#ecd3a0';
+    dctx.fillStyle = '#b3dbfd';
     dctx.beginPath(); dctx.arc(p.x, p.y, p.r, 0, 6.283); dctx.fill();
   }
 }
@@ -200,7 +226,7 @@ $('#finder').addEventListener('submit', e => {
   const loc = $('#fLoc').value, type = $('#fType').value.toLowerCase(), bud = $('#fBud').value;
   const list = PROJECTS.filter(p =>
     (!loc || p.loc.includes(loc)) && (!type || p.type.toLowerCase().includes(type)) &&
-    (!bud || (bud === '1' ? p.num <= 1e6 : bud === '2' ? p.num > 1e6 && p.num <= 3e6 : p.num > 3e6)));
+    (!bud || p.num && (bud === '1' ? p.num <= 1e6 : bud === '2' ? p.num > 1e6 && p.num <= 3e6 : p.num > 3e6)));
   if (list.length) {
     $$('.chip').forEach(c => c.classList.remove('is-on'));
     setProjects(list);
@@ -301,13 +327,13 @@ let pc = 0, match = P.map(() => true);
 ring.innerHTML = P.map((p, i) => `
   <article class="rc" data-i="${i}" aria-label="${esc(p.t)}">
     <img src="${img(p.img)}" alt="${esc(p.t)}" loading="lazy" draggable="false">
-    <div class="rc__tags"><span class="pill${p.st === 'Ready' ? ' pill--ready' : ''}">${p.st}</span>${p.feat ? '<span class="pill pill--feat">Featured</span>' : ''}</div>
+    <div class="rc__tags"><span class="pill${p.st === 'Ready' ? ' pill--ready' : ''}">${p.st}</span><span class="pill pill--feat">${p.dev}</span></div>
     <button class="rc__exp" data-act="expand" aria-label="Open details for ${esc(p.t)}"><svg><use href="#i-expand"/></svg></button>
     <div class="rc__mini"><b>${esc(p.t)}</b><span>${esc(p.loc.split(',')[0])}</span></div>
     <div class="rc__glass">
       <h3>${esc(p.t)}</h3><p class="rc__loc"><svg><use href="#i-pin"/></svg>${esc(p.loc)}</p>
       <p class="rc__price">${p.price}</p>
-      <div class="rc__meta"><span title="Bedrooms"><svg><use href="#i-bed"/></svg>${p.beds}</span><span title="Area"><svg><use href="#i-area"/></svg>${sqft(p.area)}</span><span title="Delivery"><svg><use href="#i-cal"/></svg>${p.del}</span></div>
+      <div class="rc__meta"><span title="Bedrooms"><svg><use href="#i-bed"/></svg>${p.beds}</span>${p.area ? `<span title="Area"><svg><use href="#i-area"/></svg>${sqft(p.area)}</span>` : ""}<span title="Delivery"><svg><use href="#i-cal"/></svg>${p.del}</span></div>
       <div class="rc__act"><a class="btn btn--petrol" href="${waText(`Hello SAI Properties, I am interested in ${p.t} (${p.loc}).`)}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Enquire</a>
       <a class="btn btn--line" href="${p.link}" target="_blank" rel="noopener">Official site</a></div>
     </div>
@@ -317,21 +343,22 @@ dots.innerHTML = P.map(p => `<button aria-label="Show ${esc(p.t)}"></button>`).j
 const dotEls = $$('button', dots);
 function layoutRing() {
   const cw = cards[0].offsetWidth, mob = ring.clientWidth < 700;
-  const X = mob ? [0, cw * .78, cw * 1.45, cw * 2] : [0, cw * .74, cw * 1.36, cw * 1.9];
-  const S = [1, .86, .72, .6];
+  const X = mob ? [0, cw * .78, cw * 1.45, cw * 2, cw * 2] : [0, cw * .74, cw * 1.36, cw * 1.87, cw * 2.2];
+  const S = [1, .86, .72, .6, .5], live = P.map((_, i) => i).filter(i => match[i]), at = Math.max(0, live.indexOf(pc)), far = !mob && live.length > 6 && ring.clientWidth >= cw * 4.3 ? 3 : 2;
   cards.forEach((c, i) => {
-    let d = ((i - pc) % PN + PN) % PN; if (d > PN / 2) d -= PN;
-    const ad = Math.min(3, Math.abs(d)), sg = Math.sign(d);
+    const k = live.indexOf(i), L = live.length; let d = k < 0 ? 9 : ((k - at) % L + L) % L; if (k >= 0 && d > L / 2) d -= L;
+    const ad = Math.min(far + 1, Math.abs(d)), sg = Math.sign(d);
+    c.style.visibility = k < 0 ? 'hidden' : '';
     c.style.transform = `translateX(${sg * X[ad]}px) scale(${S[ad]})`;
-    c.style.opacity = ad > 2 ? 0 : 1;
+    c.style.opacity = ad > far ? 0 : 1;
     c.style.zIndex = 10 - ad;
-    c.style.pointerEvents = ad > 2 ? 'none' : '';
+    c.style.pointerEvents = ad > far ? 'none' : '';
     c.classList.toggle('is-c', d === 0);
     c.classList.toggle('is-dim', !match[i]);
-    c.setAttribute('aria-hidden', ad > 2);
+    c.setAttribute('aria-hidden', ad > far);
     $$('a,button', c).forEach(f => f.tabIndex = d === 0 ? 0 : -1);
   });
-  dotEls.forEach((b, i) => { b.classList.toggle('is-on', i === pc); b.classList.toggle('is-dim', !match[i]); });
+  dotEls.forEach((b, i) => { b.classList.toggle('is-on', i === pc); b.hidden = !match[i]; });
   pBack(cards[pc].querySelector('img').currentSrc || cards[pc].querySelector('img').src);
 }
 function pBack(src) {
@@ -360,8 +387,23 @@ dots.addEventListener('click', e => { const b = e.target.closest('button'); if (
 $$('.chip').forEach(c => c.addEventListener('click', () => {
   $$('.chip').forEach(x => x.classList.toggle('is-on', x === c)); fMsg.textContent = '';
   const f = c.dataset.f;
-  setProjects(P.filter(p => f === 'All' || p.st === f || p.cat === f));
+  setProjects(P.filter(p => f === 'All' || p.st === f || p.dev === f));
 }));
+/* developer panels: the pointer or the keyboard opens one; on touch the first tap opens and the second goes to its projects */
+const dvs = $$('.dv'), openDv = b => dvs.forEach(x => x.classList.toggle('is-open', x === b));
+dvs.forEach(b => {
+  b.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') openDv(b); });
+  b.addEventListener('focus', () => { if (b.matches(':focus-visible')) openDv(b); });
+});
+/* a fully clipped panel never counts as visible, so the row tells them when to rise */
+new IntersectionObserver((es, o) => { if (es.some(e => e.isIntersecting)) { dvs.forEach(x => x.classList.add('in')); o.disconnect(); } }, { threshold: .18 }).observe($('.devs__row'));
+dvs.forEach(b => b.addEventListener('click', () => { if (!b.classList.contains('is-open')) {
+  /* stacked on a phone, the panel closing above pulls this one up: follow it so its top stays on screen */
+  const was = dvs.find(x => x.classList.contains('is-open')), stacked = getComputedStyle(b.parentElement).flexDirection === 'column';
+  const top = b.getBoundingClientRect().top - (stacked && was && dvs.indexOf(was) < dvs.indexOf(b) ? was.offsetHeight - b.offsetHeight : 0);
+  openDv(b);
+  if (stacked && top < 90) { const y = scrollY + top - 90; if (lenis) lenis.scrollTo(y, { duration: .85 }); else window.scrollTo(0, y); }
+  return; }  const c = $$('.chip').find(x => x.dataset.f === b.dataset.dev); c && c.click(); goTo('#projects'); }));
 ring.addEventListener('keydown', e => {
   if (e.key === 'ArrowRight') { e.preventDefault(); stepP(1); }
   if (e.key === 'ArrowLeft') { e.preventDefault(); stepP(-1); }
@@ -384,7 +426,7 @@ const dlg = $('#pdlg');
 function openDlg(p) {
   $('#dlgImg').src = img(p.img); $('#dlgImg').alt = p.t;
   $('#dlgK').textContent = `${p.st}, delivery ${p.del}`; $('#dlgT').textContent = p.t; $('#dlgL').textContent = p.loc;
-  $('#dlgG').innerHTML = [['Starting price', p.price.replace('From ', '')], ['Type', p.type], ['Bedrooms', p.beds], ['Area', sqft(p.area)]].map(([k, v]) => `<div><small>${k}</small><b>${esc(v)}</b></div>`).join('');
+  $('#dlgG').innerHTML = [['Starting price', p.price.replace('From ', '')], ['Type', p.type], ['Bedrooms', p.beds], ['Area', p.area ? sqft(p.area) : 'Ask us']].map(([k, v]) => `<div><small>${k}</small><b>${esc(v)}</b></div>`).join('');
   $('#dlgH').textContent = p.hl.replace(/ · /g, ', ');
   $('#dlgWa').href = waText(`Hello SAI Properties, I am interested in ${p.t} (${p.loc}).`);
   $('#dlgSite').href = p.link;
@@ -431,6 +473,14 @@ floPanels.forEach((p, n) => {
   }, 3600), n * 1200);
 });
 
+/* ---------------- featured: one project from each developer ---------------- */
+$$('#fDev button').forEach(b => b.addEventListener('click', () => {
+  $$('#fDev button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  $$('#florence .wrap>[data-fp]').forEach(p => p.hidden = p.dataset.fp !== b.dataset.fp);
+}));
+$$('.fp').forEach(p => { const big = $('.fp__big', p), cap = $('figcaption', p), th = $$('.fp__th button', p);
+  th.forEach(b => b.addEventListener('click', () => { th.forEach(x => x.setAttribute('aria-pressed', x === b)); big.src = b.firstElementChild.src; big.alt = b.dataset.alt; cap.textContent = b.dataset.cap; })); });
+
 /* ---------------- florence: amenities ---------------- */
 const amenList = $('#amenList');
 const showAmen = i => { amenList.innerHTML = AMEN[i].map((a, k) => `<li style="animation-delay:${k * 50}ms">${esc(a)}</li>`).join(''); };
@@ -441,34 +491,38 @@ $$('.amen .tabs button, .tabs[role=tablist] button').forEach(b => b.addEventList
 }));
 
 /* ---------------- updates: spotlight + list ---------------- */
-const UIMG = { 'Burj Azizi': 'u2', 'Azizi Venice': 'p-venice', 'Azizi Riviera Beachfront I': 'p-riviera', 'Azizi Creek Views III': 'p-creek', 'Azizi Rivière Rêve': 'p-reve', 'Azizi Central': 'u4', 'Azizi Florence': 'florence-park', 'Azizi Mina': 'p-mina', 'Azizi Royal Bay': 'p-royalbay' };
+/* Danube and Object 1 sites, mixed in so every developer shows near the top */
+{ const D = [{"dev":"Danube","p":"Shahrukhz Residences","loc":"Dubai Maritime City, Dubai","pr":12,"st":"Under Construction","del":"Q4 2029","u":"Shoring is complete, piling is nearly done and excavation is in progress. The main contractor is on board and has started work.","d":"30 Nov 2026","link":"https://danubeproperties.com/construction/shahrukhz/","stage":"Foundations"},{"dev":"Danube","p":"Oceanz","loc":"Dubai Maritime City, Dubai","pr":56,"st":"Advanced Construction","del":"Q1 2027","u":"Tower 1 slabs are complete. Tower 2 has reached level 41 and Tower 3 level 18, with block work, plaster and paint following behind.","d":"30 Nov 2026","link":"https://danubeproperties.com/construction/oceanz/","stage":"Structure"},{"dev":"Danube","p":"Fashionz","loc":"Jumeirah Village Triangle, Dubai","pr":50,"st":"Advanced Construction","del":"July 2027","u":"The 29th floor slab is being cast. Block work has reached the 23rd floor and internal finishes have started.","d":"30 Nov 2026","link":"https://danubeproperties.com/construction/fashionz/","stage":"Structure"},{"dev":"Danube","p":"Diamondz","loc":"Jumeirah Lake Towers, Dubai","pr":35,"st":"Under Construction","del":"Nov 2027","u":"Foundations are complete. Podium 10 of Wing A and podium 6 of Wing B are cast, with all major subcontractors on board.","d":"30 Nov 2026","link":"https://danubeproperties.com/construction/diamondz/","stage":"Podium"},{"dev":"Danube","p":"Bayz101","loc":"Business Bay, Dubai","pr":27,"st":"Under Construction","del":"June 2028","u":"Shoring, piling and excavation are complete. The main contractor is building the substructure.","d":"30 Nov 2026","link":"https://danubeproperties.com/construction/bayz101/","stage":"Substructure"},{"dev":"Danube","p":"Sparklz","loc":"Al Furjan, Dubai","pr":18,"st":"Under Construction","del":"Q2 2028","u":"Enabling works are complete, the substructure is nearly finished and the first podium slab is partly cast.","d":"30 Nov 2026","link":"https://danubeproperties.com/construction/sparklz/","stage":"Substructure"}], O = [{"dev":"Object 1","p":"RA1N","loc":"Jumeirah Village Circle, Dubai","pr":100,"st":"Completed","del":"Completed","u":"The 25-storey building in JVC is finished. Ask us which homes are available now.","link":"https://object-1.com/project/ra1n-object-1/"},{"dev":"Object 1","p":"1WOOD","loc":"Jumeirah Village Circle, Dubai","pr":null,"st":"Under Construction","del":"Ask us","u":"Work is under way on the 17-storey building. Object 1 shares progress by video, so you can see the site for yourself.","link":"https://www.youtube.com/watch?v=D57Pnxuu10k","stage":"On site"},{"dev":"Object 1","p":"LUM1NAR Towers","loc":"Jumeirah Village Triangle, Dubai","pr":null,"st":"Under Construction","del":"Ask us","u":"Work is under way on the LUM1NAR towers. Watch the latest site video from Object 1.","link":"https://www.youtube.com/watch?v=3KelDC3aEDM","stage":"On site"},{"dev":"Object 1","p":"EVERGR1N House","loc":"Jumeirah Garden City, Dubai","pr":null,"st":"Under Construction","del":"Ask us","u":"Work is under way in Jumeirah Garden City. Watch the latest site video from Object 1.","link":"https://www.youtube.com/watch?v=59AD3FpCLJE","stage":"On site"}], A = UPDATES.splice(0); A.forEach(u => u.dev = 'Azizi');
+  for (let k = 0; k < Math.max(A.length, D.length, O.length); k++) [D[k], A[k], O[k]].forEach(u => u && UPDATES.push(u)); }
+const UIMG = { 'Shahrukhz Residences': 'partners/shahrukhz', 'Oceanz': 'partners/oceanz', 'Fashionz': 'partners/fashionz', 'Diamondz': 'partners/diamondz', 'Bayz101': 'partners/bayz101', 'Sparklz': 'partners/sparklz', 'RA1N': 'partners/ra1n', '1WOOD': 'partners/1wood', 'LUM1NAR Towers': 'partners/lum1nar', 'EVERGR1N House': 'partners/evergr1n', 'Burj Azizi': 'u2', 'Azizi Venice': 'p-venice', 'Azizi Riviera Beachfront I': 'p-riviera', 'Azizi Creek Views III': 'p-creek', 'Azizi Rivière Rêve': 'p-reve', 'Azizi Central': 'u4', 'Azizi Florence': 'florence-park', 'Azizi Mina': 'p-mina', 'Azizi Royal Bay': 'p-royalbay' };
 const ub = $('#ub'), urows = $('#urows'), sImg = $('#sImg'), sArc = $('#sArc');
 const stClass = s => ({ 'Under Construction': 'uc', 'Advanced Construction': 'adv', 'New Launch': 'new', 'Completed': 'done' })[s];
 let uSel = 0, uShown = false, uF = 'All';
 const STAGE = { uc: 'Structure', adv: 'Fit-out', new: 'Site prep', done: 'Handed over' };
-const uMatch = u => uF === 'All' || (uF === 'Building' ? /Construction/.test(u.st) : u.st === uF);
+const uMatch = u => uF === 'All' || u.dev === uF;
 function spot(i) {
   uSel = i; const u = UPDATES[i], c = stClass(u.st);
   $$('.cu__row', urows).forEach(b => b.setAttribute('aria-pressed', +b.dataset.i === i));
   sImg.classList.add('is-swap');
   setTimeout(() => { sImg.src = img(UIMG[u.p]); sImg.alt = u.p; sImg.classList.remove('is-swap'); }, 110);
   const st = $('#sSt'); st.className = 'cu__st cu__st--' + c; st.textContent = u.st;
-  $('#sDate').textContent = 'Updated ' + u.d; $('#sName').textContent = u.p; $('#sLoc').textContent = u.loc;
-  $('#sDel').textContent = u.del; $('#sStage').textContent = STAGE[c]; $('#sTxt').textContent = u.u; $('#sLink').href = u.link;
+  $('#sDate').textContent = u.d ? 'Updated ' + u.d : u.pr ? 'Completed' : 'Site video'; $('#sName').textContent = u.p; $('#sLoc').textContent = u.loc;
+  $('#sDel').textContent = u.del; $('#sStage').textContent = u.stage || STAGE[c]; $('#sTxt').textContent = u.u; $('#sLink').href = u.link;
   const g = $('.cu__glass'); g.classList.remove('swap'); void g.offsetWidth; g.classList.add('swap');
   const pct = $('#sPct');
-  if (uShown) { sArc.style.strokeDashoffset = 326.73 * (1 - u.pr / 100); pct.textContent = u.pr; }
+  if (uShown) { sArc.style.strokeDashoffset = 326.73 * (1 - (u.pr || 0) / 100); pct.textContent = u.pr == null ? '' : u.pr; }
+  $('.cu__glass').classList.toggle('no-pct', u.pr == null); $('#sLink').firstChild.textContent = u.pr == null ? 'Watch the site video ' : 'Official page ';
 }
 function renderUpdates(f) {
   uF = f;
-  const order = UPDATES.map((u, i) => i).sort((x, y) => uMatch(UPDATES[y]) - uMatch(UPDATES[x]));
+  const order = UPDATES.map((u, i) => i).filter(i => uMatch(UPDATES[i]));
   urows.innerHTML = order.map((i, k) => { const u = UPDATES[i], on = uMatch(u), c = stClass(u.st);
     const pill = u.pr === 100 ? 'Handed over' : esc(u.del.replace(/ \(.*\)/, ''));
-    return '<button class="cu__row' + (on ? '' : ' is-off') + '" data-i="' + i + '" aria-pressed="false" style="--p:' + u.pr + '%;--k:' + k + '"' + (on ? '' : ' tabindex="-1"') + '>'
+    return '<button class="cu__row' + (on ? '' : ' is-off') + '" data-i="' + i + '" aria-pressed="false" style="--p:' + (u.pr || 0) + '%;--k:' + k + '"' + (on ? '' : ' tabindex="-1"') + '>'
       + '<img src="' + img(UIMG[u.p]) + '" alt="" loading="lazy">'
       + '<span class="cu__nm"><b>' + esc(u.p) + '</b><small>' + esc(u.loc) + '</small></span>'
       + '<span class="cu__pill cu__pill--' + c + '">' + pill + '</span>'
-      + '<em>' + u.pr + '%</em><span class="cu__bar"><i></i></span></button>'; }).join('');
+      + '<em>' + (u.pr == null ? 'Video' : u.pr + '%') + '</em><span class="cu__bar"><i></i></span></button>'; }).join('');
   spot(order[0]);
   if (ub.classList.contains('is-in')) { ub.classList.remove('is-in'); void ub.offsetWidth; requestAnimationFrame(() => ub.classList.add('is-in')); }
 }
@@ -590,7 +644,7 @@ $$('.wv__in,.director,.gw,.mo--card').forEach(g => {
 });
 
 /* ---------------- scroll reveals: blocks rise in sequence inside each group ---------------- */
-const RV = '.finder,.why__img,.wv,.director,.minis>div,.mo,.xp__p,.opanel,.ring,.dockrow,.flo__panels,.flo__stats>div,.ftabs,.spot,.ulist,.vmain,.vitem,.ct__card,.form,.map,.usum>div';
+const RV = '.dv,.finder,.why__img,.wv,.director,.minis>div,.mo,.xp__p,.opanel,.ring,.dockrow,.flo__panels,.flo__stats>div,.ftabs,.spot,.ulist,.vmain,.vitem,.ct__card,.form,.map,.usum>div';
 $$(RV).forEach(el => {
   if (el.classList.contains('wv')) return;
   el.classList.add('rv');
@@ -654,8 +708,10 @@ const vcard = $('#vcard'), vin = $('.vcard__inner', vcard);
 let flipped = false, vrx = 0, vry = 0;
 const setCard = () => { vin.style.transform = `rotateY(${(flipped ? 180 : 0) + vry}deg) rotateX(${vrx}deg)`; };
 const flip = () => { flipped = !flipped; vcard.classList.toggle('is-flipped', flipped); setCard(); };
-vcard.addEventListener('click', flip);
-vcard.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } });
+let turned = false;
+vcard.addEventListener('click', () => { turned = true; flip(); });
+new IntersectionObserver((es, o) => { if (!es[0].isIntersecting) return; o.disconnect(); setTimeout(() => { if (!turned) { turned = true; flip(); } }, reduced ? 0 : 1300); }, { threshold: .75 }).observe(vcard);
+vcard.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); turned = true; flip(); } });
 if (fine && !reduced) {
   vcard.addEventListener('pointermove', e => {
     const b = vcard.getBoundingClientRect(); const x = (e.clientX - b.left) / b.width - .5, y = (e.clientY - b.top) / b.height - .5;
@@ -667,10 +723,30 @@ if (fine && !reduced) {
 }
 $('#saveContact').addEventListener('click', e => {
   e.preventDefault();
-  const v = ['BEGIN:VCARD', 'VERSION:3.0', 'N:Vaikunthan;K.;;;', 'FN:K. Vaikunthan', 'ORG:SAI Properties FZ-LLC', 'TITLE:Coordinator Director', 'TEL;TYPE=CELL:+971567986455', 'EMAIL:saipropertiesfzllc@gmail.com', 'ADR;TYPE=WORK:;Office No-117, 1st Floor;AlArif Shipping Building, Port Saeed, Deira;Dubai;;;UAE', 'URL:https://www.vaikunthan.com/', 'END:VCARD'].join('\r\n');
+  const v = ['BEGIN:VCARD', 'VERSION:3.0', 'N:Vaikunthan;K.;;;', 'FN:K. Vaikunthan', 'ORG:SAI Properties FZ-LLC', 'TITLE:Coordinator Director', 'TEL;TYPE=CELL:+971567986455', 'EMAIL:saipropertiesfzllc@gmail.com', 'ADR;TYPE=WORK:;M-41;Abdulla Kamber Business Center Building, Hor Al Anz, Deira;Dubai;;;UAE', 'URL:https://www.vaikunthan.com/', 'END:VCARD'].join('\r\n');
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([v], { type: 'text/vcard' })); a.download = 'K-Vaikunthan-SAI-Properties.vcf'; a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 });
+
+/* ---------------- call and email: phones open their own apps; computers get options that always work ---------------- */
+const MAIL = 'saipropertiesfzllc@gmail.com', TEL = '+971 56 798 6455';
+const onPhone = () => matchMedia('(pointer:coarse)').matches;
+const gmail = (su, body) => `https://mail.google.com/mail/?view=cm&fs=1&to=${MAIL}&su=${encodeURIComponent(su)}&body=${encodeURIComponent(body)}`;
+const reach = $('#reach');
+function openReach(kind) {
+  const call = kind === 'call', val = call ? TEL : MAIL, a = $('#reachA'), b = $('#reachB'), cp = $('#reachC');
+  $('#reachL').textContent = call ? 'Call or message us' : 'Email us'; $('#reachT').textContent = val;
+  a.textContent = call ? 'Message on WhatsApp' : 'Write in Gmail'; a.href = call ? waText('Hello SAI Properties, please call me back.') : gmail('Property enquiry', 'Hello SAI Properties,\n\n');
+  b.textContent = call ? 'Call from this computer' : 'Use my email app'; b.href = call ? 'tel:+971567986455' : 'mailto:' + MAIL;
+  cp.textContent = call ? 'Copy number' : 'Copy email address';
+  cp.onclick = async () => { try { await navigator.clipboard.writeText(val); } catch { const t = document.createElement('textarea'); t.value = val; reach.append(t); t.select(); document.execCommand('copy'); t.remove(); } cp.textContent = 'Copied'; };
+  reach.showModal();
+}
+addEventListener('click', e => {
+  const l = e.target.closest && e.target.closest('a[href^="tel:"],a[href^="mailto:"]'); if (!l || l.id === 'reachB' || l.closest('#fStatus') || onPhone()) return;
+  e.preventDefault(); e.stopPropagation(); openReach(l.href.startsWith('tel:') ? 'call' : 'mail');
+}, true);
+reach.addEventListener('click', e => { if (e.target === reach || e.target.closest('.reach__x')) reach.close(); });
 
 /* ---------------- form ---------------- */
 const form = $('#ctForm'), fStatus = $('#fStatus');
@@ -688,16 +764,32 @@ const compose = () => {
   const g = id => $('#' + id).value.trim();
   return `Hello SAI Properties,\n\nName: ${g('f-name')}\nEmail: ${g('f-email')}${g('f-phone') ? `\nPhone: ${g('f-phone')}` : ''}${g('f-int') ? `\nInterested in: ${g('f-int')}` : ''}\n\n${g('f-msg')}`;
 };
-form.addEventListener('submit', e => {
+/* the form emails itself through FormSubmit; if that cannot go out, the visitor still gets a way to send it */
+const sendBtn = $('#sendMail'), sendLbl = $('span', sendBtn);
+form.addEventListener('submit', async e => {
   e.preventDefault();
+  if (sendBtn.disabled) return;
+  if (!check()) { fStatus.textContent = 'Please fix the highlighted fields.'; return; }
+  const g = id => $('#' + id).value.trim(), su = 'Property enquiry from ' + g('f-name');
+  sendBtn.disabled = true; sendLbl.textContent = 'Sending'; fStatus.textContent = '';
+  const stop = new AbortController(), t = setTimeout(() => stop.abort(), 20000);
+  let sent = false, why = '';
+  try {
+    const r = await fetch('https://formsubmit.co/ajax/' + MAIL, { method: 'POST', signal: stop.signal, headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({ name: g('f-name'), email: g('f-email'), phone: g('f-phone') || 'Not given', interest: g('f-int') || 'Not given', message: g('f-msg'), _subject: su, _replyto: g('f-email'), _template: 'table', _url: location.origin + location.pathname, _honey: $('#f-hp').value }) });
+    const d = await r.json(); sent = r.ok && String(d.success) === 'true'; if (!sent) why = d.message || 'Error ' + r.status;
+  } catch (x) { why = x.name === 'AbortError' ? 'No answer from FormSubmit in 20 seconds.' : 'FormSubmit could not be reached.'; }
+  clearTimeout(t); sendBtn.disabled = false; sendLbl.textContent = 'Send message';
+  if (sent) { form.reset(); fStatus.textContent = 'Thank you. Your message has reached us, and we will reply within 24 hours.'; return; }
+  const l = document.createElement('a'); l.className = 'link'; l.target = '_blank'; l.rel = 'noopener'; l.textContent = 'Send it from your own email';
+  l.href = onPhone() ? `mailto:${MAIL}?subject=${encodeURIComponent(su)}&body=${encodeURIComponent(compose())}` : gmail(su, compose());
+  fStatus.replaceChildren('Your message did not go out. ', l, ' or use the WhatsApp button.');
+  if (['localhost', '127.0.0.1'].includes(location.hostname)) { const n = document.createElement('small'); n.style.cssText = 'display:block;margin-top:8px;font-size:13px'; n.textContent = 'Test note, hidden on the live site: ' + why; fStatus.append(n); }
+});
+$('#sendWa').addEventListener('click', () => {
   if (!check()) { fStatus.textContent = 'Please fix the highlighted fields.'; return; }
   window.open(waText(compose()), '_blank', 'noopener');
   fStatus.textContent = 'WhatsApp is opening with your message. Press send there to reach us.';
-});
-$('#sendMail').addEventListener('click', () => {
-  if (!check()) { fStatus.textContent = 'Please fix the highlighted fields.'; return; }
-  location.href = `mailto:saipropertiesfzllc@gmail.com?subject=${encodeURIComponent('Property enquiry from ' + $('#f-name').value.trim())}&body=${encodeURIComponent(compose())}`;
-  fStatus.textContent = 'Your email app is opening with the message ready.';
 });
 
 /* ---------------- video lightbox + oval ---------------- */
@@ -706,10 +798,22 @@ function closeLb() { if (lb.hidden) return; lb.hidden = true; lbIn.innerHTML = '
 const ytFrame = () => { const f = document.createElement('iframe'); f.src = 'https://www.youtube-nocookie.com/embed/_Zob0a89-Ew?autoplay=1&rel=0&modestbranding=1&playsinline=1'; f.title = 'Azizi Venice, Dubai: video tour'; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.referrerPolicy = 'strict-origin-when-cross-origin'; return f; };
 /* the tour plays inside its own frame on the page */
 const vmainEl = $('#vmain');
+const tour = { id: '_Zob0a89-Ew', t: 'Azizi Venice video tour' };
+/* put another film in the main frame; play it at once when the visitor picked that film */
+function setTour(id, t, im, play) {
+  tour.id = id; tour.t = t; const f = vmainEl.querySelector('iframe'); f && f.remove(); vmainEl.classList.remove('is-playing');
+  const pic = vmainEl.querySelector('img'); pic.src = im; pic.alt = t; $('#vTag').textContent = t; $('#vPlay').setAttribute('aria-label', 'Play ' + t);
+  if (play) playTour(false);
+}
+$$('#vDev button').forEach(b => b.addEventListener('click', () => {
+  $$('#vDev button').forEach(x => x.setAttribute('aria-pressed', x === b)); $$('.vlist').forEach(l => l.hidden = l.dataset.v !== b.dataset.v);
+  setTour(b.dataset.yt, b.dataset.t, b.dataset.im, false);
+}));
+$$('.vy').forEach(b => b.addEventListener('click', () => { setTour(b.dataset.yt, b.dataset.t, b.querySelector('img').src, true); vmainEl.getBoundingClientRect().top < 70 && goTo('#vmain'); }));
 function playTour(muted) {
   if (vmainEl.classList.contains('is-playing')) return;
-  const f = ytFrame();
-  if (muted) f.src = 'https://www.youtube-nocookie.com/embed/_Zob0a89-Ew?autoplay=1&mute=1&loop=1&playlist=_Zob0a89-Ew&rel=0&modestbranding=1&playsinline=1&enablejsapi=1';
+  const f = ytFrame(); f.title = tour.t;
+  f.src = `https://www.youtube-nocookie.com/embed/${tour.id}?autoplay=1&rel=0&modestbranding=1&playsinline=1` + (muted ? `&mute=1&loop=1&playlist=${tour.id}&enablejsapi=1` : '');
   f.addEventListener('load', () => setTimeout(() => f.classList.add('is-live'), 700));
   vmainEl.classList.add('is-playing'); vmainEl.append(f);
 }

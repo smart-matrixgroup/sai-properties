@@ -7,7 +7,7 @@ export default function Footer() {
           <path d="M0,480C260,430 480,380 700,410C920,440 1120,330 1440,290L1440,360C1160,380 960,500 720,500C480,500 280,470 0,540Z" fill="url(#rbB)" />
         </g>
         <g className="ribbon__b">
-          <image href="assets/img/rb-glow.png" x="-40" y="0" width="1520" height="600" preserveAspectRatio="none" />
+          <image href="assets/img/rb-glow-blue.png" x="-40" y="0" width="1520" height="600" preserveAspectRatio="none" />
           <path d="M0,430C240,360 420,300 640,340C860,380 1020,250 1440,170" fill="none" stroke="url(#rbL)" strokeWidth="1.4" />
           <path d="M0,525C300,475 560,425 820,452C1060,478 1240,402 1440,362" fill="none" stroke="url(#rbG)" strokeWidth="1.6" />
         </g>
@@ -39,7 +39,7 @@ export default function Footer() {
             <p className="review__p">Your review takes less than a minute and helps other buyers find an agent they can trust.</p>
           </div>
           {" "}
-          <a className="review__btn" id="reviewLink" href="https://www.google.com/search?q=SAI+Properties+FZ-LLC+Port+Saeed+Dubai+reviews" target="_blank" rel="noopener">
+          <a className="review__btn" id="reviewLink" href="https://www.google.com/search?q=SAI+Properties+FZ-LLC+Hor+Al+Anz+Dubai+reviews" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.4 1.1 6.2L12 17.1 6.4 20l1.1-6.2L2.9 9.4l6.3-.9z" />
             </svg>
@@ -80,7 +80,7 @@ export default function Footer() {
                 </svg>
               </a>
               {" "}
-              <a href="https://maps.google.com/?q=AlArif+Shipping+Building+Port+Saeed+Deira+Dubai+UAE" target="_blank" rel="noopener" aria-label="Office on Google Maps">
+              <a href="https://maps.google.com/?q=Abdulla+Kamber+Business+Center+Building+Hor+Al+Anz+Deira+Dubai" target="_blank" rel="noopener" aria-label="Office on Google Maps">
                 <svg aria-hidden="true">
                   <use href="#i-pin" />
                 </svg>
@@ -175,7 +175,7 @@ export default function Footer() {
                 <svg className="fi" aria-hidden="true">
                   <use href="#i-pin" />
                 </svg>
-                Port Saeed, Deira, Dubai
+                Hor Al Anz, Deira, Dubai
               </li>
             </ul>
           </div>
@@ -193,26 +193,29 @@ export default function Footer() {
               </clipPath>
               {" "}
               <linearGradient id="fwGold" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stopColor="#d9b77a" />
-                <stop offset=".55" stopColor="#b08643" />
-                <stop offset="1" stopColor="#7a5826" />
+                <stop offset="0" stopColor="#7bc4ff" />
+                <stop offset=".55" stopColor="#1796e4" />
+                <stop offset="1" stopColor="#06649c" />
               </linearGradient>
               {" "}
               <linearGradient id="fwNavy" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stopColor="#f6e7c4" />
-                <stop offset="1" stopColor="#c9a46a" />
+                <stop offset="0" stopColor="#d5ebfe" />
+                <stop offset="1" stopColor="#56b3f9" />
               </linearGradient>
             </defs>
             {" "}
             <text className="fw__ghost" x="600" y="150" textAnchor="middle" fontFamily="Cormorant Garamond, Georgia, serif" fontWeight="600" fontSize="112" letterSpacing="24" textLength="1140" lengthAdjust="spacing">SAI PROPERTIES</text>
             {" "}
             <g clipPath="url(#fwClip)">
-              <g className="fw__level">
-                <path className="fw__w fw__w--back" fill="url(#fwNavy)" d="M0 92 Q75 78 150 92 T300 92 Q375 78 450 92 T600 92 Q675 78 750 92 T900 92 Q975 78 1050 92 T1200 92 Q1275 78 1350 92 T1500 92 Q1575 78 1650 92 T1800 92 Q1875 78 1950 92 T2100 92 Q2175 78 2250 92 T2400 92 V260 H0Z" />
-                {" "}
-                <path className="fw__w fw__w--front" fill="url(#fwGold)" d="M0 100 Q75 88 150 100 T300 100 Q375 88 450 100 T600 100 Q675 88 750 100 T900 100 Q975 88 1050 100 T1200 100 Q1275 88 1350 100 T1500 100 Q1575 88 1650 100 T1800 100 Q1875 88 1950 100 T2100 100 Q2175 88 2250 100 T2400 100 V260 H0Z" />
-                {" "}
-                <path className="fw__w fw__w--shine" fill="none" stroke="rgba(255,250,235,.85)" strokeWidth="2" d="M0 100 Q75 88 150 100 T300 100 Q375 88 450 100 T600 100 Q675 88 750 100 T900 100 Q975 88 1050 100 T1200 100 Q1275 88 1350 100 T1500 100 Q1575 88 1650 100 T1800 100 Q1875 88 1950 100 T2100 100 Q2175 88 2250 100 T2400 100 V260 H0Z" />
+              <g>
+                <rect x="-10" y="40" width="1220" height="150" fill="#bfe2ff" />
+                <path className="fv fv--1" fill="#7cc4ff" d="M-300 92Q-225 72 -150 92T0 92Q75 72 150 92T300 92Q375 72 450 92T600 92Q675 72 750 92T900 92Q975 72 1050 92T1200 92Q1275 72 1350 92T1500 92Q1575 72 1650 92T1800 92V230H-300Z" />
+                <path className="fv fv--1" fill="none" stroke="#ffffff" strokeWidth="2.2" d="M-300 92Q-225 72 -150 92T0 92Q75 72 150 92T300 92Q375 72 450 92T600 92Q675 72 750 92T900 92Q975 72 1050 92T1200 92Q1275 72 1350 92T1500 92Q1575 72 1650 92T1800 92" />
+                <path className="fv fv--2" fill="#3d9bf5" d="M-300 110Q-225 88 -150 110T0 110Q75 88 150 110T300 110Q375 88 450 110T600 110Q675 88 750 110T900 110Q975 88 1050 110T1200 110Q1275 88 1350 110T1500 110Q1575 88 1650 110T1800 110V230H-300Z" />
+                <path className="fv fv--2" fill="none" stroke="#cfe9ff" strokeWidth="2.2" d="M-300 110Q-225 88 -150 110T0 110Q75 88 150 110T300 110Q375 88 450 110T600 110Q675 88 750 110T900 110Q975 88 1050 110T1200 110Q1275 88 1350 110T1500 110Q1575 88 1650 110T1800 110" />
+                <path className="fv fv--3" fill="#1c66d6" d="M-300 129Q-225 111 -150 129T0 129Q75 111 150 129T300 129Q375 111 450 129T600 129Q675 111 750 129T900 129Q975 111 1050 129T1200 129Q1275 111 1350 129T1500 129Q1575 111 1650 129T1800 129V230H-300Z" />
+                <path className="fv fv--3" fill="none" stroke="#8fcbff" strokeWidth="2.2" d="M-300 129Q-225 111 -150 129T0 129Q75 111 150 129T300 129Q375 111 450 129T600 129Q675 111 750 129T900 129Q975 111 1050 129T1200 129Q1275 111 1350 129T1500 129Q1575 111 1650 129T1800 129" />
+                <path className="fv fv--4" fill="#0f3f9e" d="M-300 146Q-225 133 -150 146T0 146Q75 133 150 146T300 146Q375 133 450 146T600 146Q675 133 750 146T900 146Q975 133 1050 146T1200 146Q1275 133 1350 146T1500 146Q1575 133 1650 146T1800 146V230H-300Z" />
               </g>
             </g>
           </svg>
@@ -222,7 +225,7 @@ export default function Footer() {
         {" "}
         <div className="footer__legal">
           <span>© 2026 SAI Properties FZ-LLC. All rights reserved.</span>
-          <span>Photographs: Azizi Developments and Unsplash</span>
+          <span>Photographs: Azizi Developments, Danube Properties, Object 1 and Unsplash</span>
         </div>
       </div>
     </footer>

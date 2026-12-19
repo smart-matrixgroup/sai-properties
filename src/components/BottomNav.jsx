@@ -3,35 +3,35 @@ export default function BottomNav() {
     <nav className="bnav" aria-label="Quick">
       <a href="#home">
         <svg>
-          <use href="#i-home" />
+          <use href="#p-home" />
         </svg>
         Home
       </a>
       {" "}
       <a href="#services">
         <svg>
-          <use href="#i-gem" />
+          <use href="#p-services" />
         </svg>
         Services
       </a>
       {" "}
       <a href="#projects">
         <svg>
-          <use href="#i-office" />
+          <use href="#p-projects" />
         </svg>
         Projects
       </a>
       {" "}
       <a href="#updates">
         <svg>
-          <use href="#i-chart" />
+          <use href="#p-updates" />
         </svg>
         Updates
       </a>
       {" "}
       <a href="#contact">
         <svg>
-          <use href="#i-phone" />
+          <use href="#p-call" />
         </svg>
         Contact
       </a>

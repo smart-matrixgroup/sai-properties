@@ -10,25 +10,20 @@ export default function Projects() {
         <img alt="" />
       </div>
       {" "}
-      <div className="wrap proj__head">
-        <div>
-          <p className="kicker reveal">Azizi Developments</p>
-          {" "}
-          <h2 id="projects-h" className="h-big split-words">
-            {"Featured projects "}
-            <em>& properties.</em>
-          </h2>
-        </div>
+      <div className="wrap proj__head proj__head--c">
+        <h2 id="projects-h" className="h-big split-words">
+          {"Find the home that "}
+          <em>fits your life.</em>
+        </h2>
         {" "}
-        <div className="proj__side">
-          <p className="muted reveal">Explore premium Azizi Developments properties across the UAE, from beachfront Palm Jumeirah residences to mega masterplan communities.</p>
-          {" "}
-          <div className="chips" role="group" aria-label="Highlight projects">
-            <button className="chip is-on" data-f="All">All</button>
-            <button className="chip" data-f="Off-Plan">Off-Plan</button>
-            <button className="chip" data-f="Ready">Ready</button>
-            <button className="chip" data-f="Luxury">Luxury</button>
-          </div>
+        <p className="proj__lead reveal">20 projects by Azizi, Danube and Object 1. Start from AED 538,000, or wake up beside the sea on Palm Jumeirah.</p>
+        {" "}
+        <div className="chips" role="group" aria-label="Highlight projects">
+          <button className="chip is-on" data-f="All">All</button>
+          <button className="chip" data-f="Azizi">Azizi</button>
+          <button className="chip" data-f="Danube">Danube</button>
+          <button className="chip" data-f="Object 1">Object 1</button>
+          <button className="chip" data-f="Ready">Ready</button>
         </div>
       </div>
       {" "}

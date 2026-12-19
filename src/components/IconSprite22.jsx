@@ -1,124 +1,37 @@
 export default function IconSprite22() {
   return (
     <svg width="0" height="0" style={{ position: "absolute" }} aria-hidden="true">
-      <symbol id="i-wa" viewBox="0 0 24 24">
-        <path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.8L.1 24l6.4-1.7a11.8 11.8 0 0 0 5.6 1.4A11.8 11.8 0 0 0 20.4 3.6z" />
+      <symbol id="p-home" viewBox="0 0 32 32">
+        <path className="tint" d="M6 14h20v12H6z" fill="currentColor" fillOpacity=".2" />
+        <path d="M3 14h26M9 8h20M11 8v6M27 8v6M6 14v12M26 14v12M3 26h26M13.5 26v-8h5v8M22 18v4M10 18v4" fill="none" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" />
       </symbol>
-      {" "}
-      <symbol id="i-phone" viewBox="0 0 24 24">
-        <path fill="none" stroke="currentColor" strokeWidth="1.5" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2" />
+      <symbol id="p-about" viewBox="0 0 32 32">
+        <path className="tint" d="M7 28V14a9 9 0 0 1 18 0v14z" fill="currentColor" fillOpacity=".2" />
+        <path d="M7 28V14a9 9 0 0 1 18 0v14M4 28h24M16 18.2a3.3 3.3 0 1 0 0-6.6 3.3 3.3 0 0 0 0 6.6M10.8 28c.2-4 2.2-6.2 5.2-6.2s5 2.2 5.2 6.2" fill="none" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" />
       </symbol>
-      {" "}
-      <symbol id="i-mail" viewBox="0 0 24 24">
-        <g fill="none" stroke="currentColor" strokeWidth="1.5">
-          <rect x="3" y="5" width="18" height="14" rx="2" />
-          <path d="m3 7 9 6 9-6" />
-        </g>
+      <symbol id="p-services" viewBox="0 0 32 32">
+        <path className="tint" d="M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13z" fill="currentColor" fillOpacity=".2" />
+        <path d="M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13zM10.5 12.6a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2M15.1 15.1 28 28M21 21l3.4-3.4M25 25l2.6-2.6" fill="none" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" />
       </symbol>
-      {" "}
-      <symbol id="i-pin" viewBox="0 0 24 24">
-        <g fill="none" stroke="currentColor" strokeWidth="1.5">
-          <path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" />
-          <circle cx="12" cy="9" r="2.5" />
-        </g>
+      <symbol id="p-projects" viewBox="0 0 32 32">
+        <path className="tint" d="M13 28V11l3-3.4 3 3.4v17z" fill="currentColor" fillOpacity=".2" />
+        <path d="M16 2.5v5.1M13 28V11l3-3.4 3 3.4v17M13 16H6v12M19 19.5h7V28M3 28h26M16 13.5v10M9.5 20v.01M9.5 24v.01M22.5 23.5v.01" fill="none" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" />
       </symbol>
-      {" "}
-      <symbol id="i-arrow" viewBox="0 0 24 24">
-        <path fill="none" stroke="currentColor" strokeWidth="1.5" d="M5 12h14M13 6l6 6-6 6" />
+      <symbol id="p-updates" viewBox="0 0 32 32">
+        <path className="tint" d="M18 20h9v8h-9z" fill="currentColor" fillOpacity=".2" />
+        <path d="M8.5 28V5.5h4V28M3 9.5h26M10.5 2.5 3 9.5M10.5 2.5 28 9.5M8.5 13l4 3.8-4 3.8 4 3.8M22.5 9.5V15M18 20l4.5-5 4.5 5M18 20h9v8h-9zM18 24h9M4 28h25" fill="none" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" />
       </symbol>
-      {" "}
-      <symbol id="i-bed" viewBox="0 0 24 24">
-        <path fill="none" stroke="currentColor" strokeWidth="1.5" d="M3 18V7m0 7h18v4m0-4v-2a3 3 0 0 0-3-3h-8v5M7 11.5a1.5 1.5 0 1 0 0-.01" />
+      <symbol id="p-contact" viewBox="0 0 32 32">
+        <path className="tint" d="M5 22a11 11 0 0 1 22 0z" fill="currentColor" fillOpacity=".2" />
+        <path d="M5 22a11 11 0 0 1 22 0zM3 26h26M16 11V7.5M13.2 7.5h5.6M9.4 18.6a6.9 6.9 0 0 1 4-3.9" fill="none" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" />
       </symbol>
-      {" "}
-      <symbol id="i-area" viewBox="0 0 24 24">
-        <path fill="none" stroke="currentColor" strokeWidth="1.5" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
+      <symbol id="p-call" viewBox="0 0 32 32">
+        <path className="tint" d="M9.2 5.2 12.4 4l2.8 6.2-2.6 2.4a15.4 15.4 0 0 0 6.8 6.8l2.4-2.6 6.2 2.8-1.2 3.2c-.6 1.6-2 2.6-3.7 2.4C13.9 24.1 7.9 18.1 6.8 8.9c-.2-1.7.8-3.1 2.4-3.7z" fill="currentColor" fillOpacity=".2" />
+        <path d="M9.2 5.2 12.4 4l2.8 6.2-2.6 2.4a15.4 15.4 0 0 0 6.8 6.8l2.4-2.6 6.2 2.8-1.2 3.2c-.6 1.6-2 2.6-3.7 2.4C13.9 24.1 7.9 18.1 6.8 8.9c-.2-1.7.8-3.1 2.4-3.7z" fill="none" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" />
       </symbol>
-      {" "}
-      <symbol id="i-cal" viewBox="0 0 24 24">
-        <g fill="none" stroke="currentColor" strokeWidth="1.5">
-          <rect x="3" y="5" width="18" height="16" rx="2" />
-          <path d="M3 10h18M8 3v4M16 3v4" />
-        </g>
-      </symbol>
-      {" "}
-      <symbol id="i-play" viewBox="0 0 24 24">
-        <path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.9l10-6.5a1 1 0 0 0 0-1.7l-10-6.6A1 1 0 0 0 8 5.5z" />
-      </symbol>
-      {" "}
-      <symbol id="i-shield" viewBox="0 0 24 24">
-        <path fill="none" stroke="currentColor" strokeWidth="1.5" d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6zm-3.5 9 2.5 2.5 4.5-5" />
-      </symbol>
-      {" "}
-      <symbol id="i-user" viewBox="0 0 24 24">
-        <g fill="none" stroke="currentColor" strokeWidth="1.5">
-          <circle cx="12" cy="8" r="4" />
-          <path d="M4 21a8 8 0 0 1 16 0" />
-        </g>
-      </symbol>
-      <symbol id="i-globe" viewBox="0 0 24 24">
-        <g fill="none" stroke="currentColor" strokeWidth="1.5">
-          <circle cx="12" cy="12" r="9" />
-          <path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" />
-        </g>
-      </symbol>
-      {" "}
-      <symbol id="i-chart" viewBox="0 0 24 24">
-        <path fill="none" stroke="currentColor" strokeWidth="1.5" d="M3 20h18M6 16l4-5 3 3 6-8M15 6h4v4" />
-      </symbol>
-      {" "}
-      <symbol id="i-gem" viewBox="0 0 24 24">
-        <path fill="none" stroke="currentColor" strokeWidth="1.5" d="M6 3h12l3 6-9 12L3 9zM3 9h18M9 3l3 18 3-18" />
-      </symbol>
-      {" "}
-      <symbol id="i-home" viewBox="0 0 24 24">
-        <path fill="none" stroke="currentColor" strokeWidth="1.5" d="M3 11 12 4l9 7M5 10v10h14V10M10 20v-6h4v6" />
-      </symbol>
-      {" "}
-      <symbol id="i-office" viewBox="0 0 24 24">
-        <path fill="none" stroke="currentColor" strokeWidth="1.5" d="M4 21V5l8-2v18M12 8h8v13M3 21h18M7 8h2M7 12h2M7 16h2M15 12h2M15 16h2" />
-      </symbol>
-      {" "}
-      <symbol id="i-key" viewBox="0 0 24 24">
-        <g fill="none" stroke="currentColor" strokeWidth="1.5">
-          <circle cx="8" cy="15" r="4" />
-          <path d="m11 12 9-9m-4 4 3 3m-6-1 2 2" />
-        </g>
-      </symbol>
-      {" "}
-      <symbol id="i-hand" viewBox="0 0 24 24">
-        <path fill="none" stroke="currentColor" strokeWidth="1.5" d="m2 12 4-4 4 1 3-2 3 1 6 5-4 4-3-1-2 2-3-1-2 1zM8 13l3 3m0-5 4 4" />
-      </symbol>
-      {" "}
-      <symbol id="i-doc" viewBox="0 0 24 24">
-        <path fill="none" stroke="currentColor" strokeWidth="1.5" d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6" />
-      </symbol>
-      {" "}
-      <symbol id="i-plane" viewBox="0 0 24 24">
-        <path fill="none" stroke="currentColor" strokeWidth="1.5" d="m3 14 7-2-1-8h2l4 7 6-1a1.5 1.5 0 0 1 0 3l-6 1-4 7H9l1-8-7-2z" />
-      </symbol>
-      {" "}
-      <symbol id="i-road" viewBox="0 0 24 24">
-        <path fill="none" stroke="currentColor" strokeWidth="1.5" d="M7 21 10 3m7 18-3-18M12 7v2m0 4v2m0 4v2" />
-      </symbol>
-      {" "}
-      <symbol id="i-cap" viewBox="0 0 24 24">
-        <path fill="none" stroke="currentColor" strokeWidth="1.5" d="m2 9 10-5 10 5-10 5zm4 2v5c3 3 9 3 12 0v-5M22 9v6" />
-      </symbol>
-      {" "}
-      <symbol id="i-search" viewBox="0 0 24 24">
-        <g fill="none" stroke="currentColor" strokeWidth="1.6">
-          <circle cx="11" cy="11" r="7" />
-          <path d="m20 20-4-4" />
-        </g>
-      </symbol>
-      {" "}
-      <symbol id="i-pause" viewBox="0 0 24 24">
-        <path fill="currentColor" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" />
-      </symbol>
-      {" "}
-      <symbol id="i-expand" viewBox="0 0 24 24">
-        <path fill="none" stroke="currentColor" strokeWidth="1.8" d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7" />
+      <symbol id="p-enquire" viewBox="0 0 32 32">
+        <path className="tint" d="M16 25.2a4 4 0 1 0 0-8 4 4 0 0 0 0 8z" fill="currentColor" fillOpacity=".2" />
+        <path d="M11.6 24H4V8h24v16h-7.6M4 8.4l12 8.8 12-8.8M16 25.2a4 4 0 1 0 0-8 4 4 0 0 0 0 8M14.4 21.2l1.2 1.2 2.1-2.4" fill="none" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" />
       </symbol>
     </svg>
   );

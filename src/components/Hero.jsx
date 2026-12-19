@@ -8,17 +8,17 @@ export default function Hero() {
           </video>
         </div>
         {" "}
-        <div className="scene" data-level="24" data-name="The Waterfront">
-          <img src="assets/img/hero-waterfront.webp" alt="Curved white residential towers beside a turquoise lagoon and beach at golden hour, Dubai skyline behind" decoding="async" width="1672" height="941" />
+        <div className="scene" data-level="24" data-name="Private Villas">
+          <img src="assets/img/hero-villas.webp" alt="Modern two-storey villa with glass walls and an infinity pool at blue hour" decoding="async" width="1672" height="941" />
           {" "}
-          <span className="hot" style={{ "--x": "46%", "--y": "58%" }}>
+          <span className="hot" style={{ "--x": "52%", "--y": "70%" }}>
             <i />
-            Crystal lagoon
+            Private pool
           </span>
           {" "}
-          <span className="hot" style={{ "--x": "70%", "--y": "30%" }}>
+          <span className="hot" style={{ "--x": "30%", "--y": "30%" }}>
             <i />
-            Waterfront boulevard
+            Rooftop terrace
           </span>
         </div>
         {" "}
@@ -36,18 +36,8 @@ export default function Hero() {
           </span>
         </div>
         {" "}
-        <div className="scene" data-level="96" data-name="Private Villas">
-          <img src="assets/img/hero-villas.webp" alt="Modern two-storey villa with glass walls and an infinity pool at blue hour" decoding="async" width="1672" height="941" />
-          {" "}
-          <span className="hot" style={{ "--x": "52%", "--y": "70%" }}>
-            <i />
-            Private pool
-          </span>
-          {" "}
-          <span className="hot" style={{ "--x": "30%", "--y": "30%" }}>
-            <i />
-            Rooftop terrace
-          </span>
+        <div className="scene scene--camp" data-level="96" data-name="Maritime City">
+          <img src="assets/img/partners/shahrukhz-campaign.webp" alt="Shahrukhz Residences by Danube, Dubai Maritime City: the official campaign with the waterfront tower" decoding="async" width="1920" height="1080" />
         </div>
         {" "}
         <div className="scene" data-level="131" data-name="Sky Level">
@@ -75,26 +65,15 @@ export default function Hero() {
             </span>
           </h1>
           {" "}
-          <p className="lead">Residential and commercial property across the UAE, from off-plan Azizi launches to ready homes on Palm Jumeirah. Apartments from AED 538,000.</p>
-          {" "}
-          <div className="btn-row">
-            <a className="btn btn--gold btn--hero magnetic" href="#projects">
-              <span>Explore projects</span>
-              <i className="btn__chip" aria-hidden="true">
-                <svg>
-                  <use href="#i-arrow" />
-                </svg>
-              </i>
-            </a>
-          </div>
+          <p className="lead">Residential and commercial property across the UAE, with new launches and ready homes from Azizi, Danube and Object 1. Apartments from AED 538,000.</p>
         </div>
         {" "}
         <div className="jtext" data-step="1">
-          <p className="eyebrow">Level 24 · Dubai South & Meydan</p>
+          <p className="eyebrow">Level 24 · Villas & townhouses</p>
           <h2 className="h-scene">
-            Innovating connectivity
+            Trusted property experts
             <br />
-            <em className="gold-text">across global markets.</em>
+            <em className="gold-text">since day one.</em>
           </h2>
         </div>
         {" "}
@@ -107,13 +86,31 @@ export default function Hero() {
           </h2>
         </div>
         {" "}
-        <div className="jtext" data-step="3">
-          <p className="eyebrow">Level 96 · Villas & townhouses</p>
-          <h2 className="h-scene">
-            Trusted property experts
-            <br />
-            <em className="gold-text">since day one.</em>
-          </h2>
+        <div className="jtext jtext--camp" data-step="3">
+          <div className="camp">
+            <div className="camp__ttl">
+              <p>Now selling in Dubai Maritime City</p>
+              <h2>
+                {"Shahrukhz Residences "}
+                <em>by Danube</em>
+              </h2>
+            </div>
+            {" "}
+            <dl className="camp__facts">
+              <div>
+                <dt>From</dt>
+                <dd>AED 1.65M</dd>
+              </div>
+              <div>
+                <dt>Handover</dt>
+                <dd>Q4 2029</dd>
+              </div>
+              <div>
+                <dt>Payment plan</dt>
+                <dd>30/70</dd>
+              </div>
+            </dl>
+          </div>
         </div>
         {" "}
         <div className="jtext" data-step="4">
@@ -123,14 +120,6 @@ export default function Hero() {
             <br />
             <em className="gold-text">Live better.</em>
           </h2>
-          <a className="btn btn--gold btn--hero magnetic" href="#contact">
-            <span>Book a viewing</span>
-            <i className="btn__chip" aria-hidden="true">
-              <svg>
-                <use href="#i-arrow" />
-              </svg>
-            </i>
-          </a>
         </div>
         {" "}
         <div className="rail" aria-hidden="true">

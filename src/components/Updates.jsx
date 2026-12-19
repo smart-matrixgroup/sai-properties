@@ -11,7 +11,7 @@ export default function Updates() {
             </h2>
           </div>
           {" "}
-          <p className="muted reveal">Track how every Azizi project sold through SAI Properties is moving on site: progress, status and expected handover, updated monthly.</p>
+          <p className="muted reveal">See how Azizi, Danube and Object 1 projects are moving on site: progress, stage and expected handover.</p>
         </div>
         {" "}
         <div className="cu" id="ub">
@@ -70,25 +70,25 @@ export default function Updates() {
           </article>
           {" "}
           <div className="cu__panel">
-            <div className="cu__fil" id="uTabs" role="group" aria-label="Filter projects by status">
+            <div className="cu__fil" id="uTabs" role="group" aria-label="Filter updates by developer">
               <button aria-pressed="true" data-f="All">
+                <b>19</b>
+                <span>All sites</span>
+              </button>
+              {" "}
+              <button aria-pressed="false" data-f="Azizi">
                 <b>9</b>
-                <span>All projects</span>
+                <span>Azizi</span>
               </button>
               {" "}
-              <button aria-pressed="false" data-f="Building">
+              <button aria-pressed="false" data-f="Danube">
                 <b>6</b>
-                <span>Building</span>
+                <span>Danube</span>
               </button>
               {" "}
-              <button aria-pressed="false" data-f="Completed">
-                <b>2</b>
-                <span>Handed over</span>
-              </button>
-              {" "}
-              <button aria-pressed="false" data-f="New Launch">
-                <b>1</b>
-                <span>New launch</span>
+              <button aria-pressed="false" data-f="Object 1">
+                <b>4</b>
+                <span>Object 1</span>
               </button>
             </div>
             {" "}
@@ -98,8 +98,10 @@ export default function Updates() {
         {" "}
         <p className="src">
           {"Progress figures from "}
-          <a href="https://www.azizidevelopments.com/construction-updates" target="_blank" rel="noopener">azizidevelopments.com/construction-updates</a>
-          {" and public listings. Last updated October 2026."}
+          <a href="https://www.azizidevelopments.com/construction-updates" target="_blank" rel="noopener">Azizi Developments</a>
+          {" (October 2026) and "}
+          <a href="https://danubeproperties.com/" target="_blank" rel="noopener">Danube Properties</a>
+          {" (30 November 2026). Object 1 publishes site videos instead of percentages."}
         </p>
       </div>
     </section>

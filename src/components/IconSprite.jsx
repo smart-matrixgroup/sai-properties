@@ -21,9 +21,9 @@ export default function IconSprite() {
         </linearGradient>
         {" "}
         <linearGradient id="rbG" x1="0" x2="1">
-          <stop offset="0" stopColor="#c9a46a" stopOpacity="0" />
-          <stop offset=".45" stopColor="#f1dfb8" />
-          <stop offset="1" stopColor="#c9a46a" stopOpacity=".25" />
+          <stop offset="0" stopColor="#56b3f9" stopOpacity="0" />
+          <stop offset=".45" stopColor="#c8e5fe" />
+          <stop offset="1" stopColor="#56b3f9" stopOpacity=".25" />
         </linearGradient>
         {" "}
         <filter id="rbGlow" x="-5%" y="-60%" width="110%" height="220%">
