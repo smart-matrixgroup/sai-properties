@@ -6,7 +6,7 @@ import { projectId, dataset } from '../studio/studio.env.js';
 if (!projectId || projectId === 'REPLACE_ME') { console.log('content: no Sanity project yet, using content/*.json'); process.exit(0); }
 
 const query = `{
-  "settings": *[_type == "settings" && _id == "settings"][0]{company, phone, phoneDisplay, whatsapp, email, formEmail, address, mapsSearch, reviewLink},
+  "settings": *[_type == "settings" && _id == "settings"][0]{company, phone, phoneDisplay, whatsapp, email, formKey, address, mapsSearch, reviewLink},
   "projects": *[_type == "project" && !(_id in path("drafts.**"))] | order(orderRank){name, "developer": developer->name, location, type, bedrooms, area, priceFrom, status, handover, highlights, officialLink, "image": image.asset->url, "alt": image.alt, "focus": image.hotspot},
   "updates": *[_type == "update" && !(_id in path("drafts.**"))] | order(orderRank){project, "developer": developer->name, location, progress, status, stage, handover, text, updated, officialLink, "image": image.asset->url, "alt": image.alt, "focus": image.hotspot},
   "services": *[_type == "service" && !(_id in path("drafts.**"))] | order(orderRank){title, category, description, badge, "image": image.asset->url, "alt": image.alt, "focus": image.hotspot}

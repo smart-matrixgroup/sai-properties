@@ -740,7 +740,7 @@ const compose = () => {
   const g = id => $('#' + id).value.trim();
   return `Hello SAI Properties,\n\nName: ${g('f-name')}\nEmail: ${g('f-email')}${g('f-phone') ? `\nPhone: ${g('f-phone')}` : ''}${g('f-int') ? `\nInterested in: ${g('f-int')}` : ''}\n\n${g('f-msg')}`;
 };
-/* the form emails itself through FormSubmit; if that cannot go out, the visitor still gets a way to send it */
+/* the form emails itself through Web3Forms (key from the admin panel); if that cannot go out, the visitor still gets a way to send it */
 const sendBtn = $('#sendMail'), sendLbl = $('span', sendBtn);
 form.addEventListener('submit', async e => {
   e.preventDefault();
@@ -751,10 +751,14 @@ form.addEventListener('submit', async e => {
   const stop = new AbortController(), t = setTimeout(() => stop.abort(), 20000);
   let sent = false, why = '';
   try {
-    const r = await fetch('https://formsubmit.co/ajax/' + (site.formEmail || MAIL), { method: 'POST', signal: stop.signal, headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({ name: g('f-name'), email: g('f-email'), phone: g('f-phone') || 'Not given', interest: g('f-int') || 'Not given', message: g('f-msg'), _subject: su, _replyto: g('f-email'), _template: 'table', _url: location.origin + location.pathname, _honey: $('#f-hp').value }) });
-    const d = await r.json(); sent = r.ok && String(d.success) === 'true'; if (!sent) why = d.message || 'Error ' + r.status;
-  } catch (x) { why = x.name === 'AbortError' ? 'No answer from FormSubmit in 20 seconds.' : 'FormSubmit could not be reached.'; }
+    if ($('#f-hp').value) sent = true; /* a bot filled the hidden field: drop it quietly */
+    else if (!site.formKey) why = 'No contact form key in the admin panel.';
+    else {
+      const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', signal: stop.signal, headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ access_key: site.formKey, subject: su, from_name: 'SAI Properties website', replyto: g('f-email'), name: g('f-name'), email: g('f-email'), phone: g('f-phone') || 'Not given', interest: g('f-int') || 'Not given', message: g('f-msg'), page: location.origin + location.pathname }) });
+      const d = await r.json(); sent = r.ok && d.success === true; if (!sent) why = d.message || d.body?.message || 'Error ' + r.status;
+    }
+  } catch (x) { why = x.name === 'AbortError' ? 'No answer from Web3Forms in 20 seconds.' : 'Web3Forms could not be reached.'; }
   clearTimeout(t); sendBtn.disabled = false; sendLbl.textContent = 'Send message';
   if (sent) { form.reset(); fStatus.textContent = 'Thank you. Your message has reached us, and we will reply within 24 hours.'; return; }
   const l = document.createElement('a'); l.className = 'link'; l.target = '_blank'; l.rel = 'noopener'; l.textContent = 'Send it from your own email';
