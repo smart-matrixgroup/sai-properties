@@ -14,6 +14,7 @@ need('Contact details', s, [['company', 40], ['phone', 16], ['phoneDisplay', 20]
 if (s.phone && !/^\+\d{8,15}$/.test(s.phone)) errors.push('Contact details: phone must be + and digits');
 if (s.whatsapp && !/^\d{8,15}$/.test(s.whatsapp)) errors.push('Contact details: WhatsApp must be digits only');
 url('Contact details', s.reviewLink);
+for (const k of ['email', 'formEmail']) if (s[k] && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(s[k])) errors.push(`Contact details: "${s[k]}" is not an email address`);
 
 const projects = read('projects'), updates = read('updates'), services = read('services');
 many('Projects', projects, 3, 60); many('Construction updates', updates, 1, 40); many('Services', services, 3, 8);

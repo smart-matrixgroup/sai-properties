@@ -751,7 +751,7 @@ form.addEventListener('submit', async e => {
   const stop = new AbortController(), t = setTimeout(() => stop.abort(), 20000);
   let sent = false, why = '';
   try {
-    const r = await fetch('https://formsubmit.co/ajax/' + MAIL, { method: 'POST', signal: stop.signal, headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+    const r = await fetch('https://formsubmit.co/ajax/' + (site.formEmail || MAIL), { method: 'POST', signal: stop.signal, headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify({ name: g('f-name'), email: g('f-email'), phone: g('f-phone') || 'Not given', interest: g('f-int') || 'Not given', message: g('f-msg'), _subject: su, _replyto: g('f-email'), _template: 'table', _url: location.origin + location.pathname, _honey: $('#f-hp').value }) });
     const d = await r.json(); sent = r.ok && String(d.success) === 'true'; if (!sent) why = d.message || 'Error ' + r.status;
   } catch (x) { why = x.name === 'AbortError' ? 'No answer from FormSubmit in 20 seconds.' : 'FormSubmit could not be reached.'; }
