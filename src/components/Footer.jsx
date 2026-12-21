@@ -1,4 +1,4 @@
-import { site, mapsQ } from '../data.js';
+import { site, mapsQ, area } from '../data.js';
 
 export default function Footer() {
   return (
@@ -177,7 +177,7 @@ export default function Footer() {
                 <svg className="fi" aria-hidden="true">
                   <use href="#i-pin" />
                 </svg>
-                Hor Al Anz, Deira, Dubai
+                {`${area}, Dubai`}
               </li>
             </ul>
           </div>

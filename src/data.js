@@ -1,17 +1,13 @@
 // Site content. The JSON files in /content are the only place it lives; the admin panel writes them.
-import projects from '../content/projects.json';
-import services from '../content/services.json';
-import updates from '../content/updates.json';
+import { projects, services, updates, settings as site } from './content.js';
 
-export { projects, services, updates };
+export { projects, services, updates, site };
 
 // plain-text versions of the cards, in the page before the script draws the cards (search engines read these)
 export const projectSummary = p => `${p.type} by ${p.developer} in ${p.location}. ${p.priceLabel}. Bedrooms: ${p.bedrooms}. ${p.status === 'Ready' ? 'Ready' : 'Off-plan, handover ' + p.handover}. ${p.highlights}.`;
 export const updateSummary = u => `${u.location}. ${u.status ? u.status + '. ' : ''}${u.progress == null ? '' : u.progress + '% built. '}Handover: ${u.handover}. ${u.text}`;
 export const updateCount = dev => dev === 'All' ? updates.length : updates.filter(u => u.developer === dev).length;
 
-import site from '../content/settings.json';
-export { site };
 // the address as Google Maps expects it in a link (spaces become +)
 export const mapsQ = encodeURIComponent(site.mapsSearch).replace(/%20/g, '+');
 
@@ -27,3 +23,9 @@ export const fromPrice = minPrice() ? `from ${aed(minPrice())}` : 'with prices o
 export const devFrom = dev => minPrice(dev) ? aedShort(minPrice(dev)) : 'On request';
 export const updateDevs = [...new Set([...devNames, ...updates.map(u => u.developer)])].filter(d => updates.some(u => u.developer === d));
 export const vcard = () => ['BEGIN:VCARD', 'VERSION:3.0', 'N:Vaikunthan;K.;;;', 'FN:K. Vaikunthan', 'ORG:' + site.company, 'TITLE:Director', 'TEL;TYPE=CELL:' + site.phone, 'EMAIL:' + site.email, 'ADR;TYPE=WORK:;;' + site.address.replace(/;/g, ',') + ';;;;', 'URL:https://www.vaikunthan.com/', 'END:VCARD'].join('\r\n');
+const WORD = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve'];
+// "Three developers", from the developers the projects name
+export const devCount = () => `${WORD[devNames.length] || devNames.length} developer${devNames.length === 1 ? '' : 's'}`;
+// the office area in a few words, and the address without the country for the visiting card
+export const area = site.area || 'Hor Al Anz, Deira';
+export const addressShort = site.address.replace(/,\s*(UAE|United Arab Emirates)\s*$/i, '');

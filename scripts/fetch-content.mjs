@@ -2,16 +2,12 @@
 // Without a Sanity project id it keeps the JSON files in the repository as they are.
 import fs from 'node:fs';
 import { projectId, dataset } from '../studio/studio.env.js';
+import { CONTENT_QUERY, shapeContent } from '../src/content-shape.js';
 
 if (!projectId || projectId === 'REPLACE_ME') { console.log('content: no Sanity project yet, using content/*.json'); process.exit(0); }
 
-const query = `{
-  "settings": *[_type == "settings" && _id == "settings"][0]{company, phone, phoneDisplay, whatsapp, email, formKey, address, mapsSearch, reviewLink},
-  "projects": *[_type == "project" && !(_id in path("drafts.**"))] | order(orderRank){name, "developer": developer->name, location, type, bedrooms, area, priceFrom, status, handover, highlights, officialLink, "image": image.asset->url, "alt": image.alt, "focus": image.hotspot},
-  "updates": *[_type == "update" && !(_id in path("drafts.**"))] | order(orderRank){project, "developer": developer->name, location, progress, status, stage, handover, text, updated, officialLink, "image": image.asset->url, "alt": image.alt, "focus": image.hotspot},
-  "services": *[_type == "service" && !(_id in path("drafts.**"))] | order(orderRank){title, category, description, badge, "image": image.asset->url, "alt": image.alt, "focus": image.hotspot}
-}`;
-const url = `https://${projectId}.apicdn.sanity.io/v2024-01-01/data/query/${dataset}?query=${encodeURIComponent(query)}`;
+
+const url = `https://${projectId}.apicdn.sanity.io/v2024-01-01/data/query/${dataset}?perspective=published&query=${encodeURIComponent(CONTENT_QUERY)}`;
 const res = await fetch(url);
 if (!res.ok) throw new Error(`content: Sanity answered ${res.status}; the live site keeps its last version`);
 const { result: c } = await res.json();
@@ -40,14 +36,7 @@ const pic = (u, w = 1600) => {
   if (!fs.existsSync(file)) jobs.push(() => download(`${u}?w=${w}&fit=max&fm=webp&q=80`, file));
   return `assets/img/cms/${name}`;
 };
-const focus = h => h ? `${Math.round(h.x * 100)}% ${Math.round(h.y * 100)}%` : '';
-const clean = o => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== null && v !== undefined));
-const out = {
-  settings: clean(c.settings || {}),
-  projects: c.projects.map(p => clean({ ...p, area: p.area || '', priceLabel: p.priceFrom > 0 ? `From AED ${p.priceFrom.toLocaleString('en-US')}` : 'Price on request', image: pic(p.image, 1200), focus: focus(p.focus) })),
-  updates: c.updates.map(u => clean({ ...u, progress: u.progress ?? null, image: pic(u.image, 1400), focus: focus(u.focus) })),
-  services: c.services.map(s => clean({ ...s, badge: s.badge || '', image: pic(s.image, 1920), focus: focus(s.focus) }))
-};
+const out = shapeContent(c, pic);
 // four downloads at a time
 for (let i = 0; i < jobs.length; i += 4) await Promise.all(jobs.slice(i, i + 4).map(j => j()));
 for (const f of fs.readdirSync(DIR)) if (!keep.has(f)) fs.rmSync(`${DIR}/${f}`);

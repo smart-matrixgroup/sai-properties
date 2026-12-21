@@ -1,4 +1,4 @@
-import { site } from '../data.js';
+import { site, area } from '../data.js';
 
 export default function About() {
   return (
@@ -29,7 +29,7 @@ export default function About() {
               <em>integrity.</em>
             </h2>
             {" "}
-            <p className="about__lead reveal">Operating from our office in Hor Al Anz, Deira, we leverage deep market knowledge and a vast global network to offer unparalleled real estate solutions.</p>
+            <p className="about__lead reveal">{`Operating from our office in ${area}, we leverage deep market knowledge and a vast global network to offer unparalleled real estate solutions.`}</p>
             {" "}
             <p className="muted reveal">From finding your first home to building a diversified real estate portfolio, we provide comprehensive services tailored to every stage of your property journey.</p>
             {" "}

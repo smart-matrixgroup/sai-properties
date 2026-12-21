@@ -1,5 +1,6 @@
 [
   {
+    "_id": "project-azizi-florence",
     "alt": "Azizi Florence",
     "area": "30M sq ft",
     "bedrooms": "3–6",
@@ -17,6 +18,7 @@
     "priceLabel": "From AED 2,120,000"
   },
   {
+    "_id": "project-burj-azizi",
     "alt": "Burj Azizi",
     "area": "786–2,158",
     "bedrooms": "1–5+",
@@ -34,6 +36,7 @@
     "priceLabel": "From AED 7,500,000"
   },
   {
+    "_id": "project-azizi-venice",
     "alt": "Azizi Venice",
     "area": "332–1,451",
     "bedrooms": "Studio–3",
@@ -51,6 +54,7 @@
     "priceLabel": "From AED 600,000"
   },
   {
+    "_id": "project-azizi-riviera",
     "alt": "Azizi Riviera",
     "area": "325–1,650",
     "bedrooms": "Studio–3",
@@ -68,6 +72,7 @@
     "priceLabel": "From AED 538,000"
   },
   {
+    "_id": "project-azizi-creek-views-iii",
     "alt": "Azizi Creek Views III",
     "area": "400–1,800",
     "bedrooms": "Studio–3",
@@ -85,6 +90,7 @@
     "priceLabel": "From AED 538,000"
   },
   {
+    "_id": "project-azizi-riviere-reve",
     "alt": "Azizi Rivière Rêve",
     "area": "400–2,000",
     "bedrooms": "Studio–3",
@@ -102,6 +108,7 @@
     "priceLabel": "From AED 900,000"
   },
   {
+    "_id": "project-azizi-mina",
     "alt": "Azizi Mina",
     "area": "700–3,500",
     "bedrooms": "1–4",
@@ -119,6 +126,7 @@
     "priceLabel": "From AED 3,200,000"
   },
   {
+    "_id": "project-azizi-royal-bay",
     "alt": "Azizi Royal Bay",
     "area": "700–4,000",
     "bedrooms": "1–4",
@@ -136,6 +144,7 @@
     "priceLabel": "From AED 2,500,000"
   },
   {
+    "_id": "project-shahrukhz-residences",
     "alt": "Shahrukhz Residences",
     "area": "",
     "bedrooms": "Studio–3",
@@ -153,6 +162,7 @@
     "priceLabel": "From AED 1,650,000"
   },
   {
+    "_id": "project-bayz101",
     "alt": "Bayz101",
     "area": "",
     "bedrooms": "Studio–4",
@@ -170,6 +180,7 @@
     "priceLabel": "From AED 1,175,000"
   },
   {
+    "_id": "project-diamondz",
     "alt": "Diamondz",
     "area": "",
     "bedrooms": "Studio–4",
@@ -187,6 +198,7 @@
     "priceLabel": "From AED 1,100,000"
   },
   {
+    "_id": "project-oceanz",
     "alt": "Oceanz",
     "area": "",
     "bedrooms": "Studio–4",
@@ -204,6 +216,7 @@
     "priceLabel": "From AED 1,200,000"
   },
   {
+    "_id": "project-fashionz",
     "alt": "Fashionz",
     "area": "",
     "bedrooms": "Studio–3",
@@ -221,6 +234,7 @@
     "priceLabel": "From AED 1,513,000"
   },
   {
+    "_id": "project-sparklz",
     "alt": "Sparklz",
     "area": "",
     "bedrooms": "Studio–3",
@@ -238,6 +252,7 @@
     "priceLabel": "From AED 900,000"
   },
   {
+    "_id": "project-v1ter",
     "alt": "V1TER",
     "area": "",
     "bedrooms": "Studio–3",
@@ -255,6 +270,7 @@
     "priceLabel": "From AED 560,000"
   },
   {
+    "_id": "project-1wood",
     "alt": "1WOOD",
     "area": "",
     "bedrooms": "Studio–2",
@@ -272,6 +288,7 @@
     "priceLabel": "From AED 635,136"
   },
   {
+    "_id": "project-sky-level-1",
     "alt": "Sky Level 1",
     "area": "",
     "bedrooms": "1",
@@ -289,6 +306,7 @@
     "priceLabel": "From AED 945,000"
   },
   {
+    "_id": "project-ra1n",
     "alt": "RA1N",
     "area": "",
     "bedrooms": "1–2",
@@ -306,6 +324,7 @@
     "priceLabel": "From AED 959,936"
   },
   {
+    "_id": "project-lum1nar-tower-1",
     "alt": "LUM1NAR Tower 1",
     "area": "",
     "bedrooms": "Ask us",
@@ -323,6 +342,7 @@
     "priceLabel": "Price on request"
   },
   {
+    "_id": "project-ir1dian-park",
     "alt": "IR1DIAN Park",
     "area": "",
     "bedrooms": "Ask us",

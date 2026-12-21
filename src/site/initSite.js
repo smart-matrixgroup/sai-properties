@@ -1,9 +1,6 @@
 /* SAI Properties FZ-LLC — interactions (vanilla JS; Lenis for smooth scroll) */
 import Lenis from 'lenis';
-import site from '../../content/settings.json';
-import projectsData from '../../content/projects.json';
-import servicesData from '../../content/services.json';
-import updatesData from '../../content/updates.json';
+import { settings as site, projects as projectsData, services as servicesData, updates as updatesData, previewMode } from '../content.js';
 import { vcard } from '../data.js';
 
 export function initSite() {
@@ -91,11 +88,13 @@ document.addEventListener('click', e => {
 
 /* ---------------- loader ---------------- */
 const loader = $('#loader'), lc = $('#loaderCount'), lbar = $('#loaderBar');
+if (previewMode) loader.style.display = 'none'; /* the admin preview reloads after each edit: no opening screen */
 const t0 = performance.now();
 let loaded = document.readyState === 'complete'; addEventListener('load', () => loaded = true);
 setTimeout(() => loaded = true, 3500);
 { const first = $('.scene[data-level="24"] img'); if (first && first.decode) first.decode().then(() => loaded = true, () => {}); }
-const minT = reduced ? 200 : 1700;
+const minT = reduced || previewMode ? 200 : 1700;
+if (previewMode) loaded = true;
 (function tick(now) {
   const t = clamp((now - t0) / minT);
   const p = loaded ? t : Math.min(t, .9);
@@ -107,8 +106,11 @@ const minT = reduced ? 200 : 1700;
   document.body.classList.remove('is-loading');
   document.body.classList.add('is-ready');
   if (lenis) lenis.start();
-  if (!location.hash && scrollY < 5) pinOpen();
-  setTimeout(() => loader.classList.add('is-gone'), 1500);
+  /* the admin preview reloads after each edit: it comes back where the editor was */
+  const keepY = previewMode && +sessionStorage.getItem('sm-preview-y');
+  if (keepY) { if (lenis) lenis.scrollTo(keepY, { immediate: true, force: true }); else scrollTo(0, keepY); }
+  else if (!location.hash && scrollY < 5) pinOpen();
+  setTimeout(() => loader.classList.add('is-gone'), previewMode ? 300 : 1500);
   /* fetch the remaining pictures two at a time while the browser is idle, so nothing is blank later and scrolling never waits */
   const idle = window.requestIdleCallback || (fn => setTimeout(fn, 120));
   const pending = [...document.querySelectorAll('img[loading=lazy]')].sort((a, b) => !!b.closest('.dv') - !!a.closest('.dv'));

@@ -1,4 +1,4 @@
-// Builds the admin panel (Sanity Studio) into dist/SM-ADMIN, so it opens at <site>/SM-ADMIN.
+// Builds the admin panel (Sanity Studio) into dist/SM-ADMIN, so it opens at <site>/SM-ADMIN, and its preview layer into dist/sm-preview.
 // GitHub Pages knows only real files, so 404.html sends any deeper admin address back here with ?p=, and the panel restores it.
 import { execSync } from 'node:child_process';
 import fs from 'node:fs';
@@ -13,3 +13,8 @@ const restore = `<meta name="robots" content="noindex, nofollow"><script>(functi
 html = html.replace('<head>', () => '<head>' + restore);
 fs.writeFileSync(f, html);
 console.log('admin panel: built into ' + OUT);
+
+// the click-to-edit layer the website loads inside the admin preview only (studio/preview)
+execSync('npx vite build --config preview/vite.config.js', { cwd: 'studio', stdio: 'inherit' });
+if (!fs.existsSync('dist/sm-preview/preview.js')) throw new Error('admin preview: dist/sm-preview/preview.js was not built');
+console.log('admin preview: built into dist/sm-preview');

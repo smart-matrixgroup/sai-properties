@@ -1,4 +1,4 @@
-import { site, mapsQ, devNames, andList } from '../data.js';
+import { site, mapsQ, devNames, andList, area, addressShort } from '../data.js';
 
 export default function Contact() {
   return (
@@ -131,7 +131,7 @@ export default function Contact() {
                           <svg className="bc__ic" viewBox="0 0 24 24" aria-hidden="true">
                             <path d="M12 21s7-6.4 7-11.5A7 7 0 0 0 5 9.500C5 14.600 12 21 12 21zM12 12a2.600 2.600 0 1 0 0-5.200 2.600 2.600 0 0 0 0 5.200z" />
                           </svg>
-                          <span>M-41, Abdulla Kamber Business Center Building, Hor Al Anz, Deira, Dubai</span>
+                          <span>{addressShort}</span>
                         </div>
                       </div>
                     </div>
@@ -173,7 +173,7 @@ export default function Contact() {
                   <use href="#i-pin" />
                 </svg>
                 <span>
-                  <b>Office in Hor Al Anz, Deira</b>
+                  <b>{`Office in ${area}`}</b>
                   Visits by appointment
                 </span>
               </li>
@@ -286,12 +286,12 @@ export default function Contact() {
         </div>
         {" "}
         <div className="map">
-          <iframe title="SAI Properties office location, Hor Al Anz, Deira" data-src={`https://www.google.com/maps?q=${mapsQ}&output=embed`} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+          <iframe title={`SAI Properties office location, ${area}`} data-src={`https://www.google.com/maps?q=${mapsQ}&output=embed`} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
           {" "}
           <div className="map__card">
             <p className="kicker">Our office</p>
             {" "}
-            <h3>Hor Al Anz, Deira</h3>
+            <h3>{area}</h3>
             {" "}
             <p>{site.address}</p>
             {" "}

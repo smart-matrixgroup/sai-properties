@@ -13,6 +13,7 @@ export default defineType({
       description: 'Form messages go to the email this key was made for. To send them to a new email: open web3forms.com, enter the new email, copy the key from the email they send, paste it here and publish.',
       validation: Rule => Rule.regex(/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i, { name: 'key' }).error('Paste the whole key from the Web3Forms email, e.g. 1a2b3c4d-1234-5678-9abc-1a2b3c4d5e6f.') }),
     defineField({ name: 'address', title: 'Office address', type: 'string', validation: text(110) }),
+    defineField({ name: 'area', title: 'Office area (short)', type: 'string', description: 'Shown where the website names the office area in a few words, e.g. "Hor Al Anz, Deira".', validation: text(30) }),
     defineField({ name: 'mapsSearch', title: 'Address for Google Maps', type: 'string', description: 'The words you would type into Google Maps to find the office.', validation: text(110) }),
     defineField({ name: 'reviewLink', title: 'Google review link', type: 'url', validation: Rule => link(Rule).required() })
   ],

@@ -72,7 +72,7 @@ export default function Updates() {
           </article>
           {" "}
           <div className="cu__panel">
-            <div className="cu__fil" id="uTabs" role="group" aria-label="Filter updates by developer" style={{ "--n": Math.min(updateDevs.length + 1, 5) }}>
+            <div className="cu__fil" id="uTabs" role="group" aria-label="Filter updates by developer">
               <button aria-pressed="true" data-f="All">
                 <b>{updateCount('All')}</b>
                 <span>All sites</span>

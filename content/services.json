@@ -1,5 +1,6 @@
 [
   {
+    "_id": "service-residential-sales",
     "alt": "Residential Sales",
     "badge": "Most Popular",
     "category": "Buy and sell",
@@ -9,6 +10,7 @@
     "title": "Residential Sales"
   },
   {
+    "_id": "service-commercial-properties",
     "alt": "Commercial Properties",
     "badge": "",
     "category": "Offices and retail",
@@ -18,6 +20,7 @@
     "title": "Commercial Properties"
   },
   {
+    "_id": "service-property-investment",
     "alt": "Property Investment",
     "badge": "High ROI",
     "category": "Returns",
@@ -27,6 +30,7 @@
     "title": "Property Investment"
   },
   {
+    "_id": "service-property-management",
     "alt": "Property Management",
     "badge": "",
     "category": "After you buy",
@@ -36,6 +40,7 @@
     "title": "Property Management"
   },
   {
+    "_id": "service-buyer-seller-advisory",
     "alt": "Buyer & Seller Advisory",
     "badge": "",
     "category": "Guidance",
@@ -45,6 +50,7 @@
     "title": "Buyer & Seller Advisory"
   },
   {
+    "_id": "service-legal-documentation",
     "alt": "Legal & Documentation",
     "badge": "",
     "category": "Paperwork",

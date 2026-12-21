@@ -1,5 +1,6 @@
 [
   {
+    "_id": "update-shahrukhz-residences",
     "alt": "Shahrukhz Residences",
     "developer": "Danube",
     "focus": "",
@@ -15,6 +16,7 @@
     "updated": "30 Nov 2026"
   },
   {
+    "_id": "update-burj-azizi",
     "alt": "Burj Azizi",
     "developer": "Azizi",
     "focus": "",
@@ -29,6 +31,7 @@
     "updated": "Oct 2026"
   },
   {
+    "_id": "update-ra1n",
     "alt": "RA1N",
     "developer": "Object 1",
     "focus": "",
@@ -42,6 +45,7 @@
     "text": "The 25-storey building in JVC is finished. Ask us which homes are available now."
   },
   {
+    "_id": "update-oceanz",
     "alt": "Oceanz",
     "developer": "Danube",
     "focus": "",
@@ -57,6 +61,7 @@
     "updated": "30 Nov 2026"
   },
   {
+    "_id": "update-azizi-venice",
     "alt": "Azizi Venice",
     "developer": "Azizi",
     "focus": "",
@@ -71,6 +76,7 @@
     "updated": "Oct 2026"
   },
   {
+    "_id": "update-1wood",
     "alt": "1WOOD",
     "developer": "Object 1",
     "focus": "",
@@ -84,6 +90,7 @@
     "text": "Work is under way on the 17-storey building. Object 1 shares progress by video, so you can see the site for yourself."
   },
   {
+    "_id": "update-fashionz",
     "alt": "Fashionz",
     "developer": "Danube",
     "focus": "",
@@ -99,6 +106,7 @@
     "updated": "30 Nov 2026"
   },
   {
+    "_id": "update-azizi-riviera-beachfront-i",
     "alt": "Azizi Riviera Beachfront I",
     "developer": "Azizi",
     "focus": "",
@@ -113,6 +121,7 @@
     "updated": "Sep 2026"
   },
   {
+    "_id": "update-lum1nar-towers",
     "alt": "LUM1NAR Towers",
     "developer": "Object 1",
     "focus": "",
@@ -126,6 +135,7 @@
     "text": "Work is under way on the LUM1NAR towers. Watch the latest site video from Object 1."
   },
   {
+    "_id": "update-diamondz",
     "alt": "Diamondz",
     "developer": "Danube",
     "focus": "",
@@ -141,6 +151,7 @@
     "updated": "30 Nov 2026"
   },
   {
+    "_id": "update-azizi-creek-views-iii",
     "alt": "Azizi Creek Views III",
     "developer": "Azizi",
     "focus": "",
@@ -155,6 +166,7 @@
     "updated": "Sep 2026"
   },
   {
+    "_id": "update-evergr1n-house",
     "alt": "EVERGR1N House",
     "developer": "Object 1",
     "focus": "",
@@ -168,6 +180,7 @@
     "text": "Work is under way in Jumeirah Garden City. Watch the latest site video from Object 1."
   },
   {
+    "_id": "update-bayz101",
     "alt": "Bayz101",
     "developer": "Danube",
     "focus": "",
@@ -183,6 +196,7 @@
     "updated": "30 Nov 2026"
   },
   {
+    "_id": "update-azizi-riviere-reve",
     "alt": "Azizi Rivière Rêve",
     "developer": "Azizi",
     "focus": "",
@@ -197,6 +211,7 @@
     "updated": "Sep 2026"
   },
   {
+    "_id": "update-sparklz",
     "alt": "Sparklz",
     "developer": "Danube",
     "focus": "",
@@ -212,6 +227,7 @@
     "updated": "30 Nov 2026"
   },
   {
+    "_id": "update-azizi-central",
     "alt": "Azizi Central",
     "developer": "Azizi",
     "focus": "",
@@ -226,6 +242,7 @@
     "updated": "Aug 2026"
   },
   {
+    "_id": "update-azizi-florence",
     "alt": "Azizi Florence",
     "developer": "Azizi",
     "focus": "",
@@ -240,6 +257,7 @@
     "updated": "Oct 2026"
   },
   {
+    "_id": "update-azizi-mina",
     "alt": "Azizi Mina",
     "developer": "Azizi",
     "focus": "",
@@ -254,6 +272,7 @@
     "updated": "Jul 2026"
   },
   {
+    "_id": "update-azizi-royal-bay",
     "alt": "Azizi Royal Bay",
     "developer": "Azizi",
     "focus": "",

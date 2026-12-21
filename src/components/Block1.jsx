@@ -1,4 +1,4 @@
-import { devNames, andList, projectsOf, devFrom } from '../data.js';
+import { devNames, andList, projectsOf, devFrom, devCount } from '../data.js';
 
 export default function Block1() {
   return (
@@ -6,7 +6,7 @@ export default function Block1() {
       <div className="wrap">
         <div className="devs__head">
           <h2 id="dev-h" className="h-big split-words">
-            {"Three developers, "}
+            {`${devCount()}, `}
             <em>one trusted agent.</em>
           </h2>
           {" "}
