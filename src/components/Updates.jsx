@@ -1,4 +1,4 @@
-import { updates, updateSummary, updateCount } from '../data.js';
+import { updates, updateSummary, updateCount, updateDevs, andList } from '../data.js';
 
 export default function Updates() {
   return (
@@ -13,7 +13,7 @@ export default function Updates() {
             </h2>
           </div>
           {" "}
-          <p className="muted reveal">See how Azizi, Danube and Object 1 projects are moving on site: progress, stage and expected handover.</p>
+          <p className="muted reveal">See how {andList(updateDevs)} projects are moving on site: progress, stage and expected handover.</p>
         </div>
         {" "}
         <div className="cu" id="ub">
@@ -72,26 +72,17 @@ export default function Updates() {
           </article>
           {" "}
           <div className="cu__panel">
-            <div className="cu__fil" id="uTabs" role="group" aria-label="Filter updates by developer">
+            <div className="cu__fil" id="uTabs" role="group" aria-label="Filter updates by developer" style={{ "--n": Math.min(updateDevs.length + 1, 5) }}>
               <button aria-pressed="true" data-f="All">
                 <b>{updateCount('All')}</b>
                 <span>All sites</span>
               </button>
               {" "}
-              <button aria-pressed="false" data-f="Azizi">
-                <b>{updateCount('Azizi')}</b>
-                <span>Azizi</span>
-              </button>
-              {" "}
-              <button aria-pressed="false" data-f="Danube">
-                <b>{updateCount('Danube')}</b>
-                <span>Danube</span>
-              </button>
-              {" "}
-              <button aria-pressed="false" data-f="Object 1">
-                <b>{updateCount('Object 1')}</b>
-                <span>Object 1</span>
-              </button>
+              {updateDevs.map(d => [
+                <button key={d} aria-pressed="false" data-f={d}>
+                  <b>{updateCount(d)}</b>
+                  <span>{d}</span>
+                </button>, " "])}
             </div>
             {" "}
             <div className="cu__rows" id="urows">

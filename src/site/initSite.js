@@ -4,6 +4,7 @@ import site from '../../content/settings.json';
 import projectsData from '../../content/projects.json';
 import servicesData from '../../content/services.json';
 import updatesData from '../../content/updates.json';
+import { vcard } from '../data.js';
 
 export function initSite() {
 if (window.__saiInit) return; window.__saiInit = true;
@@ -699,7 +700,7 @@ if (fine && !reduced) {
 }
 $('#saveContact').addEventListener('click', e => {
   e.preventDefault();
-  const v = ['BEGIN:VCARD', 'VERSION:3.0', 'N:Vaikunthan;K.;;;', 'FN:K. Vaikunthan', 'ORG:SAI Properties FZ-LLC', 'TITLE:Director', 'TEL;TYPE=CELL:' + site.phone, 'EMAIL:' + site.email, 'ADR;TYPE=WORK:;M-41;Abdulla Kamber Business Center Building, Hor Al Anz, Deira;Dubai;;;UAE', 'URL:https://www.vaikunthan.com/', 'END:VCARD'].join('\r\n');
+  const v = vcard();
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([v], { type: 'text/vcard' })); a.download = 'K-Vaikunthan-SAI-Properties.vcf'; a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 });

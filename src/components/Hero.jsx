@@ -1,3 +1,5 @@
+import { devNames, andList, minPrice, aed } from '../data.js';
+
 export default function Hero() {
   return (
     <section className="journey" id="home" aria-labelledby="hero-h">
@@ -76,7 +78,7 @@ export default function Hero() {
             </span>
           </h1>
           {" "}
-          <p className="lead">Residential and commercial property across the UAE, with new launches and ready homes from Azizi, Danube and Object 1. Apartments from AED 538,000.</p>
+          <p className="lead">Residential and commercial property across the UAE, with new launches and ready homes from {andList(devNames)}. {minPrice() ? `Apartments from ${aed(minPrice())}.` : ""}</p>
         </div>
         {" "}
         <div className="jtext" data-step="1">

@@ -1,3 +1,5 @@
+import { devNames } from '../data.js';
+
 export default function WhyChoose() {
   return (
     <section className="start" id="start" aria-labelledby="start-h">
@@ -107,8 +109,8 @@ export default function WhyChoose() {
             <div className="gw gw--c">
               <span className="gw__dot" />
               <span>
-                <b>3 developers</b>
-                <small>Azizi, Danube, Object 1</small>
+                <b>{devNames.length} developers</b>
+                <small>{devNames.join(", ")}</small>
               </span>
             </div>
           </figure>

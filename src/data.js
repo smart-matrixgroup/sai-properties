@@ -14,3 +14,16 @@ import site from '../content/settings.json';
 export { site };
 // the address as Google Maps expects it in a link (spaces become +)
 export const mapsQ = encodeURIComponent(site.mapsSearch).replace(/%20/g, '+');
+
+// figures the copy quotes, worked out from the content so they stay right when projects change
+const priced = list => list.map(p => p.priceFrom).filter(n => n > 0);
+export const devNames = [...new Set(projects.map(p => p.developer))];
+export const andList = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
+export const projectsOf = dev => dev ? projects.filter(p => p.developer === dev) : projects;
+export const minPrice = dev => { const n = priced(projectsOf(dev)); return n.length ? Math.min(...n) : 0; };
+export const aed = n => 'AED ' + n.toLocaleString('en-US');
+export const aedShort = n => n >= 1e6 ? `AED ${+(n / 1e6).toFixed(1)}M` : `AED ${Math.round(n / 1000)}K`;
+export const fromPrice = minPrice() ? `from ${aed(minPrice())}` : 'with prices on request';
+export const devFrom = dev => minPrice(dev) ? aedShort(minPrice(dev)) : 'On request';
+export const updateDevs = [...new Set([...devNames, ...updates.map(u => u.developer)])].filter(d => updates.some(u => u.developer === d));
+export const vcard = () => ['BEGIN:VCARD', 'VERSION:3.0', 'N:Vaikunthan;K.;;;', 'FN:K. Vaikunthan', 'ORG:' + site.company, 'TITLE:Director', 'TEL;TYPE=CELL:' + site.phone, 'EMAIL:' + site.email, 'ADR;TYPE=WORK:;;' + site.address.replace(/;/g, ',') + ';;;;', 'URL:https://www.vaikunthan.com/', 'END:VCARD'].join('\r\n');

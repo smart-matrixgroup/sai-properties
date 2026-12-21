@@ -1,4 +1,4 @@
-import { site, mapsQ } from '../data.js';
+import { site, mapsQ, devNames, andList } from '../data.js';
 
 export default function Contact() {
   return (
@@ -163,7 +163,7 @@ export default function Contact() {
                   <use href="#i-shield" />
                 </svg>
                 <span>
-                  <b>Azizi, Danube and Object 1</b>
+                  <b>{andList(devNames)}</b>
                   New launches and resale
                 </span>
               </li>

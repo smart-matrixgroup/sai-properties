@@ -1,4 +1,4 @@
-import { site } from '../data.js';
+import { site, projects, devNames, andList, fromPrice } from '../data.js';
 
 export default function SiteHeader() {
   return (
@@ -54,7 +54,7 @@ export default function SiteHeader() {
                   <div className="mega__side">
                     <p className="mega__h">Three developers</p>
                     {" "}
-                    <p className="muted">Azizi, Danube and Object 1: 20 projects across Dubai and Sharjah, from AED 538,000.</p>
+                    <p className="muted">{`${andList(devNames)}: ${projects.length} projects across Dubai and Sharjah, ${fromPrice}.`}</p>
                     {" "}
                     <a className="link" href="#projects">See all projects</a>
                     {" "}

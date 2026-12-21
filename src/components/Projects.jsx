@@ -1,4 +1,4 @@
-import { projects, projectSummary } from '../data.js';
+import { projects, projectSummary, devNames, andList, minPrice, aed } from '../data.js';
 
 export default function Projects() {
   return (
@@ -18,13 +18,11 @@ export default function Projects() {
           <em>fits your life.</em>
         </h2>
         {" "}
-        <p className="proj__lead reveal">20 projects by Azizi, Danube and Object 1. Start from AED 538,000, or wake up beside the sea on Palm Jumeirah.</p>
+        <p className="proj__lead reveal">{`${projects.length} projects by ${andList(devNames)}. ${minPrice() ? `Start from ${aed(minPrice())}` : "Ask us for prices"}${projects.some(p => /palm jumeirah/i.test(p.location)) ? ", or wake up beside the sea on Palm Jumeirah" : ""}.`}</p>
         {" "}
         <div className="chips" role="group" aria-label="Highlight projects">
           <button className="chip is-on" data-f="All">All</button>
-          <button className="chip" data-f="Azizi">Azizi</button>
-          <button className="chip" data-f="Danube">Danube</button>
-          <button className="chip" data-f="Object 1">Object 1</button>
+          {devNames.map(d => <button key={d} className="chip" data-f={d}>{d}</button>)}
           <button className="chip" data-f="Ready">Ready</button>
         </div>
       </div>

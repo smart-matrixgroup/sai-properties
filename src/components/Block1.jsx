@@ -1,3 +1,5 @@
+import { devNames, andList, projectsOf, devFrom } from '../data.js';
+
 export default function Block1() {
   return (
     <section className="devs sec" id="developers" aria-labelledby="dev-h">
@@ -8,7 +10,7 @@ export default function Block1() {
             <em>one trusted agent.</em>
           </h2>
           {" "}
-          <p className="muted reveal">Compare Azizi, Danube and Object 1 side by side, then let one team handle the viewing, the paperwork and the keys.</p>
+          <p className="muted reveal">Compare {andList(devNames)} side by side, then let one team handle the viewing, the paperwork and the keys.</p>
         </div>
         {" "}
         <div className="devs__row">
@@ -29,11 +31,11 @@ export default function Block1() {
                   </span>
                   <span className="dv__f">
                     <span>
-                      <b>8</b>
+                      <b>{projectsOf("Azizi").length}</b>
                       projects
                     </span>
                     <span>
-                      <b>AED 538K</b>
+                      <b>{devFrom("Azizi")}</b>
                       starting from
                     </span>
                   </span>
@@ -66,11 +68,11 @@ export default function Block1() {
                   </span>
                   <span className="dv__f">
                     <span>
-                      <b>6</b>
+                      <b>{projectsOf("Danube").length}</b>
                       projects
                     </span>
                     <span>
-                      <b>AED 900K</b>
+                      <b>{devFrom("Danube")}</b>
                       starting from
                     </span>
                   </span>
@@ -100,11 +102,11 @@ export default function Block1() {
                   </span>
                   <span className="dv__f">
                     <span>
-                      <b>6</b>
+                      <b>{projectsOf("Object 1").length}</b>
                       projects
                     </span>
                     <span>
-                      <b>AED 560K</b>
+                      <b>{devFrom("Object 1")}</b>
                       starting from
                     </span>
                   </span>
