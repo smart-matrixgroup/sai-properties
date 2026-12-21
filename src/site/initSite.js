@@ -18,12 +18,13 @@ const WA = 'https://wa.me/' + site.whatsapp;
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const img = n => /^(https?:|assets\/)/.test(n) ? n : `assets/img/${n}.${/^azizi-/.test(n) ? "jpg" : "webp"}`;
 const waText = t => `${WA}?text=${encodeURIComponent(t)}`;
+const fpos = o => o && o.focus ? ` style="object-position:${o.focus}"` : '';
 const sqft = a => /sq/i.test(a) ? a : `${a} sq ft`;
 
 /* ---------------- data (from the SAI Properties site) ---------------- */
-const SERVICES = servicesData.map(s => ({ t: s.title, cat: s.category, d: s.description, tag: s.badge || undefined, img: s.image }));
-const PROJECTS = projectsData.map(p => ({ t: p.name, dev: p.developer, cat: p.category, loc: p.location, type: p.type, beds: p.bedrooms, area: p.area, num: p.priceFrom, price: p.priceLabel, st: p.status, del: p.handover, feat: p.featured ? 1 : 0, hl: p.highlights, img: p.image, local: p.pageSection, link: p.officialLink }));
-const UPDATES = updatesData.map(u => ({ p: u.project, dev: u.developer, loc: u.location, pr: u.progress ?? undefined, st: u.status, stage: u.stage || undefined, del: u.handover, u: u.text, d: u.updated, link: u.officialLink, img: u.image }));
+const SERVICES = servicesData.map(s => ({ t: s.title, cat: s.category, d: s.description, tag: s.badge || undefined, img: s.image, focus: s.focus }));
+const PROJECTS = projectsData.map(p => ({ t: p.name, dev: p.developer, cat: p.category, loc: p.location, type: p.type, beds: p.bedrooms, area: p.area, num: p.priceFrom, price: p.priceLabel, st: p.status, del: p.handover, feat: p.featured ? 1 : 0, hl: p.highlights, img: p.image, local: p.pageSection, link: p.officialLink, focus: p.focus, alt: p.alt }));
+const UPDATES = updatesData.map(u => ({ p: u.project, dev: u.developer, loc: u.location, pr: u.progress ?? undefined, st: u.status, stage: u.stage || undefined, del: u.handover, u: u.text, d: u.updated, link: u.officialLink, img: u.image, focus: u.focus }));
 
 
 const AMEN = [
@@ -222,8 +223,8 @@ new IntersectionObserver(es => { wavesOn = es[0].isIntersecting; }, { rootMargin
 
 /* ---------------- services: queue carousel, the chosen card grows into the stage ---------------- */
 const oBg = $('#offerBg'), oTrack = $('#offerTrack'), oCopy = $('#offerCopy'), oBar = $('#oBar'), oPanel = $('.opanel');
-oBg.innerHTML = SERVICES.map((s, i) => `<img src="${img(s.img)}" alt=""${i ? ' loading="lazy"' : ''}>`).join('');
-oTrack.innerHTML = SERVICES.map((s, i) => `<button class="ocard" data-i="${i}" aria-label="Show ${esc(s.t)}"><img src="${img(s.img)}" alt="" loading="lazy"><em class="ocard__n">${String(i + 1).padStart(2, "0")}</em><span class="ocard__t"><i></i><b>${esc(s.t)}</b><span>${esc(s.tag || s.cat)}</span></span></button>`).join('');
+oBg.innerHTML = SERVICES.map((s, i) => `<img src="${img(s.img)}" alt=""${fpos(s)}${i ? ' loading="lazy"' : ''}>`).join('');
+oTrack.innerHTML = SERVICES.map((s, i) => `<button class="ocard" data-i="${i}" aria-label="Show ${esc(s.t)}"><img src="${img(s.img)}" alt=""${fpos(s)} loading="lazy"><em class="ocard__n">${String(i + 1).padStart(2, "0")}</em><span class="ocard__t"><i></i><b>${esc(s.t)}</b><span>${esc(s.tag || s.cat)}</span></span></button>`).join('');
 const oCards = $$('.ocard', oTrack);
 let oi = -1, oPaused = false, oHover = false, oVisible = false, oT0 = performance.now(), oProg = 0, oBusy = false;
 const OMS = 6500;
@@ -255,7 +256,7 @@ function setOffer(i, fromCard) {
   if (prev >= 0 && !reduced) {
     // the card the visitor sees grows into the full stage, carrying the same picture
     const card = oCards[i], pr = oPanel.getBoundingClientRect(), cr = card.getBoundingClientRect();
-    const m = document.createElement('img'); m.className = 'omorph'; m.src = img(s.img); m.alt = '';
+    const m = document.createElement('img'); m.className = 'omorph'; m.src = img(s.img); m.alt = ''; m.style.objectPosition = s.focus || '';
     Object.assign(m.style, { left: cr.left - pr.left + 'px', top: cr.top - pr.top + 'px', width: cr.width + 'px', height: cr.height + 'px' });
     oPanel.append(m); oBusy = true;
     requestAnimationFrame(() => requestAnimationFrame(() => { m.classList.add('go'); Object.assign(m.style, { left: 0, top: 0, width: pr.width + 'px', height: pr.height + 'px' }); }));
@@ -295,7 +296,7 @@ const P = PROJECTS, PN = P.length;
 let pc = 0, match = P.map(() => true);
 ring.innerHTML = P.map((p, i) => `
   <article class="rc" data-i="${i}" aria-label="${esc(p.t)}">
-    <img src="${img(p.img)}" alt="${esc(p.t)}" loading="lazy" draggable="false">
+    <img src="${img(p.img)}" alt="${esc(p.alt || p.t)}"${fpos(p)} loading="lazy" draggable="false">
     <div class="rc__tags"><span class="pill${p.st === 'Ready' ? ' pill--ready' : ''}">${p.st}</span><span class="pill pill--feat">${p.dev}</span></div>
     <button class="rc__exp" data-act="expand" aria-label="Open details for ${esc(p.t)}"><svg><use href="#i-expand"/></svg></button>
     <div class="rc__mini"><b>${esc(p.t)}</b><span>${esc(p.loc.split(',')[0])}</span></div>
@@ -393,7 +394,7 @@ ring.addEventListener('click', e => {
 });
 const dlg = $('#pdlg');
 function openDlg(p) {
-  $('#dlgImg').src = img(p.img); $('#dlgImg').alt = p.t;
+  $('#dlgImg').src = img(p.img); $('#dlgImg').alt = p.alt || p.t; $('#dlgImg').style.objectPosition = p.focus || '';
   $('#dlgK').textContent = `${p.st}, delivery ${p.del}`; $('#dlgT').textContent = p.t; $('#dlgL').textContent = p.loc;
   $('#dlgG').innerHTML = [['Starting price', p.price.replace('From ', '')], ['Type', p.type], ['Bedrooms', p.beds], ['Area', p.area ? sqft(p.area) : 'Ask us']].map(([k, v]) => `<div><small>${k}</small><b>${esc(v)}</b></div>`).join('');
   $('#dlgH').textContent = p.hl.replace(/ · /g, ', ');
@@ -471,7 +472,7 @@ function spot(i) {
   uSel = i; const u = UPDATES[i], c = stClass(u.st);
   $$('.cu__row', urows).forEach(b => b.setAttribute('aria-pressed', +b.dataset.i === i));
   sImg.classList.add('is-swap');
-  setTimeout(() => { sImg.src = img(u.img); sImg.alt = u.p; sImg.classList.remove('is-swap'); }, 110);
+  setTimeout(() => { sImg.src = img(u.img); sImg.alt = u.p; sImg.style.objectPosition = u.focus || ''; sImg.classList.remove('is-swap'); }, 110);
   const st = $('#sSt'); st.className = 'cu__st cu__st--' + c; st.textContent = u.st;
   $('#sDate').textContent = u.d ? 'Updated ' + u.d : u.pr ? 'Completed' : 'Site video'; $('#sName').textContent = u.p; $('#sLoc').textContent = u.loc;
   $('#sDel').textContent = u.del; $('#sStage').textContent = u.stage || STAGE[c]; $('#sTxt').textContent = u.u; $('#sLink').href = u.link;
@@ -486,7 +487,7 @@ function renderUpdates(f) {
   urows.innerHTML = order.map((i, k) => { const u = UPDATES[i], on = uMatch(u), c = stClass(u.st);
     const pill = u.pr === 100 ? 'Handed over' : esc(u.del.replace(/ \(.*\)/, ''));
     return '<button class="cu__row' + (on ? '' : ' is-off') + '" data-i="' + i + '" aria-pressed="false" style="--p:' + (u.pr || 0) + '%;--k:' + k + '"' + (on ? '' : ' tabindex="-1"') + '>'
-      + '<img src="' + img(u.img) + '" alt="" loading="lazy">'
+      + '<img src="' + img(u.img) + '" alt=""' + fpos(u) + ' loading="lazy">'
       + '<span class="cu__nm"><b>' + esc(u.p) + '</b><small>' + esc(u.loc) + '</small></span>'
       + '<span class="cu__pill cu__pill--' + c + '">' + pill + '</span>'
       + '<em>' + (u.pr == null ? 'Video' : u.pr + '%') + '</em><span class="cu__bar"><i></i></span></button>'; }).join('');

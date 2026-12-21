@@ -1,0 +1,11 @@
+{
+  "name": "sai-properties-studio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Admin panel for the SAI Properties website (Sanity Studio)",
+  "type": "module",
+  "scripts": {
+    "dev": "sanity dev",
+    "deploy": "sanity deploy"
+  }
+}

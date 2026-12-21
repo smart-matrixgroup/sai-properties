@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr --logLevel warn && node scripts/prerender.mjs",
-    "preview": "vite preview"
+    "build": "node scripts/fetch-content.mjs && node scripts/check-content.mjs && vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr --logLevel warn && node scripts/prerender.mjs",
+    "preview": "vite preview",
+    "seed": "node scripts/seed-sanity.mjs"
   },
   "dependencies": {
     "lenis": "1.1.13",
