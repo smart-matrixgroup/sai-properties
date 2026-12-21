@@ -31,6 +31,9 @@ jobs:
       - run: npm ci
       # fetches the content, checks it, builds the page and checks that every file it uses is there; any failure stops here and the live site stays as it was
       - run: npm run build
+      # the admin panel, at <site>/SM-ADMIN
+      - run: npm ci --prefix studio
+      - run: npm run build:admin
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
