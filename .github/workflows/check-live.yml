@@ -1,0 +1,20 @@
+name: Daily live check
+
+# Every morning at 9:00 Dubai time: every picture and file on the live site must load. A failure sends an email from GitHub.
+on:
+  schedule:
+    - cron: '0 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-live:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/check-live.mjs https://smart-matrixgroup.github.io/sai-properties/

@@ -1,8 +1,11 @@
 name: Deploy to GitHub Pages
 
+# Runs on every push, when the admin panel publishes (repository_dispatch from a Sanity webhook), or by hand.
 on:
   push:
     branches: [main]
+  repository_dispatch:
+    types: [sanity-publish]
   workflow_dispatch:
 
 permissions:
@@ -12,22 +15,36 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
       - run: npm ci
+      # fetches the content, checks it, builds the page and checks that every file it uses is there; any failure stops here and the live site stays as it was
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+      # a copy of every published version of the content, kept on the content-history branch (the free admin panel keeps only 3 days of history)
+      - name: Keep a copy of the published content
+        continue-on-error: true
+        run: |
+          git config user.name "SAI Properties website"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p "$RUNNER_TEMP/snap" && cp content/*.json "$RUNNER_TEMP/snap/"
+          if git fetch -q origin content-history; then git checkout -q -B content-history FETCH_HEAD; else git checkout -q --orphan content-history && git rm -rqf .; fi
+          cp "$RUNNER_TEMP"/snap/*.json .
+          git add -- *.json
+          git diff --cached --quiet || { git commit -qm "Content published $(date -u +'%Y-%m-%d %H:%M UTC')" && git push -q origin content-history; }
 
   deploy:
     needs: build
@@ -38,3 +55,14 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # opens the live page after publishing and checks that every picture and file loads
+  check-live:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: sleep 30 && node scripts/check-live.mjs https://smart-matrixgroup.github.io/sai-properties/

@@ -19,6 +19,14 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 const img = n => /^(https?:|assets\/)/.test(n) ? n : `assets/img/${n}.${/^azizi-/.test(n) ? "jpg" : "webp"}`;
 const waText = t => `${WA}?text=${encodeURIComponent(t)}`;
 const fpos = o => o && o.focus ? ` style="object-position:${o.focus}"` : '';
+/* a photo that fails to load (a slow network, a removed YouTube thumbnail) shows the SAI Properties picture instead of a broken image */
+const FALLBACK = 'assets/img/fallback.webp';
+const rescue = im => {
+  if (!im || im.tagName !== 'IMG' || im.dataset.fb || !im.getAttribute('src')) return;
+  im.dataset.fb = '1'; im.removeAttribute('srcset'); im.closest('picture')?.querySelectorAll('source').forEach(s => s.remove()); im.src = FALLBACK;
+};
+document.addEventListener('error', e => rescue(e.target), true);
+document.querySelectorAll('img').forEach(im => { if (im.complete && im.getAttribute('src') && !im.naturalWidth) rescue(im); });
 const sqft = a => /sq/i.test(a) ? a : `${a} sq ft`;
 
 /* ---------------- data (from the SAI Properties site) ---------------- */

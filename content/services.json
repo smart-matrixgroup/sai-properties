@@ -5,7 +5,7 @@
     "category": "Buy and sell",
     "description": "Find your dream home from our curated collection of villas, apartments, and townhouses across prime Dubai locations.",
     "focus": "",
-    "image": "https://cdn.sanity.io/images/w2tyhofk/production/75c740de62eea474d36cbe2ad3df857ec1da7901-2560x1708.webp?w=1920&fit=max&auto=format&q=78",
+    "image": "assets/img/cms/75c740de62eea474d36cbe2ad3df857ec1da7901-2560x1708-1920.webp",
     "title": "Residential Sales"
   },
   {
@@ -14,7 +14,7 @@
     "category": "Offices and retail",
     "description": "Office spaces, retail units, and commercial plots strategically located to power your business growth in UAE.",
     "focus": "",
-    "image": "https://cdn.sanity.io/images/w2tyhofk/production/ed70e9000bb1d29d1049b8a313ddc7cd45d101a8-2560x1491.webp?w=1920&fit=max&auto=format&q=78",
+    "image": "assets/img/cms/ed70e9000bb1d29d1049b8a313ddc7cd45d101a8-2560x1491-1920.webp",
     "title": "Commercial Properties"
   },
   {
@@ -23,7 +23,7 @@
     "category": "Returns",
     "description": "Maximise your ROI with our expert investment advisory, from off-plan projects to ready properties with high yield.",
     "focus": "",
-    "image": "https://cdn.sanity.io/images/w2tyhofk/production/13f1739b333bf39321d25e08d7ad96e73198f50b-2048x2048.jpg?w=1920&fit=max&auto=format&q=78",
+    "image": "assets/img/cms/13f1739b333bf39321d25e08d7ad96e73198f50b-2048x2048-1920.webp",
     "title": "Property Investment"
   },
   {
@@ -32,7 +32,7 @@
     "category": "After you buy",
     "description": "End-to-end property management including tenant sourcing, maintenance coordination, and rental income handling.",
     "focus": "",
-    "image": "https://cdn.sanity.io/images/w2tyhofk/production/4d756f52a1523653d6141e310a6f4d7848fc3fe8-2560x1707.webp?w=1920&fit=max&auto=format&q=78",
+    "image": "assets/img/cms/4d756f52a1523653d6141e310a6f4d7848fc3fe8-2560x1707-1920.webp",
     "title": "Property Management"
   },
   {
@@ -41,7 +41,7 @@
     "category": "Guidance",
     "description": "Personalised guidance throughout your property journey, from valuation and listing to negotiations and closing.",
     "focus": "",
-    "image": "https://cdn.sanity.io/images/w2tyhofk/production/2f1f48efed1d2dc5bb17015d43fb7c39984a9584-2560x1922.webp?w=1920&fit=max&auto=format&q=78",
+    "image": "assets/img/cms/2f1f48efed1d2dc5bb17015d43fb7c39984a9584-2560x1922-1920.webp",
     "title": "Buyer & Seller Advisory"
   },
   {
@@ -50,7 +50,7 @@
     "category": "Paperwork",
     "description": "Seamless handling of all property documentation, title deed transfers, and RERA compliance for a stress-free transaction.",
     "focus": "",
-    "image": "https://cdn.sanity.io/images/w2tyhofk/production/abc743b76d4e22d07bb8c1a4d38643caf719efa6-1481x887.webp?w=1920&fit=max&auto=format&q=78",
+    "image": "assets/img/cms/abc743b76d4e22d07bb8c1a4d38643caf719efa6-1481x887-1920.webp",
     "title": "Legal & Documentation"
   }
 ]
