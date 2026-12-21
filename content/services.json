@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Residential Sales",
+    "category": "Buy and sell",
+    "description": "Find your dream home from our curated collection of villas, apartments, and townhouses across prime Dubai locations.",
+    "badge": "Most Popular",
+    "image": "assets/img/u7.webp"
+  },
+  {
+    "title": "Commercial Properties",
+    "category": "Offices and retail",
+    "description": "Office spaces, retail units, and commercial plots strategically located to power your business growth in UAE.",
+    "badge": "",
+    "image": "assets/img/u5.webp"
+  },
+  {
+    "title": "Property Investment",
+    "category": "Returns",
+    "description": "Maximise your ROI with our expert investment advisory, from off-plan projects to ready properties with high yield.",
+    "badge": "High ROI",
+    "image": "assets/img/azizi-1.jpg"
+  },
+  {
+    "title": "Property Management",
+    "category": "After you buy",
+    "description": "End-to-end property management including tenant sourcing, maintenance coordination, and rental income handling.",
+    "badge": "",
+    "image": "assets/img/u3.webp"
+  },
+  {
+    "title": "Buyer & Seller Advisory",
+    "category": "Guidance",
+    "description": "Personalised guidance throughout your property journey, from valuation and listing to negotiations and closing.",
+    "badge": "",
+    "image": "assets/img/u4.webp"
+  },
+  {
+    "title": "Legal & Documentation",
+    "category": "Paperwork",
+    "description": "Seamless handling of all property documentation, title deed transfers, and RERA compliance for a stress-free transaction.",
+    "badge": "",
+    "image": "assets/img/florence-3.webp"
+  }
+]

@@ -28,7 +28,7 @@ export default function Hero() {
         <div className="scene scene--time" data-level="48" data-name="The Residence">
           <picture>
             <source media="(max-aspect-ratio: 3/4)" srcSet="assets/img/hero-residence-p.webp" />
-            <img src="assets/img/hero-residence.webp" alt="Penthouse living room with gold ring chandeliers and a view of the Dubai skyline at dusk" decoding="async" fetchPriority="low" width="1672" height="941" />
+            <img src="assets/img/hero-residence.webp" alt="Penthouse living room with gold ring chandeliers and a view of the Dubai skyline at dusk" decoding="async" fetchpriority="low" width="1672" height="941" />
           </picture>
           {" "}
           <span className="hot" style={{ "--x": "28%", "--y": "44%" }}>
@@ -43,13 +43,13 @@ export default function Hero() {
         </div>
         {" "}
         <div className="scene scene--camp" data-level="96" data-name="Maritime City">
-          <img src="assets/img/partners/shahrukhz-campaign.webp" fetchPriority="low" alt="Shahrukhz Residences by Danube, Dubai Maritime City: the official campaign with the waterfront tower" decoding="async" width="1920" height="1080" />
+          <img src="assets/img/partners/shahrukhz-campaign.webp" fetchpriority="low" alt="Shahrukhz Residences by Danube, Dubai Maritime City: the official campaign with the waterfront tower" decoding="async" width="1920" height="1080" />
         </div>
         {" "}
         <div className="scene" data-level="131" data-name="Sky Level">
           <picture>
             <source media="(max-aspect-ratio: 3/4)" srcSet="assets/img/hero-sky-p.webp" />
-            <img src="assets/img/hero-sky.webp" alt="Sheikh Zayed Road towers and light trails at night" decoding="async" fetchPriority="low" width="1672" height="941" />
+            <img src="assets/img/hero-sky.webp" alt="Sheikh Zayed Road towers and light trails at night" decoding="async" fetchpriority="low" width="1672" height="941" />
           </picture>
         </div>
         {" "}

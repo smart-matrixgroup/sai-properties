@@ -1,3 +1,5 @@
+import { projects, projectSummary } from '../data.js';
+
 export default function Projects() {
   return (
     <section className="proj sec" id="projects" aria-labelledby="projects-h">
@@ -28,86 +30,7 @@ export default function Projects() {
       </div>
       {" "}
       <div className="ring" id="cflow" tabIndex="0" role="group" aria-roledescription="carousel" aria-label="Featured projects, use the arrow keys to browse">
-        <article>
-          <p>Azizi Florence</p>
-          <p>Villa / Townhouse / Apartment by Azizi in Um Fanain, Sharjah — E311. From AED 2,120,000. Bedrooms: 3–6. Off-plan, handover Q3 2029. Sharjah's Largest Masterplan · 10,000+ Homes · 1.7M sqft Park · 30/70 Payment Plan.</p>
-        </article>
-        <article>
-          <p>Burj Azizi</p>
-          <p>Suites / Apartments / Hotel by Azizi in Sheikh Zayed Road, Dubai. From AED 7,500,000. Bedrooms: 1–5+. Off-plan, handover Q4 2028. World's 2nd Tallest Tower · 725m · 131+ Floors · 7-Star Hotel · 1,047 Residences.</p>
-        </article>
-        <article>
-          <p>Azizi Venice</p>
-          <p>Apartment / Villa by Azizi in Dubai South, Dubai. From AED 600,000. Bedrooms: Studio–3. Off-plan, handover Q4 2026. Crystal Lagoon · 36,000+ Units · Opera House · Waterfront Boulevard.</p>
-        </article>
-        <article>
-          <p>Azizi Riviera</p>
-          <p>Apartment by Azizi in Meydan, MBR City, Dubai. From AED 538,000. Bedrooms: Studio–3. Off-plan, handover Q4 2027. Mediterranean Community · 75 Buildings · Crystal Lagoon · 5-Star Hotel.</p>
-        </article>
-        <article>
-          <p>Azizi Creek Views III</p>
-          <p>Apartment by Azizi in Dubai Healthcare City, Al Jaddaf. From AED 538,000. Bedrooms: Studio–3. Off-plan, handover Q3 2027. Panoramic Creek Views · Modern Finishes · Near Downtown Dubai.</p>
-        </article>
-        <article>
-          <p>Azizi Rivière Rêve</p>
-          <p>Apartment by Azizi in Meydan, MBR City, Dubai. From AED 900,000. Bedrooms: Studio–3. Off-plan, handover Q2 2027. 5-Star Hotel-Inspired · Infinity Pool · Crystal Lagoon · Retail Boulevard.</p>
-        </article>
-        <article>
-          <p>Azizi Mina</p>
-          <p>Apartment / Penthouse by Azizi in Palm Jumeirah, Dubai. From AED 3,200,000. Bedrooms: 1–4. Ready. 178 Apartments · 4 Penthouses · Beachfront · Ready to Move.</p>
-        </article>
-        <article>
-          <p>Azizi Royal Bay</p>
-          <p>Apartment / Penthouse by Azizi in Palm Jumeirah, Dubai. From AED 2,500,000. Bedrooms: 1–4. Ready. 90 Units · Sea Views · Private Beach · Gym & Pool.</p>
-        </article>
-        <article>
-          <p>Shahrukhz Residences</p>
-          <p>Apartment by Danube in Dubai Maritime City, Dubai. From AED 1,650,000. Bedrooms: Studio–3. Off-plan, handover Q4 2029. Furnished waterfront homes and penthouses · 30/70 payment plan.</p>
-        </article>
-        <article>
-          <p>Bayz101</p>
-          <p>Apartment by Danube in Business Bay, Dubai. From AED 1,175,000. Bedrooms: Studio–4. Off-plan, handover June 2028. 1,346 apartments · 30/60 payment plan.</p>
-        </article>
-        <article>
-          <p>Diamondz</p>
-          <p>Apartment by Danube in Jumeirah Lake Towers, Dubai. From AED 1,100,000. Bedrooms: Studio–4. Off-plan, handover Nov 2027. 1,219 apartments · 30/60 payment plan.</p>
-        </article>
-        <article>
-          <p>Oceanz</p>
-          <p>Apartment by Danube in Dubai Maritime City, Dubai. From AED 1,200,000. Bedrooms: Studio–4. Off-plan, handover Q1 2027. 1,705 apartments · 30/70 payment plan.</p>
-        </article>
-        <article>
-          <p>Fashionz</p>
-          <p>Apartment by Danube in Jumeirah Village Triangle, Dubai. From AED 1,513,000. Bedrooms: Studio–3. Off-plan, handover July 2027. 788 apartments · 30/70 payment plan.</p>
-        </article>
-        <article>
-          <p>Sparklz</p>
-          <p>Apartment by Danube in Al Furjan, Dubai. From AED 900,000. Bedrooms: Studio–3. Off-plan, handover Q2 2028. 356 apartments · 30/60 payment plan.</p>
-        </article>
-        <article>
-          <p>V1TER</p>
-          <p>Apartment by Object 1 in Jumeirah Village Circle, Dubai. From AED 560,000. Bedrooms: Studio–3. Off-plan, handover Ask us. 25-storey tower with furnished apartments.</p>
-        </article>
-        <article>
-          <p>1WOOD</p>
-          <p>Apartment by Object 1 in Jumeirah Village Circle, Dubai. From AED 635,136. Bedrooms: Studio–2. Off-plan, handover Ask us. 17 storeys · Furnished apartments · Coworking space · Pool.</p>
-        </article>
-        <article>
-          <p>Sky Level 1</p>
-          <p>Apartment by Object 1 in Jumeirah Village Circle, Dubai. From AED 945,000. Bedrooms: 1. Off-plan, handover Ask us. Contemporary one-bedroom homes in JVC.</p>
-        </article>
-        <article>
-          <p>RA1N</p>
-          <p>Apartment by Object 1 in Jumeirah Village Circle, Dubai. From AED 959,936. Bedrooms: 1–2. Ready. 25-storey building in a quiet part of JVC.</p>
-        </article>
-        <article>
-          <p>LUM1NAR Tower 1</p>
-          <p>Apartment by Object 1 in Jumeirah Village Triangle, Dubai. Price on request. Bedrooms: Ask us. Off-plan, handover Ask us. Modern apartments in JVT.</p>
-        </article>
-        <article>
-          <p>IR1DIAN Park</p>
-          <p>Apartment by Object 1 in Jumeirah Village Circle, Dubai. Price on request. Bedrooms: Ask us. Off-plan, handover Ask us. Low-rise homes with landscaped gardens, pool and gym.</p>
-        </article>
+        {projects.map(p => <article key={p.name}><p>{p.name}</p><p>{projectSummary(p)}</p></article>)}
       </div>
       {" "}
       <div className="wrap dockrow">
