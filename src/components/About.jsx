@@ -39,7 +39,7 @@ export default function About() {
               <div className="director__txt">
                 <p className="director__name">K. Vaikunthan</p>
                 {" "}
-                <p className="director__role">Coordinator Director, SAI Properties FZ-LLC</p>
+                <p className="director__role">Director, SAI Properties FZ-LLC</p>
                 {" "}
                 <a className="director__pf" href="https://www.vaikunthan.com/" target="_blank" rel="noopener">
                   <svg>

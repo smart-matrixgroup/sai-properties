@@ -103,7 +103,7 @@ export default function Contact() {
                     {" "}
                     <div className="bc__right">
                       <p className="bc__name">K. Vaikunthan</p>
-                      <p className="bc__role">Coordinator Director</p>
+                      <p className="bc__role">Director</p>
                       <i className="bc__rule" />
                       {" "}
                       <div className="bc__rows">
