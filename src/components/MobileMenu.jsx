@@ -1,3 +1,5 @@
+import { site } from '../data.js';
+
 export default function MobileMenu() {
   return (
     <div className="menu" id="menu" aria-hidden="true">
@@ -29,8 +31,8 @@ export default function MobileMenu() {
       </nav>
       {" "}
       <div className="menu__foot">
-        <a href="tel:+971567986455">+971 56 798 6455</a>
-        <a href="mailto:saipropertiesfzllc@gmail.com">saipropertiesfzllc@gmail.com</a>
+        <a href={`tel:${site.phone}`}>{site.phoneDisplay}</a>
+        <a href={`mailto:${site.email}`}>{site.email}</a>
       </div>
     </div>
   );

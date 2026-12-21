@@ -1,3 +1,5 @@
+import { site } from '../data.js';
+
 export default function About() {
   return (
     <section className="about sec" id="about" aria-labelledby="about-h">
@@ -48,19 +50,19 @@ export default function About() {
               </div>
               {" "}
               <div className="director__act">
-                <a href="https://wa.me/971567986455" target="_blank" rel="noopener" aria-label="WhatsApp K. Vaikunthan">
+                <a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener" aria-label="WhatsApp K. Vaikunthan">
                   <svg>
                     <use href="#i-wa" />
                   </svg>
                 </a>
                 {" "}
-                <a href="tel:+971567986455" aria-label="Call K. Vaikunthan">
+                <a href={`tel:${site.phone}`} aria-label="Call K. Vaikunthan">
                   <svg>
                     <use href="#i-phone" />
                   </svg>
                 </a>
                 {" "}
-                <a href="mailto:saipropertiesfzllc@gmail.com" aria-label="Email K. Vaikunthan">
+                <a href={`mailto:${site.email}`} aria-label="Email K. Vaikunthan">
                   <svg>
                     <use href="#i-mail" />
                   </svg>

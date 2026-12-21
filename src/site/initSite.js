@@ -1,5 +1,6 @@
 /* SAI Properties FZ-LLC — interactions (vanilla JS; Lenis for smooth scroll) */
 import Lenis from 'lenis';
+import site from '../../content/settings.json';
 import projectsData from '../../content/projects.json';
 import servicesData from '../../content/services.json';
 import updatesData from '../../content/updates.json';
@@ -13,7 +14,7 @@ const lerp = (a, b, t) => a + (b - a) * t;
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
 if (reduced) document.documentElement.classList.add('reduced');
-const WA = 'https://wa.me/971567986455';
+const WA = 'https://wa.me/' + site.whatsapp;
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const img = n => /^(https?:|assets\/)/.test(n) ? n : `assets/img/${n}.${/^azizi-/.test(n) ? "jpg" : "webp"}`;
 const waText = t => `${WA}?text=${encodeURIComponent(t)}`;
@@ -426,7 +427,7 @@ function showFlo(k) {
   floPanels.forEach(p => { const on = p.dataset.k === k; p.classList.toggle('is-active', on); p.setAttribute('aria-pressed', on); });
   $('#flTag').textContent = d.tag; $('#flKick').textContent = d.kick; $('#flo-h').innerHTML = d.h;
   $('#flP1').textContent = d.p1; $('#flP2').innerHTML = d.p2;
-  $('#flWa').href = 'https://wa.me/971567986455?text=' + encodeURIComponent(d.wa);
+  $('#flWa').href = WA + '?text=' + encodeURIComponent(d.wa);
   floIntro.classList.remove('swap'); void floIntro.offsetWidth; floIntro.classList.add('swap');
 }
 floPanels.forEach(p => p.addEventListener('click', () => showFlo(p.dataset.k)));
@@ -689,13 +690,13 @@ if (fine && !reduced) {
 }
 $('#saveContact').addEventListener('click', e => {
   e.preventDefault();
-  const v = ['BEGIN:VCARD', 'VERSION:3.0', 'N:Vaikunthan;K.;;;', 'FN:K. Vaikunthan', 'ORG:SAI Properties FZ-LLC', 'TITLE:Coordinator Director', 'TEL;TYPE=CELL:+971567986455', 'EMAIL:saipropertiesfzllc@gmail.com', 'ADR;TYPE=WORK:;M-41;Abdulla Kamber Business Center Building, Hor Al Anz, Deira;Dubai;;;UAE', 'URL:https://www.vaikunthan.com/', 'END:VCARD'].join('\r\n');
+  const v = ['BEGIN:VCARD', 'VERSION:3.0', 'N:Vaikunthan;K.;;;', 'FN:K. Vaikunthan', 'ORG:SAI Properties FZ-LLC', 'TITLE:Coordinator Director', 'TEL;TYPE=CELL:' + site.phone, 'EMAIL:' + site.email, 'ADR;TYPE=WORK:;M-41;Abdulla Kamber Business Center Building, Hor Al Anz, Deira;Dubai;;;UAE', 'URL:https://www.vaikunthan.com/', 'END:VCARD'].join('\r\n');
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([v], { type: 'text/vcard' })); a.download = 'K-Vaikunthan-SAI-Properties.vcf'; a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 });
 
 /* ---------------- call and email: phones open their own apps; computers get options that always work ---------------- */
-const MAIL = 'saipropertiesfzllc@gmail.com', TEL = '+971 56 798 6455';
+const MAIL = site.email, TEL = site.phoneDisplay;
 const onPhone = () => matchMedia('(pointer:coarse)').matches;
 const gmail = (su, body) => `https://mail.google.com/mail/?view=cm&fs=1&to=${MAIL}&su=${encodeURIComponent(su)}&body=${encodeURIComponent(body)}`;
 const reach = $('#reach');
@@ -703,7 +704,7 @@ function openReach(kind) {
   const call = kind === 'call', val = call ? TEL : MAIL, a = $('#reachA'), b = $('#reachB'), cp = $('#reachC');
   $('#reachL').textContent = call ? 'Call or message us' : 'Email us'; $('#reachT').textContent = val;
   a.textContent = call ? 'Message on WhatsApp' : 'Write in Gmail'; a.href = call ? waText('Hello SAI Properties, please call me back.') : gmail('Property enquiry', 'Hello SAI Properties,\n\n');
-  b.textContent = call ? 'Call from this computer' : 'Use my email app'; b.href = call ? 'tel:+971567986455' : 'mailto:' + MAIL;
+  b.textContent = call ? 'Call from this computer' : 'Use my email app'; b.href = call ? 'tel:' + site.phone : 'mailto:' + MAIL;
   cp.textContent = call ? 'Copy number' : 'Copy email address';
   cp.onclick = async () => { try { await navigator.clipboard.writeText(val); } catch { const t = document.createElement('textarea'); t.value = val; reach.append(t); t.select(); document.execCommand('copy'); t.remove(); } cp.textContent = 'Copied'; };
   reach.showModal();

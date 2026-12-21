@@ -1,3 +1,5 @@
+import { site, mapsQ } from '../data.js';
+
 export default function Footer() {
   return (
     <footer className="footer">
@@ -39,7 +41,7 @@ export default function Footer() {
             <p className="review__p">Your review takes less than a minute and helps other buyers find an agent they can trust.</p>
           </div>
           {" "}
-          <a className="review__btn" id="reviewLink" href="https://www.google.com/search?q=SAI+Properties+FZ-LLC+Hor+Al+Anz+Dubai+reviews" target="_blank" rel="noopener">
+          <a className="review__btn" id="reviewLink" href={`${site.reviewLink}`} target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.4 1.1 6.2L12 17.1 6.4 20l1.1-6.2L2.9 9.4l6.3-.9z" />
             </svg>
@@ -62,25 +64,25 @@ export default function Footer() {
             <p className="muted">Your gateway to luxury living in Dubai, connecting you to the finest properties and investment opportunities across the UAE.</p>
             {" "}
             <div className="footer__soc">
-              <a href="https://wa.me/971567986455" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+              <a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
                 <svg aria-hidden="true">
                   <use href="#i-wa" />
                 </svg>
               </a>
               {" "}
-              <a href="tel:+971567986455" aria-label="Call +971 56 798 6455">
+              <a href={`tel:${site.phone}`} aria-label={`Call ${site.phoneDisplay}`}>
                 <svg aria-hidden="true">
                   <use href="#i-phone" />
                 </svg>
               </a>
               {" "}
-              <a href="mailto:saipropertiesfzllc@gmail.com" aria-label="Email SAI Properties">
+              <a href={`mailto:${site.email}`} aria-label="Email SAI Properties">
                 <svg aria-hidden="true">
                   <use href="#i-mail" />
                 </svg>
               </a>
               {" "}
-              <a href="https://maps.google.com/?q=Abdulla+Kamber+Business+Center+Building+Hor+Al+Anz+Deira+Dubai" target="_blank" rel="noopener" aria-label="Office on Google Maps">
+              <a href={`https://maps.google.com/?q=${mapsQ}`} target="_blank" rel="noopener" aria-label="Office on Google Maps">
                 <svg aria-hidden="true">
                   <use href="#i-pin" />
                 </svg>
@@ -140,15 +142,15 @@ export default function Footer() {
             <h4 aria-level="3">Contact</h4>
             <ul>
               <li>
-                <a href="tel:+971567986455">
+                <a href={`tel:${site.phone}`}>
                   <svg className="fi" aria-hidden="true">
                     <use href="#i-phone" />
                   </svg>
-                  +971 56 798 6455
+                  {site.phoneDisplay}
                 </a>
               </li>
               <li>
-                <a href="https://wa.me/971567986455" target="_blank" rel="noopener">
+                <a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener">
                   <svg className="fi" aria-hidden="true">
                     <use href="#i-wa" />
                   </svg>
@@ -156,11 +158,11 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="mailto:saipropertiesfzllc@gmail.com">
+                <a href={`mailto:${site.email}`}>
                   <svg className="fi" aria-hidden="true">
                     <use href="#i-mail" />
                   </svg>
-                  saipropertiesfzllc@gmail.com
+                  {site.email}
                 </a>
               </li>
               <li>

@@ -1,3 +1,5 @@
+import { site } from '../data.js';
+
 export default function SiteHeader() {
   return (
     <header className="mast" id="nav">
@@ -123,11 +125,11 @@ export default function SiteHeader() {
           </nav>
           {" "}
           <div className="nav__actions">
-            <a className="nav__tel" href="tel:+971567986455">
+            <a className="nav__tel" href={`tel:${site.phone}`}>
               <svg aria-hidden="true">
                 <use href="#i-phone" />
               </svg>
-              <span>+971 56 798 6455</span>
+              <span>{site.phoneDisplay}</span>
             </a>
             {" "}
             <a className="btn btn--gold magnetic nav__cta" href="#contact">

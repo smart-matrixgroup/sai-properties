@@ -1,3 +1,5 @@
+import { site } from '../data.js';
+
 export default function BrandBand() {
   return (
     <section className="brandband" id="brand" aria-labelledby="bb-h">
@@ -50,7 +52,7 @@ export default function BrandBand() {
                 <i>Live the lifestyle you deserve.</i>
               </div>
               {" "}
-              <a className="bb__call" href="tel:+971567986455">
+              <a className="bb__call" href={`tel:${site.phone}`}>
                 <span className="bb__ic">
                   <svg>
                     <use href="#i-phone" />
@@ -58,7 +60,7 @@ export default function BrandBand() {
                 </span>
                 <span>
                   <small>Book your site visit</small>
-                  <b>+971 56 798 6455</b>
+                  <b>{site.phoneDisplay}</b>
                 </span>
               </a>
             </div>

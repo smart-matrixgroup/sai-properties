@@ -1,3 +1,5 @@
+import { site } from '../data.js';
+
 export default function Florence() {
   return (
     <section className="florence sec" id="florence" aria-labelledby="flo-h">
@@ -87,7 +89,7 @@ export default function Florence() {
               </p>
               {" "}
               <div className="btn-row">
-                <a className="btn btn--dark magnetic" id="flWa" href="https://wa.me/971567986455?text=I%20am%20interested%20in%20Azizi%20Florence%2C%20Sharjah" target="_blank" rel="noopener">
+                <a className="btn btn--dark magnetic" id="flWa" href={`https://wa.me/${site.whatsapp}?text=I%20am%20interested%20in%20Azizi%20Florence%2C%20Sharjah`} target="_blank" rel="noopener">
                   <svg>
                     <use href="#i-wa" />
                   </svg>
@@ -236,7 +238,7 @@ export default function Florence() {
                       Golden Visa eligible from AED 2M
                     </span>
                     {" "}
-                    <a className="btn btn--gold" href="https://wa.me/971567986455?text=Hello%20SAI%20Properties%2C%20please%20send%20me%20the%20full%20Azizi%20Florence%20payment%20schedule." target="_blank" rel="noopener">
+                    <a className="btn btn--gold" href={`https://wa.me/${site.whatsapp}?text=Hello%20SAI%20Properties%2C%20please%20send%20me%20the%20full%20Azizi%20Florence%20payment%20schedule.`} target="_blank" rel="noopener">
                       <svg>
                         <use href="#i-wa" />
                       </svg>
@@ -271,7 +273,7 @@ export default function Florence() {
                       AED 4,290,000
                     </p>
                     <p>Signature G+2 family villas with double height living, internal courtyards, expansive master suites and dual rooftop terraces.</p>
-                    <a className="btn btn--dark" href="https://wa.me/971567986455?text=I%20am%20interested%20in%20villas%20at%20Azizi%20Florence" target="_blank" rel="noopener">
+                    <a className="btn btn--dark" href={`https://wa.me/${site.whatsapp}?text=I%20am%20interested%20in%20villas%20at%20Azizi%20Florence`} target="_blank" rel="noopener">
                       <svg>
                         <use href="#i-wa" />
                       </svg>
@@ -293,7 +295,7 @@ export default function Florence() {
                       AED 2,120,000
                     </p>
                     <p>Spacious G+1 townhouses with indoor living, outdoor space and elevated balconies, curated to make everyday life feel lavish.</p>
-                    <a className="btn btn--dark" href="https://wa.me/971567986455?text=I%20am%20interested%20in%20townhouses%20at%20Azizi%20Florence" target="_blank" rel="noopener">
+                    <a className="btn btn--dark" href={`https://wa.me/${site.whatsapp}?text=I%20am%20interested%20in%20townhouses%20at%20Azizi%20Florence`} target="_blank" rel="noopener">
                       <svg>
                         <use href="#i-wa" />
                       </svg>
@@ -314,7 +316,7 @@ export default function Florence() {
                       AED 1,890,000
                     </p>
                     <p>Contemporary apartments designed for modern family life with premium finishes and community access.</p>
-                    <a className="btn btn--dark" href="https://wa.me/971567986455?text=I%20am%20interested%20in%20apartments%20at%20Azizi%20Florence" target="_blank" rel="noopener">
+                    <a className="btn btn--dark" href={`https://wa.me/${site.whatsapp}?text=I%20am%20interested%20in%20apartments%20at%20Azizi%20Florence`} target="_blank" rel="noopener">
                       <svg>
                         <use href="#i-wa" />
                       </svg>
@@ -471,7 +473,7 @@ export default function Florence() {
               </dl>
               {" "}
               <div className="btn-row">
-                <a className="btn btn--dark magnetic" href="https://wa.me/971567986455?text=Hello%20SAI%20Properties%2C%20I%20am%20interested%20in%20Shahrukhz%20Residences." target="_blank" rel="noopener">
+                <a className="btn btn--dark magnetic" href={`https://wa.me/${site.whatsapp}?text=Hello%20SAI%20Properties%2C%20I%20am%20interested%20in%20Shahrukhz%20Residences.`} target="_blank" rel="noopener">
                   <svg>
                     <use href="#i-wa" />
                   </svg>
@@ -590,7 +592,7 @@ export default function Florence() {
               </dl>
               {" "}
               <div className="btn-row">
-                <a className="btn btn--dark magnetic" href="https://wa.me/971567986455?text=Hello%20SAI%20Properties%2C%20I%20am%20interested%20in%20V1TER." target="_blank" rel="noopener">
+                <a className="btn btn--dark magnetic" href={`https://wa.me/${site.whatsapp}?text=Hello%20SAI%20Properties%2C%20I%20am%20interested%20in%20V1TER.`} target="_blank" rel="noopener">
                   <svg>
                     <use href="#i-wa" />
                   </svg>

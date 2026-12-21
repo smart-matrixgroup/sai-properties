@@ -1,3 +1,5 @@
+import { site } from '../data.js';
+
 export default function Block2() {
   return (
     <dialog className="reach" id="reach" aria-labelledby="reachT">
@@ -8,9 +10,9 @@ export default function Block2() {
       <h2 className="reach__t" id="reachT">Contact SAI Properties</h2>
       {" "}
       <div className="reach__b">
-        <a className="reach__a reach__a--main" id="reachA" href="https://wa.me/971567986455" target="_blank" rel="noopener">Message on WhatsApp</a>
+        <a className="reach__a reach__a--main" id="reachA" href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener">Message on WhatsApp</a>
         <button className="reach__a" type="button" id="reachC">Copy</button>
-        <a className="reach__a" id="reachB" href="tel:+971567986455">Call</a>
+        <a className="reach__a" id="reachB" href={`tel:${site.phone}`}>Call</a>
       </div>
     </dialog>
   );

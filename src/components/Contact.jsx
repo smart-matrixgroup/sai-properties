@@ -1,3 +1,5 @@
+import { site, mapsQ } from '../data.js';
+
 export default function Contact() {
   return (
     <section className="contact sec" id="contact" aria-labelledby="ct-h">
@@ -111,13 +113,13 @@ export default function Contact() {
                           <svg className="bc__ic" viewBox="0 0 24 24" aria-hidden="true">
                             <path d="M6.6 3.5 9 3l2 4.6-1.9 1.7a11 11 0 0 0 5.6 5.6l1.7-1.9L21 15l-.5 2.4c-.3 1.4-1.5 2.3-2.9 2.2A15.4 15.4 0 0 1 4.4 6.4c-.1-1.4.8-2.6 2.2-2.9z" />
                           </svg>
-                          <span>+971 56 798 6455</span>
+                          <span>{site.phoneDisplay}</span>
                         </div>
                         <div className="bc__row">
                           <svg className="bc__ic" viewBox="0 0 24 24" aria-hidden="true">
                             <path d="M3 6h18v12H3zM3.4 6.5 12 13l8.6-6.5" />
                           </svg>
-                          <span>saipropertiesfzllc@gmail.com</span>
+                          <span>{site.email}</span>
                         </div>
                         <div className="bc__row">
                           <svg className="bc__ic" viewBox="0 0 24 24" aria-hidden="true">
@@ -178,21 +180,21 @@ export default function Contact() {
             </ul>
             {" "}
             <div className="ct__actions">
-              <a className="act act--wa" href="https://wa.me/971567986455" target="_blank" rel="noopener">
+              <a className="act act--wa" href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener">
                 <svg>
                   <use href="#i-wa" />
                 </svg>
                 WhatsApp
               </a>
               {" "}
-              <a className="act" href="tel:+971567986455">
+              <a className="act" href={`tel:${site.phone}`}>
                 <svg>
                   <use href="#i-phone" />
                 </svg>
                 Call
               </a>
               {" "}
-              <a className="act" href="mailto:saipropertiesfzllc@gmail.com">
+              <a className="act" href={`mailto:${site.email}`}>
                 <svg>
                   <use href="#i-mail" />
                 </svg>
@@ -284,16 +286,16 @@ export default function Contact() {
         </div>
         {" "}
         <div className="map">
-          <iframe title="SAI Properties office location, Hor Al Anz, Deira" data-src="https://www.google.com/maps?q=Abdulla+Kamber+Business+Center+Building+Hor+Al+Anz+Deira+Dubai&output=embed" loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+          <iframe title="SAI Properties office location, Hor Al Anz, Deira" data-src={`https://www.google.com/maps?q=${mapsQ}&output=embed`} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
           {" "}
           <div className="map__card">
             <p className="kicker">Our office</p>
             {" "}
             <h3>Hor Al Anz, Deira</h3>
             {" "}
-            <p>M-41, Abdulla Kamber Business Center Building, Hor Al Anz, Deira, Dubai, UAE</p>
+            <p>{site.address}</p>
             {" "}
-            <a className="btn btn--gold" href="https://maps.google.com/?q=Abdulla+Kamber+Business+Center+Building+Hor+Al+Anz+Deira+Dubai" target="_blank" rel="noopener">
+            <a className="btn btn--gold" href={`https://maps.google.com/?q=${mapsQ}`} target="_blank" rel="noopener">
               <svg>
                 <use href="#i-pin" />
               </svg>

@@ -1,4 +1,4 @@
-import { services } from '../data.js';
+import { services, site } from '../data.js';
 
 export default function Services() {
   return (
@@ -34,7 +34,7 @@ export default function Services() {
               <p className="offer__p" id="oDesc">{services[0].description}</p>
               {" "}
               <div className="btn-row">
-                <a className="btn btn--gold magnetic" id="oCta" href="https://wa.me/971567986455" target="_blank" rel="noopener">
+                <a className="btn btn--gold magnetic" id="oCta" href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener">
                   <svg>
                     <use href="#i-wa" />
                   </svg>

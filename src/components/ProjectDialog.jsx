@@ -1,3 +1,5 @@
+import { site } from '../data.js';
+
 export default function ProjectDialog() {
   return (
     <dialog className="pdlg" id="pdlg" aria-labelledby="dlgT">
@@ -20,7 +22,7 @@ export default function ProjectDialog() {
           <p id="dlgH" className="muted" />
           {" "}
           <div className="btn-row">
-            <a className="btn btn--gold" id="dlgWa" href="https://wa.me/971567986455" target="_blank" rel="noopener">
+            <a className="btn btn--gold" id="dlgWa" href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener">
               <svg>
                 <use href="#i-wa" />
               </svg>
