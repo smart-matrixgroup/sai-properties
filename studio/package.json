@@ -7,5 +7,13 @@
   "scripts": {
     "dev": "sanity dev",
     "deploy": "sanity deploy"
+  },
+  "dependencies": {
+    "@sanity/orderable-document-list": "^3.0.3",
+    "@sanity/vision": "^7.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^7.1.0",
+    "styled-components": "^6.7.0"
   }
 }
