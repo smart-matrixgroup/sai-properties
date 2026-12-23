@@ -14,7 +14,7 @@ const fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
 if (reduced) document.documentElement.classList.add('reduced');
 const WA = 'https://wa.me/' + site.whatsapp;
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
-const img = n => /^(https?:|assets\/)/.test(n) ? n : `assets/img/${n}.${/^azizi-/.test(n) ? "jpg" : "webp"}`;
+const img = n => /^(https?:|blob:|data:|assets\/)/.test(n) ? n : `assets/img/${n}.${/^azizi-/.test(n) ? "jpg" : "webp"}`;
 const waText = t => `${WA}?text=${encodeURIComponent(t)}`;
 const fpos = o => o && o.focus ? ` style="object-position:${o.focus}"` : '';
 /* a photo that fails to load (a slow network, a removed YouTube thumbnail) shows the SAI Properties picture instead of a broken image */
@@ -127,7 +127,7 @@ const levelNum = $('#levelNum'), levelName = $('#levelName'), railFill = $('#rai
 const N = scenes.length - 1;
 let curStep = -1;
 function setStep(s) {
-  if (s === curStep) return;
+  if (s === curStep || !scenes[s]) return; // a hidden frame (size 0) gives no step
   curStep = s;
   jtexts.forEach((t, i) => t.classList.toggle('is-on', i === s));
   scenes.forEach((sc, i) => sc.classList.toggle('is-active', i === s));
@@ -363,7 +363,8 @@ const projSec = $('#projects'); let pVis = false, pHold = false;
 new IntersectionObserver(es => { pVis = es[0].isIntersecting; }, { threshold: .35 }).observe(projSec);
 ['pointerenter', 'focusin'].forEach(ev => projSec.addEventListener(ev, () => pHold = true));
 ['pointerleave', 'focusout'].forEach(ev => projSec.addEventListener(ev, () => pHold = false));
-if (!reduced) setInterval(() => { if (pVis && !pHold && !document.hidden && !$('#pdlg').open) stepP(1); }, 3200);
+/* (the admin preview holds them still while one card is open for editing: body data-sm-hold) */
+if (!reduced) setInterval(() => { if (pVis && !pHold && !document.hidden && !$('#pdlg').open && !document.body.dataset.smHold) stepP(1); }, 3200);
 dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) goP(dotEls.indexOf(b)); });
 $$('.chip').forEach(c => c.addEventListener('click', () => {
   $$('.chip').forEach(x => x.classList.toggle('is-on', x === c)); fMsg.textContent = '';

@@ -1,0 +1,15 @@
+# The admin server. Deploy: npx wrangler deploy (from this folder). Secrets: npx wrangler secret put GITHUB_TOKEN | USERS | SESSION_SECRET (logins: node make-logins.mjs)
+name = "sai-properties-admin"
+main = "index.js"
+account_id = "4fde6c9f9b9672850a7c116928b8b1a9"
+compatibility_date = "2026-12-01"
+
+[vars]
+REPO = "smart-matrixgroup/sai-properties"
+BRANCH = "main"
+ALLOW_ORIGIN = "https://smart-matrixgroup.github.io"
+
+# passwords changed in the admin, and recent failed sign-ins (free KV store)
+[[kv_namespaces]]
+binding = "AUTH"
+id = "e4f0593cc8b242be90ad98cf4db18e43"

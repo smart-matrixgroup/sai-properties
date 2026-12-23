@@ -10,9 +10,5 @@ const root = document.getElementById('root');
 if (root.firstElementChild && !hasDraft) hydrateRoot(root, <App />);
 else { root.replaceChildren(); createRoot(root).render(<App />); }
 
-// the admin panel's click-to-edit layer, built with the admin panel (studio/preview); never loaded for visitors
-if (previewMode) {
-  const s = document.createElement('script');
-  s.type = 'module'; s.src = new URL('sm-preview/preview.js', document.baseURI).href;
-  document.head.append(s);
-}
+// the admin panel's click-to-edit layer (src/preview-bridge.js), a separate file never loaded for visitors
+if (previewMode) import('./preview-bridge.js');
