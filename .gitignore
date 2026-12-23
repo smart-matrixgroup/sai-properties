@@ -1,9 +1,3 @@
 node_modules
 dist
-
 dist-ssr
-
-studio/node_modules
-studio/dist
-studio/.sanity
-studio/seed.ndjson

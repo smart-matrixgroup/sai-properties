@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script>(function(){var m=location.pathname.match(/^\/sai-properties\/sm-admin(\/.*)?$/i);if(m)location.replace('/sai-properties/SM-ADMIN/'+(m[1]&&m[1]!=='/'?'?p='+encodeURIComponent(m[1])+location.search.replace('?','&'):''));})();</script>
+<script>/* any spelling of the admin address (sm-admin, /SM-ADMIN/x) opens the admin panel */if(/^\/sai-properties\/sm-admin(\/|$)/i.test(location.pathname))location.replace('/sai-properties/SM-ADMIN/');</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Page not found | SAI Properties</title>
