@@ -1,4 +1,4 @@
-import { site, mapsQ, area } from '../data.js';
+import { site, mapsQ, addressShort } from '../data.js';
 
 export default function Footer() {
   return (
@@ -174,10 +174,12 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <svg className="fi" aria-hidden="true">
-                  <use href="#i-pin" />
-                </svg>
-                {`${area}, Dubai`}
+                <a href={`https://maps.google.com/?q=${mapsQ}`} target="_blank" rel="noopener">
+                  <svg className="fi" aria-hidden="true">
+                    <use href="#i-pin" />
+                  </svg>
+                  {addressShort}
+                </a>
               </li>
             </ul>
           </div>
