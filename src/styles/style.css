@@ -2851,3 +2851,6 @@ a.director__pf{font-size:13px!important;min-height:38px}
 .vcard .bc .bc__rows,.bc .bc__rows{gap:1.5cqw;margin-top:2.6cqw}
 .bc .bc__row:last-child span{font-size:.84em;line-height:1.28;text-wrap:pretty;padding-top:.3cqw}
 .bc .bc__dash--t{top:3.6%}.bc .bc__dash--b{bottom:3.6%}
+/* last line of the footer: who built the website */
+.footer__credit a{white-space:nowrap;color:rgba(255,255,255,.72);text-decoration:underline;text-decoration-color:rgba(124,196,255,.45);text-underline-offset:3px;transition:color .3s}
+.footer__credit a:hover,.footer__credit a:focus-visible{color:#9fd2fd}
