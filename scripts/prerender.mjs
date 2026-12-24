@@ -2,6 +2,7 @@
 // It also fills the page head (descriptions, the structured data Google reads) and the contact card from the content,
 // so they follow every change made in the admin panel.
 import fs from 'node:fs';
+import { SITE_URL } from '../site-url.mjs';
 import { render, site, projects, services, devNames, andList, fromPrice, vcard } from '../dist-ssr/entry-server.js';
 
 const file = 'dist/index.html', slot = '<div id="root"></div>';
@@ -12,7 +13,7 @@ if (!html.includes('<h1')) throw new Error('prerender: the page came out without
 
 // text in the head
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
-page = page.replace(/__DEVS__/g, esc(andList(devNames))).replace(/__FROM__/g, esc(fromPrice)).replace(/__PHONE__/g, esc(site.phoneDisplay));
+page = page.replace(/__SITE__/g, SITE_URL).replace(/__DEVS__/g, esc(andList(devNames))).replace(/__FROM__/g, esc(fromPrice)).replace(/__PHONE__/g, esc(site.phoneDisplay));
 if (/__[A-Z]+__/.test(page)) throw new Error('prerender: a placeholder in the head was left unfilled');
 
 // structured data: contact details, the project list and the services follow the content
@@ -40,5 +41,11 @@ page = page.replace(ld, () => `<script type="application/ld+json">${JSON.stringi
 
 fs.writeFileSync(file, page.replace(slot, () => `<div id="root">${html}</div>`));
 fs.writeFileSync('dist/assets/K-Vaikunthan-SAI-Properties.vcf', vcard());
+// files copied from public/ that carry the site address
+for (const f of ['dist/404.html', 'dist/robots.txt', 'dist/sitemap.xml']) {
+  const t = fs.readFileSync(f, 'utf8').replace(/__SITE__/g, SITE_URL);
+  if (t.includes('__SITE__')) throw new Error('prerender: the site address was left unfilled in ' + f);
+  fs.writeFileSync(f, t);
+}
 fs.rmSync('dist-ssr', { recursive: true, force: true });
 console.log(`prerendered ${(html.length / 1024).toFixed(0)} kB into ${file}, head filled: ${projects.length} projects, ${services.length} services`);

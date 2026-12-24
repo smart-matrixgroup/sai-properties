@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://smart-matrixgroup.github.io/sai-properties/sitemap.xml
+Sitemap: __SITE__sitemap.xml

@@ -17,4 +17,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/check-live.mjs https://smart-matrixgroup.github.io/sai-properties/
+      - run: node scripts/check-live.mjs

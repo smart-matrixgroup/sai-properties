@@ -1,7 +1,7 @@
 # SAI Properties FZ-LLC: website (React + Vite)
 
-Live: https://smart-matrixgroup.github.io/sai-properties/
-Admin panel: https://smart-matrixgroup.github.io/sai-properties/SM-ADMIN/
+Live: https://saipropertiesfzllc.com/ (the old address https://smart-matrixgroup.github.io/sai-properties/ redirects there). The address is set in one place, `site-url.mjs`.
+Admin panel: https://saipropertiesfzllc.com/SM-ADMIN/
 
 ## How it works
 - Every push to `main` builds the site and publishes it to GitHub Pages (`.github/workflows/deploy.yml`).
