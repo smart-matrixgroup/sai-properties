@@ -7,7 +7,7 @@ compatibility_date = "2026-12-01"
 [vars]
 REPO = "smart-matrixgroup/sai-properties"
 BRANCH = "main"
-ALLOW_ORIGIN = "https://smart-matrixgroup.github.io"
+ALLOW_ORIGIN = "https://saipropertiesfzllc.com,https://www.saipropertiesfzllc.com,http://saipropertiesfzllc.com,https://smart-matrixgroup.github.io"
 
 # passwords changed in the admin, and recent failed sign-ins (free KV store)
 [[kv_namespaces]]

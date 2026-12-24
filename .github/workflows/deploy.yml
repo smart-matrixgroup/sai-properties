@@ -1,6 +1,6 @@
 name: Deploy to GitHub Pages
 
-# Runs on every push to main (the admin panel at /SM-ADMIN publishes by saving the content to main), or by hand.
+# Runs on every push to main (the admin panel at /sm-admin publishes by saving the content to main), or by hand.
 on:
   push:
     branches: [main]

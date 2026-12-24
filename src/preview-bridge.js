@@ -1,4 +1,4 @@
-// Click-to-edit inside the admin panel's website preview (the page opened with ?sm-preview by /SM-ADMIN).
+// Click-to-edit inside the admin panel's website preview (the page opened with ?sm-preview by /sm-admin).
 // Never loaded for visitors. A click on a card, an update, a service or a contact detail tells the admin panel
 // which item to open; links and buttons do nothing here, so the preview stays put.
 const $$ = s => [...document.querySelectorAll(s)];

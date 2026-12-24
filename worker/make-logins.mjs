@@ -13,7 +13,7 @@ if (!out || !people.length) { console.error('usage: node worker/make-logins.mjs 
 const b64url = b => Buffer.from(b).toString('base64url');
 const ABC = 'abcdefghijkmnpqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789'; // no 0/O, 1/l/I look-alikes
 const pick = n => [...crypto.getRandomValues(new Uint8Array(n))].map(x => ABC[x % ABC.length]).join('');
-const users = [], lines = ['SAI Properties website admin: ' + SITE_URL + 'SM-ADMIN/', ''];
+const users = [], lines = ['SAI Properties website admin: ' + SITE_URL + 'sm-admin/', ''];
 for (const p of people) {
   const [email, name, given] = p.split('|').map(s => s.trim());
   if (given && given.length < 10) { console.error('A password needs at least 10 characters.'); process.exit(1); }

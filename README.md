@@ -1,7 +1,7 @@
 # SAI Properties FZ-LLC: website (React + Vite)
 
 Live: https://saipropertiesfzllc.com/ (the old address https://smart-matrixgroup.github.io/sai-properties/ redirects there). The address is set in one place, `site-url.mjs`.
-Admin panel: https://saipropertiesfzllc.com/SM-ADMIN/
+Admin panel: https://saipropertiesfzllc.com/sm-admin/ (the old /SM-ADMIN/ still works, it forwards there)
 
 ## How it works
 - Every push to `main` builds the site and publishes it to GitHub Pages (`.github/workflows/deploy.yml`).
@@ -22,7 +22,7 @@ Admin panel: https://saipropertiesfzllc.com/SM-ADMIN/
 | `src/components/` | One file per section of the page. |
 | `src/site/initSite.js` | Motion and interactivity. |
 | `src/styles/style.css` | All styling. |
-| `src/admin/`, `SM-ADMIN/` | The admin panel. |
+| `src/admin/`, `sm-admin/` | The admin panel. |
 | `src/preview-bridge.js` | Click-to-edit inside the admin preview. Visitors never load it. |
 | `worker/` | The admin server, a Cloudflare Worker: sign-in, save, history, restore. |
 | `scripts/` | Build checks and prerender. |
