@@ -2847,3 +2847,7 @@ a.director__pf{font-size:13px!important;min-height:38px}
 
 /* admin text can be long: an email address breaks onto a new line instead of leaving its card */
 .bc__row span,.ct__card span,a[href^="mailto:"]{overflow-wrap:anywhere;min-width:0}
+/* visiting card: the office address runs to four lines, so it sits a little smaller and the rows closer, keeping clear of the gold lines */
+.vcard .bc .bc__rows,.bc .bc__rows{gap:1.5cqw;margin-top:2.6cqw}
+.bc .bc__row:last-child span{font-size:.84em;line-height:1.28;text-wrap:pretty;padding-top:.3cqw}
+.bc .bc__dash--t{top:3.6%}.bc .bc__dash--b{bottom:3.6%}

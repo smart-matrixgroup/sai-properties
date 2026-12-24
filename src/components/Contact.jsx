@@ -1,4 +1,5 @@
-import { site, mapsQ, devNames, andList, area, addressShort } from '../data.js';
+import { site, mapsQ, devNames, andList, area } from '../data.js';
+import Address from './Address.jsx';
 
 export default function Contact() {
   return (
@@ -131,7 +132,7 @@ export default function Contact() {
                           <svg className="bc__ic" viewBox="0 0 24 24" aria-hidden="true">
                             <path d="M12 21s7-6.4 7-11.5A7 7 0 0 0 5 9.500C5 14.600 12 21 12 21zM12 12a2.600 2.600 0 1 0 0-5.200 2.600 2.600 0 0 0 0 5.200z" />
                           </svg>
-                          <span>{addressShort}</span>
+                          <Address />
                         </div>
                       </div>
                     </div>
@@ -293,7 +294,9 @@ export default function Contact() {
             {" "}
             <h3>{area}</h3>
             {" "}
-            <p>{site.address}</p>
+            <p>
+              <Address />
+            </p>
             {" "}
             <a className="btn btn--gold" href={`https://maps.google.com/?q=${mapsQ}`} target="_blank" rel="noopener">
               <svg>

@@ -1,4 +1,5 @@
-import { site, mapsQ, addressShort } from '../data.js';
+import { site, mapsQ } from '../data.js';
+import Address from './Address.jsx';
 
 export default function Footer() {
   return (
@@ -178,7 +179,7 @@ export default function Footer() {
                   <svg className="fi" aria-hidden="true">
                     <use href="#i-pin" />
                   </svg>
-                  {addressShort}
+                  <Address />
                 </a>
               </li>
             </ul>

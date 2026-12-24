@@ -3,7 +3,7 @@
 // so they follow every change made in the admin panel.
 import fs from 'node:fs';
 import { SITE_URL } from '../site-url.mjs';
-import { render, site, projects, services, devNames, andList, fromPrice, vcard } from '../dist-ssr/entry-server.js';
+import { render, site, projects, services, devNames, andList, fromPrice, vcard, addressOneLine } from '../dist-ssr/entry-server.js';
 
 const file = 'dist/index.html', slot = '<div id="root"></div>';
 let page = fs.readFileSync(file, 'utf8');
@@ -23,6 +23,7 @@ if (!m) throw new Error('prerender: the structured data block was not found');
 const data = JSON.parse(m[1]), graph = data['@graph'], node = t => graph.find(n => n['@type'] === t);
 const agent = node('RealEstateAgent'), list = node('ItemList'), base = agent.url;
 agent.telephone = site.phone; agent.email = site.email;
+agent.address = { ...agent.address, streetAddress: addressOneLine.replace(/[,\s]*Dubai\.?([,\s]*(UAE|United Arab Emirates)\.?)?\s*$/i, '') };
 agent.contactPoint = { ...agent.contactPoint, telephone: site.phone, url: 'https://wa.me/' + site.whatsapp };
 agent.hasOfferCatalog.itemListElement = services.map(s => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s.title, description: s.description } }));
 const region = loc => (/sharjah/i.test(loc) ? 'Sharjah' : /abu dhabi/i.test(loc) ? 'Abu Dhabi' : /ras al khaimah/i.test(loc) ? 'Ras Al Khaimah' : 'Dubai');

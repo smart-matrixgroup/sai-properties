@@ -22,10 +22,12 @@ export const aedShort = n => n >= 1e6 ? `AED ${+(n / 1e6).toFixed(1)}M` : `AED $
 export const fromPrice = minPrice() ? `from ${aed(minPrice())}` : 'with prices on request';
 export const devFrom = dev => minPrice(dev) ? aedShort(minPrice(dev)) : 'On request';
 export const updateDevs = [...new Set([...devNames, ...updates.map(u => u.developer)])].filter(d => updates.some(u => u.developer === d));
-export const vcard = () => ['BEGIN:VCARD', 'VERSION:3.0', 'N:Vaikunthan;K.;;;', 'FN:K. Vaikunthan', 'ORG:' + site.company, 'TITLE:Director', 'TEL;TYPE=CELL:' + site.phone, 'EMAIL:' + site.email, 'ADR;TYPE=WORK:;;' + site.address.replace(/;/g, ',') + ';;;;', 'URL:https://www.vaikunthan.com/', 'END:VCARD'].join('\r\n');
+// the office address: as lines (website, visiting card), and in one line (contact card file, Google)
+export const addressLines = site.address.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+export const addressOneLine = addressLines.map((l, i, a) => i < a.length - 1 && !/[,;]$/.test(l) ? l + ',' : l).join(' ');
+export const vcard = () => ['BEGIN:VCARD', 'VERSION:3.0', 'N:Vaikunthan;K.;;;', 'FN:K. Vaikunthan', 'ORG:' + site.company, 'TITLE:Director', 'TEL;TYPE=CELL:' + site.phone, 'EMAIL:' + site.email, 'ADR;TYPE=WORK:;;' + addressOneLine.replace(/;/g, ',') + ';;;;', 'URL:https://www.vaikunthan.com/', 'END:VCARD'].join('\r\n');
 const WORD = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve'];
 // "Three developers", from the developers the projects name
 export const devCount = () => `${WORD[devNames.length] || devNames.length} developer${devNames.length === 1 ? '' : 's'}`;
-// the office area in a few words, and the address without the country for the visiting card
+// the office area in a few words
 export const area = site.area || 'Hor Al Anz, Deira';
-export const addressShort = site.address.replace(/,\s*(UAE|United Arab Emirates)\s*$/i, '');

@@ -48,7 +48,7 @@ export const FIELDS = {
     ['whatsapp', 'WhatsApp number', 'digits', 15, false, 'Digits only with the country code, e.g. 971567986455.'],
     ['email', 'Email shown on the website', 'email', 60],
     ['formKey', 'Contact form key (Web3Forms)', 'key', 36, true, 'Form messages go to the email this key belongs to.'],
-    ['address', 'Office address', 'text', 110],
+    ['address', 'Office address', 'textarea', 180, false, 'One line per line as it should show on the website and the visiting card.'],
     ['area', 'Office area (short)', 'text', 30, false, 'e.g. "Hor Al Anz, Deira".'],
     ['mapsSearch', 'Address for Google Maps', 'text', 110, false, 'The words you would type into Google Maps to find the office.'],
     ['reviewLink', 'Google review link', 'url']

@@ -15,6 +15,7 @@ function target(el) {
   if (at('.cu__glass') || at('#uSpot')) { const on = document.querySelector('.cu__row[aria-pressed="true"]'); return { kind: 'update', index: on ? +on.dataset.i : 0 }; }
   if (at('a[href^="tel:"]')) return { kind: 'settings', field: 'phoneDisplay' };
   if (at('a[href^="mailto:"]')) return { kind: 'settings', field: 'email' };
+  if (at('[data-sm-address]')) return { kind: 'settings', field: 'address' };
   if ((x = el.closest('p, li, span, h3, b')) && window.__smContent) {
     const s = window.__smContent.settings, t = x.textContent.trim();
     if (t && (t === s.address || t === s.address.replace(/,\s*(UAE|United Arab Emirates)\s*$/i, ''))) return { kind: 'settings', field: 'address' };
