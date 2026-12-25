@@ -38,6 +38,7 @@ export default function Florence() {
             <button type="button" aria-pressed="true" data-fp="Azizi">Azizi Florence</button>
             <button type="button" aria-pressed="false" data-fp="Danube">Shahrukhz Residences</button>
             <button type="button" aria-pressed="false" data-fp="Object 1">V1TER</button>
+            <button type="button" aria-pressed="false" data-fp="Zoya">Mirari Lagoon</button>
           </div>
         </div>
         {" "}
@@ -629,6 +630,117 @@ export default function Florence() {
           </div>
           {" "}
           <p className="src">Details from object-1.com, checked in December 2026.</p>
+        </div>
+        {" "}
+        <div className="fp" data-fp="Zoya" hidden>
+          <div className="fp__top">
+            <div className="fp__gal">
+              <figure>
+                <img className="fp__big" src="assets/img/partners/mirari.webp" alt="Mirari Lagoon at dusk with palms along the street" loading="lazy" />
+                <figcaption>Exterior</figcaption>
+              </figure>
+              {" "}
+              <div className="fp__th">
+                <button type="button" aria-pressed="true" aria-label="Show exterior" data-alt="Mirari Lagoon at dusk with palms along the street" data-cap="Exterior">
+                  <img src="assets/img/partners/mirari.webp" alt="Mirari Lagoon at dusk with palms along the street" loading="lazy" />
+                </button>
+                <button type="button" aria-pressed="false" aria-label="Show living room" data-alt="Living and dining room with a cream sofa" data-cap="Living room">
+                  <img src="assets/img/partners/mirari-living.webp" alt="Living and dining room with a cream sofa" loading="lazy" />
+                </button>
+                <button type="button" aria-pressed="false" aria-label="Show studio" data-alt="Furnished studio with a kitchen and a desk" data-cap="Studio">
+                  <img src="assets/img/partners/mirari-studio.webp" alt="Furnished studio with a kitchen and a desk" loading="lazy" />
+                </button>
+                <button type="button" aria-pressed="false" aria-label="Show reception" data-alt="Reception lounge with a tall stone wall and a chandelier" data-cap="Reception">
+                  <img src="assets/img/partners/mirari-reception.webp" alt="Reception lounge with a tall stone wall and a chandelier" loading="lazy" />
+                </button>
+                <button type="button" aria-pressed="false" aria-label="Show gym" data-alt="Gym with garden views" data-cap="Gym">
+                  <img src="assets/img/partners/mirari-gym.webp" alt="Gym with garden views" loading="lazy" />
+                </button>
+              </div>
+            </div>
+            {" "}
+            <div className="fp__txt">
+              <p className="fp__by">Zoya Developments, Dubai Industrial City</p>
+              <h3>Mirari Lagoon</h3>
+              <p>Furnished apartments planned around lagoon pools, landscaped gardens and places to meet, with a resort-style infinity pool.</p>
+              {" "}
+              <dl>
+                <div>
+                  <dt>Starting price</dt>
+                  <dd>AED 565,000</dd>
+                </div>
+                <div>
+                  <dt>Handover</dt>
+                  <dd>Q4 2028</dd>
+                </div>
+                <div>
+                  <dt>Payment plan</dt>
+                  <dd>20% down, then 1% monthly</dd>
+                </div>
+                <div>
+                  <dt>Homes</dt>
+                  <dd>Studio to 2 bed</dd>
+                </div>
+              </dl>
+              {" "}
+              <div className="btn-row">
+                <a className="btn btn--dark magnetic" href={`https://wa.me/${site.whatsapp}?text=Hello%20SAI%20Properties%2C%20I%20am%20interested%20in%20Mirari%20Lagoon.`} target="_blank" rel="noopener">
+                  <svg>
+                    <use href="#i-wa" />
+                  </svg>
+                  {" Enquire on WhatsApp"}
+                </a>
+                <a className="btn btn--line" href="https://www.zoyadevelopments.ae/mirari-lagoon-by-zoya/" target="_blank" rel="noopener">
+                  {"Official site "}
+                  <svg>
+                    <use href="#i-arrow" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+          {" "}
+          <div className="fp__more">
+            <div>
+              <h4>In the building</h4>
+              <ul className="fp__am">
+                <li>Lagoon pools</li>
+                <li>Infinity pool</li>
+                <li>Gym</li>
+                <li>Landscaped gardens</li>
+                <li>Running track</li>
+                <li>Multipurpose hall</li>
+              </ul>
+            </div>
+            {" "}
+            <div>
+              <h4>Minutes away</h4>
+              <ul className="fp__near">
+                <li>
+                  <span>Sapphire Mall</span>
+                  <b>8 min</b>
+                </li>
+                <li>
+                  <span>Al Maktoum International Airport</span>
+                  <b>10 min</b>
+                </li>
+                <li>
+                  <span>IMG Worlds of Adventure</span>
+                  <b>14 min</b>
+                </li>
+                <li>
+                  <span>Expo City Dubai</span>
+                  <b>25 min</b>
+                </li>
+                <li>
+                  <span>Palm Jebel Ali</span>
+                  <b>30 min</b>
+                </li>
+              </ul>
+            </div>
+          </div>
+          {" "}
+          <p className="src">Details from zoyadevelopments.ae, checked in December 2026.</p>
         </div>
       </div>
     </section>

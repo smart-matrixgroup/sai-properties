@@ -106,6 +106,17 @@ export default function SiteHeader() {
                       From AED 945K
                     </span>
                   </a>
+                  {" "}
+                  <a className="mcard" href="#projects">
+                    <img src="assets/img/partners/elinor.webp" alt="Elinor by Zoya, project photograph" loading="lazy" />
+                    <b>Elinor by Zoya</b>
+                    {" "}
+                    <span>
+                      {"Dubai South "}
+                      <br />
+                      From AED 647K
+                    </span>
+                  </a>
                 </div>
               </div>
             </div>

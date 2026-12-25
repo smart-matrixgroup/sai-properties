@@ -230,7 +230,7 @@ export default function Footer() {
         {" "}
         <div className="footer__legal">
           <span>© 2026 SAI Properties FZ-LLC. All rights reserved.</span>
-          <span>Photographs: Azizi Developments, Danube Properties, Object 1 and Unsplash</span>
+          <span>Photographs: Azizi Developments, Danube Properties, Object 1, Zoya Developments and Unsplash</span>
           <span className="footer__credit">
             Website designed &amp; developed by{" "}
             <a href="https://findoursmart.com/" target="_blank" rel="noopener">

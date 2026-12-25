@@ -121,6 +121,43 @@ export default function Block1() {
               </svg>
             </span>
           </button>
+          {" "}
+          <button className="dv rv" type="button" data-dev="Zoya">
+            <img src="assets/img/partners/elinor.webp" alt="Elinor by Zoya in Dubai South at sunset" loading="lazy" />
+            {" "}
+            <span className="dv__in">
+              <b className="dv__n">
+                Zoya
+                <i>Developments</i>
+              </b>
+              {" "}
+              <span className="dv__more">
+                <span className="dv__mask">
+                  <span className="dv__txt">
+                    <span className="dv__p">Fully furnished apartments, with 1% monthly payment plans on selected projects.</span>
+                    <span className="dv__a">Dubai South, Industrial City, Al Furjan</span>
+                  </span>
+                  <span className="dv__f">
+                    <span>
+                      <b>{projectsOf("Zoya").length}</b>
+                      projects
+                    </span>
+                    <span>
+                      <b>{devFrom("Zoya")}</b>
+                      starting from
+                    </span>
+                  </span>
+                </span>
+              </span>
+            </span>
+            {" "}
+            <span className="dv__go">
+              <span className="dv__gt">View Zoya projects</span>
+              <svg aria-hidden="true">
+                <use href="#i-arrow" />
+              </svg>
+            </span>
+          </button>
         </div>
       </div>
     </section>

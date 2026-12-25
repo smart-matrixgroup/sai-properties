@@ -127,7 +127,7 @@ ul{list-style:none}
 .nav__has:hover .chev{transform:rotate(180deg)}
 .mega{position:absolute;left:0;right:0;top:100%;background:rgba(255,253,249,.98);color:var(--ink);backdrop-filter:blur(18px);border-block:1px solid var(--line);box-shadow:0 40px 60px -40px rgba(0,47,79,.4);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .35s,transform .5s var(--ease),visibility 0s .35s}
 .nav__has:hover .mega,.nav__has:focus-within .mega{opacity:1;visibility:visible;transform:none;transition:opacity .35s,transform .5s var(--ease)}
-.mega__in{display:grid;grid-template-columns:1.1fr repeat(4,1fr);gap:18px;padding:28px 0}
+.mega__in{display:grid;grid-template-columns:1.1fr repeat(5,1fr);gap:18px;padding:28px 0}
 .mega__side{display:flex;flex-direction:column;gap:10px;padding-right:10px}
 .mega__h{font:500 26px/1.1 var(--serif)}
 .mega__side .muted{font-size:13.5px;margin-bottom:6px}
@@ -2713,7 +2713,7 @@ a.director__pf{font-size:13px!important;min-height:38px}
   #home .camp p{color:#e2f1ff;text-shadow:0 1px 10px rgba(2,14,46,.85)}
 }
 
-/* ===== developers: three photographs side by side; the one in use opens wide, the others wait as tall slices ===== */
+/* ===== developers: the photographs side by side; the one in use opens wide, the others wait as tall slices ===== */
 .devs__row{container-type:inline-size;gap:12px;height:clamp(460px,68vh,620px)}
 .dv,.dv.rv{--open:56.5cqw;flex:1 1 0;border-radius:22px;opacity:1;translate:none;clip-path:inset(100% 0 0 0 round 22px);transition:flex-grow .95s cubic-bezier(.65,.02,.16,1),clip-path 1.25s cubic-bezier(.65,.02,.16,1) var(--rd,0ms)}
 .dv.rv.in,.reduced .dv.rv{clip-path:inset(0 round 22px)}
@@ -2722,6 +2722,8 @@ a.director__pf{font-size:13px!important;min-height:38px}
 .dv img,.dv:hover img{inset:0 auto 0 50%;width:max(var(--open),100%);max-width:none;height:100%;object-position:var(--p,50% 50%);transform:translateX(calc(-50% + var(--x,0px))) scale(1.16);transition:transform 1.5s cubic-bezier(.2,.7,.1,1)}
 .dv.is-open img,.dv.is-open:hover img{transform:translateX(-50%) scale(1)}
 .dv[data-dev="Azizi"]{--x:13cqw;--p:0% 50%}
+/* four panels: the open one takes 3.2 shares of 6.2, so --open is that share of the row less its three gaps */
+@media (min-width:901px){.dv,.dv.rv{--open:calc((100cqw - 36px)*.5161)}.dv.is-open{flex-grow:3.2}}
 .dv[data-dev="Object 1"]{--x:-3cqw;--p:50% 40%}
 .dv::after{background:linear-gradient(180deg,rgba(3,14,46,.34) 0%,rgba(3,14,46,0) 26%,rgba(3,14,46,0) 58%,rgba(3,14,46,.82) 100%)}
 .dv::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(3,14,46,0) 34%,rgba(3,14,46,.72) 68%,rgba(3,14,46,.95) 100%);opacity:0;transition:opacity .8s var(--ease)}
@@ -2761,7 +2763,10 @@ a.director__pf{font-size:13px!important;min-height:38px}
 }
 @media (prefers-reduced-motion:reduce){.dv,.dv.rv,.dv *{transition:none!important}.dv.rv{clip-path:none}}
 .dv__n{font-variant-numeric:lining-nums}.dv__p{text-wrap:balance}
-@media (min-width:901px){.dv,.dv.rv{--open:56.1cqw}.dv .dv__go,.dv:hover .dv__go{right:clamp(22px,2vw,32px);top:clamp(22px,2vw,32px)}}
+@media (min-width:901px){.dv__n{font-size:clamp(26px,2.9vw,50px)}}
+/* four featured projects sit two by two on a phone, so none is cut off */
+@media (max-width:640px){.fp__bar .devtabs{flex-wrap:wrap;border-radius:26px}.fp__bar .devtabs button{flex:1 1 40%}}
+@media (min-width:901px){.dv .dv__go,.dv:hover .dv__go{right:clamp(22px,2vw,32px);top:clamp(22px,2vw,32px)}}
 
 /* ===== projects menu: dark blue glass, the picture behind stays in view ===== */
 /* the band's own blur sits on a layer of its own; a blurred parent would stop the menu from blurring the page */
