@@ -1,4 +1,4 @@
-import { devNames } from '../data.js';
+import { devNames, finderAreas } from '../data.js';
 
 export default function WhyChoose() {
   return (
@@ -37,17 +37,7 @@ export default function WhyChoose() {
             <span>Location</span>
             <select id="fLoc">
               <option value="">All of the UAE</option>
-              <option>Palm Jumeirah</option>
-              <option>Sheikh Zayed Road</option>
-              <option>Meydan</option>
-              <option>Dubai South</option>
-              <option>Dubai Healthcare City</option>
-              <option>Dubai Maritime City</option>
-              <option>Business Bay</option>
-              <option>Jumeirah Village Circle</option>
-              <option>Jumeirah Village Triangle</option>
-              <option>Al Furjan</option>
-              <option>Sharjah</option>
+              {finderAreas.map(a => <option key={a}>{a}</option>)}
             </select>
           </label>
           {" "}
@@ -84,7 +74,7 @@ export default function WhyChoose() {
         {" "}
         <div className="why">
           <figure className="why__img">
-            <img src="assets/img/u5.webp" alt="Glass towers in Dubai against a clear sky" loading="lazy" />
+            <img src="assets/img/u5.webp" alt="Glass towers of Downtown Dubai against a clear sky, Dubai real estate" loading="lazy" />
             <div className="gw gw--a">
               <b>10+</b>
               <span>

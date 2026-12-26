@@ -139,3 +139,4 @@ button,input,select,textarea{font:inherit;color:inherit}
 .modal__form .hint,.modal__form .err{margin:0}
 .ok{margin:0;color:var(--good);font-weight:600}
 .modal__end{display:flex;justify-content:flex-end;padding-top:12px;border-top:1px solid var(--line)}
+.pane__headfields{margin:4px 0 18px;padding:14px 14px 4px;border:1px solid #dfe7f2;border-radius:14px;background:#f7faff}

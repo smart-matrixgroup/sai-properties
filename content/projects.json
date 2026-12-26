@@ -1,7 +1,7 @@
 [
   {
     "_id": "project-azizi-florence",
-    "alt": "Azizi Florence",
+    "alt": "Azizi Florence, off-plan villa, townhouse, apartment in Um Fanain, Sharjah",
     "area": "30M sq ft",
     "bedrooms": "3–6",
     "developer": "Azizi",
@@ -19,7 +19,7 @@
   },
   {
     "_id": "project-burj-azizi",
-    "alt": "Burj Azizi",
+    "alt": "Burj Azizi, off-plan suites, apartments, hotel in Sheikh Zayed Road, Dubai",
     "area": "786–2,158",
     "bedrooms": "1–5+",
     "developer": "Azizi",
@@ -37,7 +37,7 @@
   },
   {
     "_id": "project-azizi-venice",
-    "alt": "Azizi Venice",
+    "alt": "Azizi Venice, off-plan apartment, villa in Dubai South, Dubai",
     "area": "332–1,451",
     "bedrooms": "Studio–3",
     "developer": "Azizi",
@@ -55,7 +55,7 @@
   },
   {
     "_id": "project-azizi-riviera",
-    "alt": "Azizi Riviera",
+    "alt": "Azizi Riviera, off-plan apartment in Meydan, MBR City, Dubai",
     "area": "325–1,650",
     "bedrooms": "Studio–3",
     "developer": "Azizi",
@@ -73,7 +73,7 @@
   },
   {
     "_id": "project-azizi-creek-views-iii",
-    "alt": "Azizi Creek Views III",
+    "alt": "Azizi Creek Views III, off-plan apartment in Dubai Healthcare City, Al Jaddaf",
     "area": "400–1,800",
     "bedrooms": "Studio–3",
     "developer": "Azizi",
@@ -91,7 +91,7 @@
   },
   {
     "_id": "project-azizi-riviere-reve",
-    "alt": "Azizi Rivière Rêve",
+    "alt": "Azizi Rivière Rêve, off-plan apartment in Meydan, MBR City, Dubai",
     "area": "400–2,000",
     "bedrooms": "Studio–3",
     "developer": "Azizi",
@@ -109,7 +109,7 @@
   },
   {
     "_id": "project-azizi-mina",
-    "alt": "Azizi Mina",
+    "alt": "Azizi Mina, ready apartment, penthouse in Palm Jumeirah, Dubai",
     "area": "700–3,500",
     "bedrooms": "1–4",
     "developer": "Azizi",
@@ -127,7 +127,7 @@
   },
   {
     "_id": "project-azizi-royal-bay",
-    "alt": "Azizi Royal Bay",
+    "alt": "Azizi Royal Bay, ready apartment, penthouse in Palm Jumeirah, Dubai",
     "area": "700–4,000",
     "bedrooms": "1–4",
     "developer": "Azizi",
@@ -145,7 +145,7 @@
   },
   {
     "_id": "project-shahrukhz-residences",
-    "alt": "Shahrukhz Residences",
+    "alt": "Shahrukhz Residences by Danube, off-plan apartment in Dubai Maritime City, Dubai",
     "area": "",
     "bedrooms": "Studio–3",
     "developer": "Danube",
@@ -163,7 +163,7 @@
   },
   {
     "_id": "project-bayz101",
-    "alt": "Bayz101",
+    "alt": "Bayz101 by Danube, off-plan apartment in Business Bay, Dubai",
     "area": "",
     "bedrooms": "Studio–4",
     "developer": "Danube",
@@ -181,7 +181,7 @@
   },
   {
     "_id": "project-diamondz",
-    "alt": "Diamondz",
+    "alt": "Diamondz by Danube, off-plan apartment in Jumeirah Lake Towers, Dubai",
     "area": "",
     "bedrooms": "Studio–4",
     "developer": "Danube",
@@ -199,7 +199,7 @@
   },
   {
     "_id": "project-oceanz",
-    "alt": "Oceanz",
+    "alt": "Oceanz by Danube, off-plan apartment in Dubai Maritime City, Dubai",
     "area": "",
     "bedrooms": "Studio–4",
     "developer": "Danube",
@@ -217,7 +217,7 @@
   },
   {
     "_id": "project-fashionz",
-    "alt": "Fashionz",
+    "alt": "Fashionz by Danube, off-plan apartment in Jumeirah Village Triangle, Dubai",
     "area": "",
     "bedrooms": "Studio–3",
     "developer": "Danube",
@@ -235,7 +235,7 @@
   },
   {
     "_id": "project-sparklz",
-    "alt": "Sparklz",
+    "alt": "Sparklz by Danube, off-plan apartment in Al Furjan, Dubai",
     "area": "",
     "bedrooms": "Studio–3",
     "developer": "Danube",
@@ -253,7 +253,7 @@
   },
   {
     "_id": "project-v1ter",
-    "alt": "V1TER",
+    "alt": "V1TER by Object 1, off-plan apartment in Jumeirah Village Circle, Dubai",
     "area": "",
     "bedrooms": "Studio–3",
     "developer": "Object 1",
@@ -271,7 +271,7 @@
   },
   {
     "_id": "project-1wood",
-    "alt": "1WOOD",
+    "alt": "1WOOD by Object 1, off-plan apartment in Jumeirah Village Circle, Dubai",
     "area": "",
     "bedrooms": "Studio–2",
     "developer": "Object 1",
@@ -289,7 +289,7 @@
   },
   {
     "_id": "project-sky-level-1",
-    "alt": "Sky Level 1",
+    "alt": "Sky Level 1 by Object 1, off-plan apartment in Jumeirah Village Circle, Dubai",
     "area": "",
     "bedrooms": "1",
     "developer": "Object 1",
@@ -307,7 +307,7 @@
   },
   {
     "_id": "project-ra1n",
-    "alt": "RA1N",
+    "alt": "RA1N by Object 1, ready apartment in Jumeirah Village Circle, Dubai",
     "area": "",
     "bedrooms": "1–2",
     "developer": "Object 1",
@@ -325,7 +325,7 @@
   },
   {
     "_id": "project-lum1nar-tower-1",
-    "alt": "LUM1NAR Tower 1",
+    "alt": "LUM1NAR Tower 1 by Object 1, off-plan apartment in Jumeirah Village Triangle, Dubai",
     "area": "",
     "bedrooms": "Ask us",
     "developer": "Object 1",
@@ -343,7 +343,7 @@
   },
   {
     "_id": "project-ir1dian-park",
-    "alt": "IR1DIAN Park",
+    "alt": "IR1DIAN Park by Object 1, off-plan apartment in Jumeirah Village Circle, Dubai",
     "area": "",
     "bedrooms": "Ask us",
     "developer": "Object 1",
@@ -361,7 +361,7 @@
   },
   {
     "_id": "project-mirari-lagoon",
-    "alt": "Mirari Lagoon by Zoya",
+    "alt": "Mirari Lagoon by Zoya, off-plan apartment in Dubai Industrial City, Dubai",
     "area": "",
     "bedrooms": "Studio–2",
     "developer": "Zoya",
@@ -379,7 +379,7 @@
   },
   {
     "_id": "project-elinor",
-    "alt": "Elinor by Zoya",
+    "alt": "Elinor by Zoya, off-plan apartment in Dubai South, Dubai",
     "area": "",
     "bedrooms": "Studio, 2",
     "developer": "Zoya",
@@ -397,7 +397,7 @@
   },
   {
     "_id": "project-calisi",
-    "alt": "Calisi by Zoya",
+    "alt": "Calisi by Zoya, off-plan apartment in Dubai South, Dubai",
     "area": "",
     "bedrooms": "Studio, 2",
     "developer": "Zoya",
@@ -415,7 +415,7 @@
   },
   {
     "_id": "project-siana",
-    "alt": "Siana by Zoya",
+    "alt": "Siana by Zoya, off-plan apartment in Dubai Industrial City, Dubai",
     "area": "",
     "bedrooms": "Studio–2",
     "developer": "Zoya",
@@ -433,7 +433,7 @@
   },
   {
     "_id": "project-nuve",
-    "alt": "Nuvé by Zoya",
+    "alt": "Nuvé by Zoya, off-plan apartment in Dubai Land Residence Complex, Dubai",
     "area": "",
     "bedrooms": "Studio–2",
     "developer": "Zoya",
@@ -451,7 +451,7 @@
   },
   {
     "_id": "project-elanora",
-    "alt": "Elanora by Zoya",
+    "alt": "Elanora by Zoya, off-plan apartment in Dubai Industrial City, Dubai",
     "area": "",
     "bedrooms": "Studio–1",
     "developer": "Zoya",
@@ -469,7 +469,7 @@
   },
   {
     "_id": "project-izel",
-    "alt": "Izel by Zoya",
+    "alt": "Izel by Zoya, off-plan apartment in Dubai Land Residence Complex, Dubai",
     "area": "",
     "bedrooms": "Studio–2",
     "developer": "Zoya",
@@ -487,7 +487,7 @@
   },
   {
     "_id": "project-miorah",
-    "alt": "Miorah by Zoya",
+    "alt": "Miorah by Zoya, off-plan apartment in Dubai South, Dubai",
     "area": "",
     "bedrooms": "Studio, 2",
     "developer": "Zoya",
@@ -505,7 +505,7 @@
   },
   {
     "_id": "project-pristine",
-    "alt": "Pristine by Zoya",
+    "alt": "Pristine by Zoya, off-plan apartment in Al Furjan, Dubai",
     "area": "",
     "bedrooms": "1–3",
     "developer": "Zoya",

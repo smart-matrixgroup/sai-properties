@@ -2,6 +2,7 @@
 import Lenis from 'lenis';
 import { settings as site, projects as projectsData, services as servicesData, updates as updatesData, previewMode } from '../content.js';
 import { vcard } from '../data.js';
+import { initAwards } from './awards.js';
 
 export function initSite() {
 if (window.__saiInit) return; window.__saiInit = true;
@@ -28,9 +29,9 @@ document.querySelectorAll('img').forEach(im => { if (im.complete && im.getAttrib
 const sqft = a => /sq/i.test(a) ? a : `${a} sq ft`;
 
 /* ---------------- data (from the SAI Properties site) ---------------- */
-const SERVICES = servicesData.map(s => ({ t: s.title, cat: s.category, d: s.description, tag: s.badge || undefined, img: s.image, focus: s.focus }));
+const SERVICES = servicesData.map(s => ({ t: s.title, cat: s.category, d: s.description, tag: s.badge || undefined, img: s.image, focus: s.focus, alt: s.alt }));
 const PROJECTS = projectsData.map(p => ({ t: p.name, dev: p.developer, cat: p.category, loc: p.location, type: p.type, beds: p.bedrooms, area: p.area, num: p.priceFrom, price: p.priceLabel, st: p.status, del: p.handover, feat: p.featured ? 1 : 0, hl: p.highlights, img: p.image, local: p.pageSection, link: p.officialLink, focus: p.focus, alt: p.alt }));
-const UPDATES = updatesData.map(u => ({ p: u.project, dev: u.developer, loc: u.location, pr: u.progress ?? undefined, st: u.status, stage: u.stage || undefined, del: u.handover, u: u.text, d: u.updated, link: u.officialLink, img: u.image, focus: u.focus }));
+const UPDATES = updatesData.map(u => ({ p: u.project, dev: u.developer, loc: u.location, pr: u.progress ?? undefined, st: u.status, stage: u.stage || undefined, del: u.handover, u: u.text, d: u.updated, link: u.officialLink, img: u.image, focus: u.focus, alt: u.alt }));
 
 
 const AMEN = [
@@ -235,7 +236,7 @@ new IntersectionObserver(es => { wavesOn = es[0].isIntersecting; }, { rootMargin
 /* ---------------- services: queue carousel, the chosen card grows into the stage ---------------- */
 const oBg = $('#offerBg'), oTrack = $('#offerTrack'), oCopy = $('#offerCopy'), oBar = $('#oBar'), oPanel = $('.opanel');
 oBg.innerHTML = SERVICES.map((s, i) => `<img src="${img(s.img)}" alt=""${fpos(s)}${i ? ' loading="lazy"' : ''}>`).join('');
-oTrack.innerHTML = SERVICES.map((s, i) => `<button class="ocard" data-i="${i}" aria-label="Show ${esc(s.t)}"><img src="${img(s.img)}" alt=""${fpos(s)} loading="lazy"><em class="ocard__n">${String(i + 1).padStart(2, "0")}</em><span class="ocard__t"><i></i><b>${esc(s.t)}</b><span>${esc(s.tag || s.cat)}</span></span></button>`).join('');
+oTrack.innerHTML = SERVICES.map((s, i) => `<button class="ocard" data-i="${i}" aria-label="Show ${esc(s.t)}"><img src="${img(s.img)}" alt="${esc(s.alt || '')}"${fpos(s)} loading="lazy"><em class="ocard__n">${String(i + 1).padStart(2, "0")}</em><span class="ocard__t"><i></i><b>${esc(s.t)}</b><span>${esc(s.tag || s.cat)}</span></span></button>`).join('');
 const oCards = $$('.ocard', oTrack);
 let oi = -1, oPaused = false, oHover = false, oVisible = false, oT0 = performance.now(), oProg = 0, oBusy = false;
 const OMS = 6500;
@@ -484,7 +485,7 @@ function spot(i) {
   uSel = i; const u = UPDATES[i], c = stClass(u.st);
   $$('.cu__row', urows).forEach(b => b.setAttribute('aria-pressed', +b.dataset.i === i));
   sImg.classList.add('is-swap');
-  setTimeout(() => { sImg.src = img(u.img); sImg.alt = u.p; sImg.style.objectPosition = u.focus || ''; sImg.classList.remove('is-swap'); }, 110);
+  setTimeout(() => { sImg.src = img(u.img); sImg.alt = u.alt || `${u.p} construction progress, ${u.loc}`; sImg.style.objectPosition = u.focus || ''; sImg.classList.remove('is-swap'); }, 110);
   const st = $('#sSt'); st.className = 'cu__st cu__st--' + c; st.textContent = u.st;
   $('#sDate').textContent = u.d ? 'Updated ' + u.d : u.pr ? 'Completed' : 'Site video'; $('#sName').textContent = u.p; $('#sLoc').textContent = u.loc;
   $('#sDel').textContent = u.del; $('#sStage').textContent = u.stage || STAGE[c]; $('#sTxt').textContent = u.u; $('#sLink').href = u.link;
@@ -624,7 +625,7 @@ $$('.wv__in,.director,.gw,.mo--card').forEach(g => {
 });
 
 /* ---------------- scroll reveals: blocks rise in sequence inside each group ---------------- */
-const RV = '.dv,.finder,.why__img,.wv,.director,.minis>div,.mo,.xp__p,.opanel,.ring,.dockrow,.flo__panels,.flo__stats>div,.ftabs,.spot,.ulist,.vmain,.vitem,.ct__card,.form,.map,.usum>div';
+const RV = '.aw__film,.aw__view,.aw__partners li,.dv,.finder,.why__img,.wv,.director,.minis>div,.mo,.xp__p,.opanel,.ring,.dockrow,.flo__panels,.flo__stats>div,.ftabs,.spot,.ulist,.vmain,.vitem,.ct__card,.form,.map,.usum>div';
 $$(RV).forEach(el => {
   if (el.classList.contains('wv')) return;
   el.classList.add('rv');
@@ -876,6 +877,9 @@ let rT;
 addEventListener('resize', () => { clearTimeout(rT); rT = setTimeout(() => { measureJourney(); sizeDust(); layoutRing(); needs = true; }, 120); });
 sizeDust();
 requestAnimationFrame(frame);
+
+/* awards: film, photo viewer and the larger view */
+initAwards({ reduced, lenis });
 
 /* WhatsApp float: only shows once the footer is on screen */
 const waFloat = document.querySelector('.wa-float'), waFoot = document.querySelector('.footer');

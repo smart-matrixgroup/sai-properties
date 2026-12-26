@@ -1,4 +1,4 @@
-import { site, mapsQ } from '../data.js';
+import { site, mapsQ, services } from '../data.js';
 import Address from './Address.jsx';
 
 export default function Footer() {
@@ -83,7 +83,7 @@ export default function Footer() {
                 </svg>
               </a>
               {" "}
-              <a href={`https://maps.google.com/?q=${mapsQ}`} target="_blank" rel="noopener" aria-label="Office on Google Maps">
+              <a href={site.googleProfile || `https://maps.google.com/?q=${mapsQ}`} target="_blank" rel="noopener" aria-label="SAI Properties on Google">
                 <svg aria-hidden="true">
                   <use href="#i-pin" />
                 </svg>
@@ -99,6 +99,9 @@ export default function Footer() {
               </li>
               <li>
                 <a href="#about">About Us</a>
+              </li>
+              <li>
+                <a href="#awards">Awards</a>
               </li>
               <li>
                 <a href="#services">Services</a>
@@ -118,24 +121,7 @@ export default function Footer() {
           <div>
             <h4 aria-level="3">Our services</h4>
             <ul>
-              <li>
-                <a href="#services">Residential Sales</a>
-              </li>
-              <li>
-                <a href="#services">Commercial Properties</a>
-              </li>
-              <li>
-                <a href="#services">Property Investment</a>
-              </li>
-              <li>
-                <a href="#services">Property Management</a>
-              </li>
-              <li>
-                <a href="#services">Buyer & Seller Advisory</a>
-              </li>
-              <li>
-                <a href="#services">Legal & Documentation</a>
-              </li>
+              {services.map(x => <li key={x._id || x.title}><a href="#services">{x.title}</a></li>)}
             </ul>
           </div>
           {" "}
@@ -174,6 +160,15 @@ export default function Footer() {
                   K. Vaikunthan's portfolio
                 </a>
               </li>
+              {site.googleProfile && (
+                <li>
+                  <a href={site.googleProfile} target="_blank" rel="noopener">
+                    <svg className="fi" aria-hidden="true">
+                      <use href="#i-globe" />
+                    </svg>
+                    SAI Properties on Google
+                  </a>
+                </li>)}
               <li>
                 <a href={`https://maps.google.com/?q=${mapsQ}`} target="_blank" rel="noopener">
                   <svg className="fi" aria-hidden="true">

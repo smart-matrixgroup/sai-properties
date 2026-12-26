@@ -1,7 +1,7 @@
 // Site content. The JSON files in /content are the only place it lives; the admin panel writes them.
-import { projects, services, updates, settings as site } from './content.js';
+import { projects, services, updates, awards, settings as site } from './content.js';
 
-export { projects, services, updates, site };
+export { projects, services, updates, awards, site };
 
 // plain-text versions of the cards, in the page before the script draws the cards (search engines read these)
 export const projectSummary = p => `${p.type} by ${p.developer} in ${p.location}. ${p.priceLabel}. Bedrooms: ${p.bedrooms}. ${p.status === 'Ready' ? 'Ready' : 'Off-plan, handover ' + p.handover}. ${p.highlights}.`;
@@ -28,6 +28,9 @@ export const addressOneLine = addressLines.map((l, i, a) => i < a.length - 1 && 
 export const vcard = () => ['BEGIN:VCARD', 'VERSION:3.0', 'N:Vaikunthan;K.;;;', 'FN:K. Vaikunthan', 'ORG:' + site.company, 'TITLE:Director', 'TEL;TYPE=CELL:' + site.phone, 'EMAIL:' + site.email, 'ADR;TYPE=WORK:;;' + addressOneLine.replace(/;/g, ',') + ';;;;', 'URL:https://www.vaikunthan.com/', 'END:VCARD'].join('\r\n');
 const WORD = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve'];
 // "Three developers", from the developers the projects name
+export const countWord = n => WORD[n] || String(n);
 export const devCount = () => `${WORD[devNames.length] || devNames.length} developer${devNames.length === 1 ? '' : 's'}`;
 // the office area in a few words
 export const area = site.area || 'Hor Al Anz, Deira';
+// the areas the projects are in, for the property finder: the first part of each location, Sharjah as one choice
+export const finderAreas = [...new Set(projects.map(p => /sharjah/i.test(p.location) ? 'Sharjah' : p.location.split(/[,—]/)[0].trim()))].sort((a, b) => a === 'Sharjah' ? 1 : b === 'Sharjah' ? -1 : a.localeCompare(b));

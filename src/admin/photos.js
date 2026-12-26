@@ -6,7 +6,7 @@ export async function makePhoto(file, width, name) {
   if (!/^image\//.test(file.type)) throw new Error('Choose a photo (JPG, PNG or WebP).');
   let bmp;
   try { bmp = await createImageBitmap(file); } catch { throw new Error('This photo could not be opened. Try a JPG or PNG.'); }
-  if (bmp.width < 600) throw new Error(`This photo is only ${bmp.width} pixels wide. Choose one at least 600 wide so it stays sharp.`);
+  if (bmp.width < 480) throw new Error(`This photo is only ${bmp.width} pixels wide. Choose one at least 480 wide so it stays sharp.`);
   const scale = Math.min(1, width / bmp.width), w = Math.round(bmp.width * scale), h = Math.round(bmp.height * scale);
   const c = document.createElement('canvas'); c.width = w; c.height = h;
   c.getContext('2d').drawImage(bmp, 0, 0, w, h);

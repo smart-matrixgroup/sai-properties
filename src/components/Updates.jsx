@@ -18,7 +18,7 @@ export default function Updates() {
         {" "}
         <div className="cu" id="ub">
           <article className="cu__spot" id="uSpot" aria-live="polite">
-            <img className="cu__img" id="sImg" src="assets/img/u2.webp" alt="Project under construction" />
+            <img className="cu__img" id="sImg" src={updates[0].image} alt={updates[0].alt || `${updates[0].project} construction progress`} />
             {" "}
             <div className="cu__top">
               <span className="cu__st" id="sSt" />

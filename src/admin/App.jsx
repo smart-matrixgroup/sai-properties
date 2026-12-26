@@ -1,18 +1,22 @@
 import { useEffect, useMemo, useRef, useState, useCallback } from 'react';
-import { FIELDS, COUNTS, checkField, validate, priceLabel } from '../content-rules.js';
+import { FIELDS, COUNTS, AWARD_HEAD, checkField, validate, priceLabel } from '../content-rules.js';
 import { call, session, SignedOut } from './api.js';
 import { makePhoto, dataToUrl } from './photos.js';
 import { loadDraft, saveDraft, clearDraft } from './draft.js';
 
-const LISTS = { project: 'projects', update: 'updates', service: 'services' };
-const TABS = [['project', 'Projects'], ['update', 'Updates'], ['service', 'Services'], ['settings', 'Contact'], ['history', 'History']];
-const TITLE = { project: p => p.name, update: u => u.project, service: s => s.title };
-const SUB = { project: p => [p.developer, p.location].filter(Boolean).join(' · '), update: u => [u.developer, u.progress != null ? u.progress + '% built' : 'Site video'].filter(Boolean).join(' · '), service: s => s.category };
+const LISTS = { project: 'projects', update: 'updates', service: 'services', award: 'awards' };
+const TABS = [['project', 'Projects'], ['update', 'Updates'], ['service', 'Services'], ['award', 'Awards'], ['settings', 'Contact'], ['history', 'History']];
+// the Contact tab shows every setting but the Awards heading and text, which sit at the top of the Awards tab
+const CONTACT_FIELDS = FIELDS.settings.filter(f => !AWARD_HEAD.includes(f[0]));
+const HEAD_FIELDS = FIELDS.settings.filter(f => AWARD_HEAD.includes(f[0]));
+const TITLE = { project: p => p.name, update: u => u.project, service: s => s.title, award: a => a.caption };
+const SUB = { project: p => [p.developer, p.location].filter(Boolean).join(' · '), update: u => [u.developer, u.progress != null ? u.progress + '% built' : 'Site video'].filter(Boolean).join(' · '), service: s => s.category, award: a => a.video ? 'Film' : 'Photo' };
 const rid = () => Math.random().toString(36).slice(2, 10);
 const BLANK = {
   project: d => ({ _id: 'project-' + rid(), name: '', developer: d, location: '', type: 'Apartment', bedrooms: '', area: '', priceFrom: 0, status: 'Off-Plan', handover: '', highlights: '', officialLink: '', image: '', focus: '' }),
   update: d => ({ _id: 'update-' + rid(), project: '', developer: d, location: '', status: 'Under Construction', handover: '', text: '', officialLink: '', image: '', focus: '' }),
-  service: () => ({ _id: 'service-' + rid(), title: '', category: '', description: '', badge: '', image: '', focus: '' })
+  service: () => ({ _id: 'service-' + rid(), title: '', category: '', description: '', badge: '', image: '', focus: '' }),
+  award: () => ({ _id: 'award-' + rid(), caption: '', image: '', alt: '', focus: '' })
 };
 const clone = o => JSON.parse(JSON.stringify(o));
 const when = iso => new Date(iso).toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
@@ -85,6 +89,7 @@ function Field({ f, value, onChange, devs, photoUrl, onPhoto, focus, onFocus }) 
   const id = 'f-' + key;
   let input;
   if (kind === 'textarea') input = <textarea id={id} rows={4} maxLength={max} value={value || ''} onChange={e => onChange(e.target.value)} />;
+  else if (kind === 'video') input = <select id={id} value={value || ''} onChange={e => onChange(e.target.value || undefined)}><option value="">No film (a photo)</option>{Object.entries(max).map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select>;
   else if (kind === 'select') input = <select id={id} value={value || ''} onChange={e => onChange(e.target.value)}>{max.map(o => <option key={o}>{o}</option>)}</select>;
   else if (kind === 'number' || kind === 'percent') input = <input id={id} type="number" inputMode="numeric" min="0" max={kind === 'percent' ? 100 : undefined} value={value ?? ''} onChange={e => onChange(e.target.value === '' ? (kind === 'percent' ? undefined : 0) : Number(e.target.value))} />;
   else if (kind === 'developer') input = (
@@ -138,10 +143,12 @@ export default function App() {
     setPhase('loading');
     try {
       const d = await call('/api/content');
+      if (!Array.isArray(d.content.awards)) d.content.awards = [];
       setServer({ content: d.content, version: d.version });
       const draft = await loadDraft();
       if (draft && draft.content) {
         const p = {}; for (const [k, data] of Object.entries(draft.photos || {})) p[k] = { data, url: dataToUrl(data) };
+        if (!Array.isArray(draft.content.awards)) draft.content.awards = clone(d.content.awards);
         setContent(draft.content); setPhotos(p); setStale(draft.base !== d.version);
       } else { setContent(clone(d.content)); setPhotos({}); setStale(false); }
       setPhase('ready');
@@ -167,7 +174,7 @@ export default function App() {
   useEffect(() => {
     if (!content) return;
     const look = x => ({ ...x, image: photos[x.image]?.url || x.image });
-    const draft = { settings: content.settings, projects: content.projects.map(p => look({ ...p, priceLabel: priceLabel(p.priceFrom || 0), alt: p.alt || p.name })), updates: content.updates.map(look), services: content.services.map(look) };
+    const draft = { settings: content.settings, projects: content.projects.map(p => look({ ...p, priceLabel: priceLabel(p.priceFrom || 0), alt: p.alt || p.name })), updates: content.updates.map(look), services: content.services.map(look), awards: (content.awards || []).map(look) };
     const t = setTimeout(() => {
       sessionStorage.setItem('sm-preview', JSON.stringify(draft));
       const w = frame.current?.contentWindow;
@@ -228,7 +235,7 @@ export default function App() {
     if (stale && !confirm('The website was changed by someone else after you started. Publishing will replace those changes with yours. Continue?')) return;
     setPub({ phase: 'sending' });
     try {
-      const used = new Set([...content.projects, ...content.updates, ...content.services].map(x => x.image));
+      const used = new Set([...content.projects, ...content.updates, ...content.services, ...content.awards].map(x => x.image));
       const send = Object.entries(photos).filter(([k]) => used.has(k)).map(([path, v]) => ({ path, data: v.data.split(',')[1] }));
       const note = describe(server.content, content);
       const d = await guard(() => call('/api/publish', { content, photos: send, version: stale ? undefined : server.version, note }));
@@ -252,7 +259,7 @@ export default function App() {
   };
 
   const item = list && sel != null ? items[sel] : null;
-  const fields = tab === 'settings' ? FIELDS.settings : item ? FIELDS[tab] : null;
+  const fields = tab === 'settings' ? CONTACT_FIELDS : item ? FIELDS[tab] : null;
   const values = tab === 'settings' ? content.settings : item;
   const pubLabel = { sending: 'Saving…', building: 'Updating the website…', live: 'Live on the website ✓' }[pub.phase];
 
@@ -310,6 +317,11 @@ export default function App() {
           ) : (
             <div className="pane">
               <div className="pane__head"><h2>{TABS.find(t => t[0] === tab)[1]} <small>{items.length} of up to {COUNTS[list][1]}</small></h2><button className="btn btn--main" onClick={add}>+ Add</button></div>
+              {tab === 'award' && (
+                <div className="pane__headfields">
+                  {HEAD_FIELDS.map(f => <Field key={f[0]} f={f} value={content.settings[f[0]]} devs={devs} onChange={v => edit(n => { n.settings[f[0]] = v; })} />)}
+                  <p className="hint">The first item with a film plays in the tall frame; the others turn in the viewer beside it.</p>
+                </div>)}
               <p className="hint">Order here is the order on the website. Use the arrows to move an item.</p>
               <ul className="items">
                 {items.map((x, i) => (

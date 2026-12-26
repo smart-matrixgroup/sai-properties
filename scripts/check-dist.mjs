@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import { SITE_URL } from '../site-url.mjs';
 
 const html = fs.readFileSync('dist/index.html', 'utf8');
-const content = ['projects', 'updates', 'services'].flatMap(f => JSON.parse(fs.readFileSync(`content/${f}.json`, 'utf8')).map(x => x.image));
+const content = ['projects', 'updates', 'services', 'awards'].flatMap(f => JSON.parse(fs.readFileSync(`content/${f}.json`, 'utf8')).flatMap(x => [x.image, x.video].filter(Boolean)));
 const script = fs.readdirSync('dist/assets').filter(f => f.endsWith('.js')).map(f => fs.readFileSync(`dist/assets/${f}`, 'utf8')).join('\n');
 const refs = new Set([...content,
   ...[...html.matchAll(/(?:src|href|poster|srcset|srcSet|data-src|content)="((?:\.\/)?assets\/[^"?#\s]+)/g)].map(m => m[1]),

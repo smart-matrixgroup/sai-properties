@@ -5,6 +5,7 @@ import settingsJson from '../content/settings.json';
 import projectsJson from '../content/projects.json';
 import servicesJson from '../content/services.json';
 import updatesJson from '../content/updates.json';
+import awardsJson from '../content/awards.json';
 
 export const previewMode = typeof window !== 'undefined' && new URLSearchParams(location.search).has('sm-preview');
 
@@ -22,6 +23,7 @@ export const settings = draft ? draft.settings : settingsJson;
 export const projects = draft ? draft.projects : projectsJson;
 export const services = draft ? draft.services : servicesJson;
 export const updates = draft ? draft.updates : updatesJson;
+export const awards = draft && Array.isArray(draft.awards) && draft.awards.length ? draft.awards : awardsJson;
 
 // the preview script reads which document each card shows from here
-if (previewMode) window.__smContent = { settings, projects, services, updates };
+if (previewMode) window.__smContent = { settings, projects, services, updates, awards };

@@ -8,8 +8,8 @@ export default function Projects() {
       </svg>
       {" "}
       <div className="pbg" id="pBg" aria-hidden="true">
-        <img alt="Project background" />
-        <img alt="Project background" />
+        <img alt="" />
+        <img alt="" />
       </div>
       {" "}
       <div className="wrap proj__head proj__head--c">

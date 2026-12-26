@@ -1,36 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
-    <loc>__SITE__</loc>
-    <lastmod>2026-12-25</lastmod>
-    <image:image><image:loc>__SITE__assets/img/florence-1.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/u2.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/p-venice.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/p-riviera.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/p-creek.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/p-reve.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/p-mina.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/p-royalbay.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/partners/shahrukhz.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/partners/bayz101.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/partners/diamondz.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/partners/oceanz.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/partners/fashionz.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/partners/sparklz.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/partners/v1ter.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/partners/1wood.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/partners/sky-level-1.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/partners/ra1n.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/partners/lum1nar.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/partners/ir1dian.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/cms/zoya-mirari-lagoon-1200.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/cms/zoya-elinor-1200.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/cms/zoya-calisi-1200.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/cms/zoya-siana-1200.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/cms/zoya-nuve-1200.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/cms/zoya-elanora-1200.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/cms/zoya-izel-1200.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/cms/zoya-miorah-1200.webp</image:loc></image:image>
-    <image:image><image:loc>__SITE__assets/img/cms/zoya-pristine-1200.webp</image:loc></image:image>
-  </url>
+<!-- written again at every build by scripts/prerender.mjs, with every photo the content uses -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>__SITE__</loc></url>
 </urlset>

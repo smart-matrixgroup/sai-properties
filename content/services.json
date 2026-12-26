@@ -1,7 +1,7 @@
 [
   {
     "_id": "service-residential-sales",
-    "alt": "Residential Sales",
+    "alt": "Residential Sales in Dubai by SAI Properties FZ-LLC, real estate agency",
     "badge": "Most Popular",
     "category": "Buy and sell",
     "description": "Find your dream home from our curated collection of villas, apartments, and townhouses across prime Dubai locations.",
@@ -11,7 +11,7 @@
   },
   {
     "_id": "service-commercial-properties",
-    "alt": "Commercial Properties",
+    "alt": "Commercial Properties in Dubai by SAI Properties FZ-LLC, real estate agency",
     "badge": "",
     "category": "Offices and retail",
     "description": "Office spaces, retail units, and commercial plots strategically located to power your business growth in UAE.",
@@ -21,7 +21,7 @@
   },
   {
     "_id": "service-property-investment",
-    "alt": "Property Investment",
+    "alt": "Property Investment in Dubai by SAI Properties FZ-LLC, real estate agency",
     "badge": "High ROI",
     "category": "Returns",
     "description": "Maximise your ROI with our expert investment advisory, from off-plan projects to ready properties with high yield.",
@@ -31,7 +31,7 @@
   },
   {
     "_id": "service-property-management",
-    "alt": "Property Management",
+    "alt": "Property Management in Dubai by SAI Properties FZ-LLC, real estate agency",
     "badge": "",
     "category": "After you buy",
     "description": "End-to-end property management including tenant sourcing, maintenance coordination, and rental income handling.",
@@ -41,7 +41,7 @@
   },
   {
     "_id": "service-buyer-seller-advisory",
-    "alt": "Buyer & Seller Advisory",
+    "alt": "Buyer & Seller Advisory in Dubai by SAI Properties FZ-LLC, real estate agency",
     "badge": "",
     "category": "Guidance",
     "description": "Personalised guidance throughout your property journey, from valuation and listing to negotiations and closing.",
@@ -51,7 +51,7 @@
   },
   {
     "_id": "service-legal-documentation",
-    "alt": "Legal & Documentation",
+    "alt": "Legal & Documentation in Dubai by SAI Properties FZ-LLC, real estate agency",
     "badge": "",
     "category": "Paperwork",
     "description": "Seamless handling of all property documentation, title deed transfers, and RERA compliance for a stress-free transaction.",

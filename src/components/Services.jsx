@@ -1,4 +1,4 @@
-import { services, site } from '../data.js';
+import { services, site, countWord } from '../data.js';
 
 export default function Services() {
   return (
@@ -12,7 +12,7 @@ export default function Services() {
           <div>
             <p className="kicker reveal">What we offer</p>
             <h2 id="services-h" className="h-big split-words">
-              {"Six ways we help you "}
+              {`${countWord(services.length)} ways we help you `}
               <em>own in the UAE.</em>
             </h2>
           </div>
@@ -77,7 +77,7 @@ export default function Services() {
             {" "}
             <span className="ocount" aria-hidden="true">
               <b id="oNum">01</b>
-              {" / 06"}
+              {` / ${String(services.length).padStart(2, "0")}`}
             </span>
           </div>
         </div>

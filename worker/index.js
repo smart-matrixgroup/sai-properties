@@ -12,7 +12,7 @@
 //   AUTH            KV store (free): passwords changed in the admin (user:<email>) and recent failed sign-ins (fail:<email>)
 import { validate, FIELDS, PHOTO_PATH, priceLabel } from '../src/content-rules.js';
 
-const FILES = ['settings', 'projects', 'updates', 'services'];
+const FILES = ['settings', 'projects', 'updates', 'services', 'awards'];
 const HOURS = 12, MAX_PHOTO = 3 * 1024 * 1024;
 const MAX_TRIES = 8, LOCK_MIN = 15; // wrong passwords before an email is locked, and for how long
 
@@ -76,9 +76,13 @@ function github(env) {
   };
 }
 
-async function readContent(gh, ref) {
+// a version saved before a file existed (awards came later) takes that file from the fallback content
+async function readContent(gh, ref, fallback) {
   const out = {};
-  for (const f of FILES) out[f] = JSON.parse(await gh.file(`content/${f}.json`, ref));
+  for (const f of FILES) {
+    try { out[f] = JSON.parse(await gh.file(`content/${f}.json`, ref)); }
+    catch (e) { if (fallback && fallback[f]) out[f] = fallback[f]; else throw e; }
+  }
   return out;
 }
 
@@ -87,7 +91,7 @@ function clean(c) {
   const pick = (type, o) => {
     const x = { _id: String(o._id || '') };
     for (const [k] of FIELDS[type]) if (o[k] !== undefined && o[k] !== null && o[k] !== '') x[k] = typeof o[k] === 'string' ? o[k].trim() : o[k];
-    if (type !== 'settings') { x.alt = String(o.alt || x.name || x.project || x.title || '').slice(0, 90); x.focus = /^\d{1,3}% \d{1,3}%$/.test(o.focus || '') ? o.focus : ''; }
+    if (type !== 'settings') { x.alt = String(o.alt || x.name || x.project || x.title || x.caption || '').trim().slice(0, 125); x.focus = /^\d{1,3}% \d{1,3}%$/.test(o.focus || '') ? o.focus : ''; }
     return x;
   };
   // keys in a fixed (alphabetical) order, like the files already in the repository: small, readable history
@@ -95,7 +99,8 @@ function clean(c) {
   const projects = c.projects.map(p => { const x = pick('project', p); return { ...sorted({ ...x, area: x.area || '' }), priceLabel: priceLabel(x.priceFrom || 0) }; });
   const updates = c.updates.map(u => { const x = pick('update', u); if (!Number.isFinite(u.progress)) delete x.progress; return sorted(x); });
   const services = c.services.map(s => sorted({ ...pick('service', s), badge: s.badge || '' }));
-  return { settings: sorted(pick('settings', c.settings)), projects, updates, services };
+  const awards = (c.awards || []).map(a => sorted(pick('award', a)));
+  return { settings: sorted(pick('settings', c.settings)), projects, updates, services, awards };
 }
 
 // one commit: the four content files, new photos, photos no longer used removed
@@ -104,7 +109,7 @@ async function commit(env, gh, content, photos, message, user, baseVersion) {
   if (baseVersion && last && last.sha !== baseVersion) throw new Fail(409, 'Someone published other changes while you were editing. Reload to see them; your changes stay saved in this browser.');
   const head = await gh.head();
   const tree = await gh.tree(head);
-  const used = new Set([...content.projects, ...content.updates, ...content.services].map(x => x.image));
+  const used = new Set([...content.projects, ...content.updates, ...content.services, ...content.awards].map(x => x.image));
   const entries = FILES.map(f => ({ path: `content/${f}.json`, mode: '100644', type: 'blob', content: JSON.stringify(content[f], null, 2) + '\n' }));
   for (const p of photos) {
     if (!PHOTO_PATH.test(p.path) || !used.has(p.path)) continue;
@@ -178,7 +183,7 @@ async function route(req, env, path) {
   }
   if (path === '/api/restore' && req.method === 'POST') {
     if (!/^[0-9a-f]{40}$/.test(body.sha || '')) throw new Fail(400, 'Pick a version from the list.');
-    const old = await readContent(gh, body.sha);
+    const old = await readContent(gh, body.sha, await readContent(gh, env.BRANCH));
     const oldTree = await gh.tree(body.sha);
     const photos = oldTree.entries.filter(e => e.path.startsWith('public/assets/img/cms/')).map(e => ({ path: e.path.slice(7), sha: e.sha }));
     const content = clean(old);

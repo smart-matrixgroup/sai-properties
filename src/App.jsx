@@ -12,6 +12,7 @@ import Hero from './components/Hero.jsx';
 import WhyChoose from './components/WhyChoose.jsx';
 import Block1 from './components/Block1.jsx';
 import About from './components/About.jsx';
+import Awards from './components/Awards.jsx';
 import WhereWeWork from './components/WhereWeWork.jsx';
 import Services from './components/Services.jsx';
 import Projects from './components/Projects.jsx';
@@ -50,6 +51,7 @@ export default function App() {
         <WhyChoose />
         <Block1 />
         <About />
+        <Awards />
         <WhereWeWork />
         <Services />
         <Projects />

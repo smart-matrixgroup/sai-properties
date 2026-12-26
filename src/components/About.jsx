@@ -34,7 +34,7 @@ export default function About() {
             <p className="muted reveal">From finding your first home to building a diversified real estate portfolio, we provide comprehensive services tailored to every stage of your property journey.</p>
             {" "}
             <div className="director reveal">
-              <img src="assets/img/vaikunthan.webp" alt="K. Vaikunthan" width="900" height="495" loading="lazy" />
+              <img src="assets/img/vaikunthan.webp" alt="K. Vaikunthan, Director of SAI Properties FZ-LLC, real estate agent in Dubai" width="900" height="495" loading="lazy" />
               {" "}
               <div className="director__txt">
                 <p className="director__name">K. Vaikunthan</p>
@@ -114,7 +114,7 @@ export default function About() {
             </figure>
             {" "}
             <figure className="mo mo--img">
-              <img src="assets/img/u3.webp" alt="Bright living room in a Dubai home" loading="lazy" />
+              <img src="assets/img/u3.webp" alt="Bright living and dining room in a family home in Dubai" loading="lazy" />
             </figure>
             {" "}
             <div className="mo mo--card">

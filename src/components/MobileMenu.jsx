@@ -12,20 +12,24 @@ export default function MobileMenu() {
           <i>02</i>
           About
         </a>
-        <a href="#services">
+        <a href="#awards">
           <i>03</i>
+          Awards
+        </a>
+        <a href="#services">
+          <i>04</i>
           Services
         </a>
         <a href="#projects">
-          <i>04</i>
+          <i>05</i>
           Projects
         </a>
         <a href="#updates">
-          <i>05</i>
+          <i>06</i>
           Updates
         </a>
         <a href="#contact">
-          <i>06</i>
+          <i>07</i>
           Contact
         </a>
       </nav>

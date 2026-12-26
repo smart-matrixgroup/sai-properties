@@ -64,7 +64,7 @@ export default function SiteHeader() {
                   </div>
                   {" "}
                   <a className="mcard" href="#florence">
-                    <img src="assets/img/florence-park.webp" alt="Azizi Florence, project photograph" loading="lazy" />
+                    <img src="assets/img/florence-park.webp" alt="Azizi Florence park and townhouses in Sharjah" loading="lazy" />
                     <b>Azizi Florence</b>
                     {" "}
                     <span>
@@ -75,7 +75,7 @@ export default function SiteHeader() {
                   </a>
                   {" "}
                   <a className="mcard" href="#projects">
-                    <img src="assets/img/u2.webp" alt="Burj Azizi, project photograph" loading="lazy" />
+                    <img src="assets/img/u2.webp" alt="Burj Azizi tower on Sheikh Zayed Road, Dubai" loading="lazy" />
                     <b>Burj Azizi</b>
                     {" "}
                     <span>
@@ -86,7 +86,7 @@ export default function SiteHeader() {
                   </a>
                   {" "}
                   <a className="mcard" href="#projects">
-                    <img src="assets/img/partners/shahrukhz.webp" alt="Shahrukhz by Danube, project photograph" loading="lazy" />
+                    <img src="assets/img/partners/shahrukhz.webp" alt="Shahrukhz Residences by Danube in Dubai Maritime City" loading="lazy" />
                     <b>Shahrukhz by Danube</b>
                     {" "}
                     <span>
@@ -97,7 +97,7 @@ export default function SiteHeader() {
                   </a>
                   {" "}
                   <a className="mcard" href="#projects">
-                    <img src="assets/img/partners/sky-level-1.webp" alt="Sky Level 1 by Object 1, project photograph" loading="lazy" />
+                    <img src="assets/img/partners/sky-level-1.webp" alt="Sky Level 1 by Object 1 in Jumeirah Village Circle, Dubai" loading="lazy" />
                     <b>Sky Level 1 by Object 1</b>
                     {" "}
                     <span>
@@ -108,7 +108,7 @@ export default function SiteHeader() {
                   </a>
                   {" "}
                   <a className="mcard" href="#projects">
-                    <img src="assets/img/partners/elinor.webp" alt="Elinor by Zoya, project photograph" loading="lazy" />
+                    <img src="assets/img/partners/elinor.webp" alt="Elinor by Zoya, furnished apartments in Dubai South" loading="lazy" />
                     <b>Elinor by Zoya</b>
                     {" "}
                     <span>

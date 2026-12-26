@@ -9,6 +9,9 @@ function target(el) {
   const at = (sel) => el.closest(sel);
   let x;
   if ((x = at('.rc[data-i]'))) return { kind: 'project', index: +x.dataset.i };
+  if ((x = at('.aw__th[data-i], .aw__film[data-i]'))) return { kind: 'award', index: +x.dataset.i };
+  if (at('#awStage')) { const on = document.querySelector('.aw__th[aria-pressed="true"]'); return { kind: 'award', index: on ? +on.dataset.i : 0 }; }
+  if (at('#awards .head-split')) return { kind: 'award', index: null };
   if ((x = at('.ocard[data-i]'))) return { kind: 'service', index: +x.dataset.i };
   if (at('#offerCopy')) { const n = document.getElementById('oNum'); return { kind: 'service', index: (+n?.textContent || 1) - 1 }; }
   if ((x = at('.cu__row[data-i]'))) return { kind: 'update', index: +x.dataset.i };
@@ -29,13 +32,14 @@ style.textContent = `.sm-hover{outline:2px solid #2f7bf6!important;outline-offse
 .sm-tip{position:fixed;z-index:2147483000;pointer-events:none;background:#2f7bf6;color:#fff;font:600 12px/1 system-ui,sans-serif;padding:6px 9px;border-radius:7px;box-shadow:0 6px 18px rgba(12,26,54,.35);transform:translate(-50%,-130%);white-space:nowrap;display:none}`;
 document.head.append(style);
 const tip = document.createElement('div'); tip.className = 'sm-tip'; document.body.append(tip);
-const LABEL = { project: 'Edit project', service: 'Edit service', update: 'Edit update', settings: 'Edit contact details' };
+const LABEL = { award: 'Edit awards', project: 'Edit project', service: 'Edit service', update: 'Edit update', settings: 'Edit contact details' };
 
 let hovered = null;
 const box = (el, t) => {
   if (t.kind === 'project') return el.closest('.rc');
   if (t.kind === 'service') return el.closest('.ocard, #offerCopy');
   if (t.kind === 'update') return el.closest('.cu__row, .cu__glass');
+  if (t.kind === 'award') return el.closest('.aw__th, .aw__film, .aw__stage, .head-split');
   return el.closest('a, p, li, span, h3, b') || el;
 };
 document.addEventListener('mouseover', e => {
@@ -61,6 +65,7 @@ document.addEventListener('click', e => {
 // the admin panel says which item is open; the page scrolls it into view
 // the open project card turns to the front of the ring (also after each preview reload)
 function focusItem(kind, index) {
+  if (kind === 'award' && index != null && window.__awShow) window.__awShow(index);
   if (kind !== 'project' || index == null) { delete document.body.dataset.smHold; return; }
   document.body.dataset.smHold = '1'; // the cards stop turning on their own while one is open
   const dot = $$('#pDots button')[index]; // one dot per project, in the same order
@@ -70,7 +75,7 @@ addEventListener('message', e => {
   if (e.origin !== location.origin || !e.data) return;
   if (e.data.sm === 'focus') return focusItem(e.data.kind, e.data.index);
   if (e.data.sm !== 'show') return;
-  const sel = { project: '#projects', service: '#services', update: '#updates', settings: '#contact' }[e.data.kind];
+  const sel = { award: '#awards', project: '#projects', service: '#services', update: '#updates', settings: '#contact' }[e.data.kind];
   const el = sel && document.querySelector(sel);
   // on a phone the project cards sit below the heading: bring the cards themselves to the middle
   const ring = e.data.kind === 'project' && innerWidth < 700 && document.getElementById('cflow');
