@@ -44,8 +44,8 @@ export default function Awards() {
           {first && (
             <div className="aw__view">
               <div className="aw__stage" id="awStage">
-                <img className="aw__blur" id="awBlur" src={first.image} alt="" aria-hidden="true" />
-                <img className="aw__main" id="awMain" src={first.image} alt={first.alt || first.caption} style={pos(first)} />
+                <img className="aw__blur" id="awBlur" src={first.image} width="1200" height="800" alt="" aria-hidden="true" />
+                <img className="aw__main" id="awMain" src={first.image} width="1200" height="800" alt={first.alt || first.caption} style={pos(first)} />
                 <button className="aw__open" type="button" id="awOpen" aria-label="Open larger">
                   <svg aria-hidden="true"><use href="#i-expand" /></svg>
                 </button>
@@ -64,7 +64,7 @@ export default function Awards() {
                 {rest.map((a, k) => (
                   <button key={a._id || k} className="aw__th" type="button" data-i={awards.indexOf(a)} data-k={k} aria-pressed={k === 0 ? 'true' : 'false'}
                     data-src={a.image} data-cap={a.caption} data-alt={a.alt || a.caption} data-focus={a.focus || ''} data-video={a.video || ''} aria-label={`Show ${a.caption}`}>
-                    <img src={a.image} alt={a.alt || a.caption} loading="lazy" style={pos(a)} />
+                    <img src={a.image} width="240" height="300" alt={a.alt || a.caption} loading="lazy" style={pos(a)} />
                     {a.video && <span className="aw__pl" aria-hidden="true"><svg><use href="#i-play" /></svg></span>}
                   </button>
                 ))}

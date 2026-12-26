@@ -51,7 +51,7 @@ export default function WhereWeWork() {
           </a>
           {" "}
           <a className="xp__p" href="#projects" data-i="1">
-            <img src="assets/img/u2.webp" alt="Sheikh Zayed Road towers at night" loading="lazy" />
+            <img src="assets/img/u2.webp" srcSet="assets/img/u2-720.webp 720w, assets/img/u2.webp 1067w" sizes="(max-width: 900px) 92vw, 40vw" alt="Sheikh Zayed Road towers at night" loading="lazy" />
             {" "}
             <span className="xp__tab">Sheikh Zayed Road</span>
             {" "}

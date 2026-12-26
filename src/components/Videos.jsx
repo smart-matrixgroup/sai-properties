@@ -19,14 +19,14 @@ export default function Videos() {
         </div>
         {" "}
         <div className="devtabs" id="vDev" role="group" aria-label="Choose a developer">
-          <button type="button" aria-pressed="true" data-v="Azizi" data-yt="_Zob0a89-Ew" data-t="Azizi Venice video tour" data-im="https://img.youtube.com/vi/_Zob0a89-Ew/maxresdefault.jpg">Azizi</button>
+          <button type="button" aria-pressed="true" data-v="Azizi" data-yt="_Zob0a89-Ew" data-t="Azizi Venice video tour" data-im="assets/img/partners/yt_Zob0a89-Ew.webp">Azizi</button>
           <button type="button" aria-pressed="false" data-v="Danube" data-yt="R8FwSQkBTxk" data-t="Shahrukhz Residences by Danube" data-im="assets/img/partners/shahrukhz-campaign.webp">Danube</button>
           <button type="button" aria-pressed="false" data-v="Object 1" data-yt="47__zbKw3cU" data-t="1WOOD by Object 1" data-im="assets/img/partners/yt47__zbKw3cU.webp">Object 1</button>
         </div>
         {" "}
         <div className="vgrid">
           <div className="vmain" id="vmain">
-            <img src="https://img.youtube.com/vi/_Zob0a89-Ew/maxresdefault.jpg" alt="Azizi Venice, Dubai: video tour" width="1280" height="720" />
+            <img src="assets/img/partners/yt_Zob0a89-Ew.webp" alt="Azizi Venice, Dubai: video tour" width="960" height="540" />
             {" "}
             <button className="vplay" id="vPlay" aria-label="Play the Azizi Venice video tour">
               <svg>

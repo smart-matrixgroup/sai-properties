@@ -52,7 +52,7 @@ export default function Block1() {
           </button>
           {" "}
           <button className="dv rv" type="button" data-dev="Danube">
-            <img src="assets/img/partners/shahrukhz.webp" alt="Shahrukhz Residences tower beside the sea in Dubai Maritime City" loading="lazy" />
+            <img src="assets/img/partners/shahrukhz.webp" srcSet="assets/img/partners/shahrukhz-800.webp 800w, assets/img/partners/shahrukhz.webp 1300w" sizes="(max-width: 900px) 100vw, 60vw" alt="Shahrukhz Residences tower beside the sea in Dubai Maritime City" loading="lazy" />
             {" "}
             <span className="dv__in">
               <b className="dv__n">
@@ -123,7 +123,7 @@ export default function Block1() {
           </button>
           {" "}
           <button className="dv rv" type="button" data-dev="Zoya">
-            <img src="assets/img/partners/elinor.webp" alt="Elinor by Zoya in Dubai South at sunset" loading="lazy" />
+            <img src="assets/img/partners/elinor.webp" srcSet="assets/img/partners/elinor-800.webp 800w, assets/img/partners/elinor.webp 1429w" sizes="(max-width: 900px) 100vw, 60vw" alt="Elinor by Zoya in Dubai South at sunset" loading="lazy" />
             {" "}
             <span className="dv__in">
               <b className="dv__n">

@@ -666,16 +666,17 @@ addEventListener('keydown', e => { if (e.key === 'Escape') { closeMenu(); closeL
 const navIn = $('.mast .nav__in'), navL = $('.nav__links--l'), navR = $('.mast .nav__r'), navB = $('.mast .nav__logo');
 function fitNav() {
   if (!navIn || !navL || !navR || !navB) return;
-  mast.classList.remove('is-tight');
-  if (innerWidth <= 1180) return;
+  if (innerWidth <= 1180) { mast.classList.remove('is-tight'); return; }
+  /* measure with the menus showing; only un-hide them first if they are hidden now */
+  if (mast.classList.contains('is-tight')) mast.classList.remove('is-tight');
   const cs = getComputedStyle(navIn), gap = parseFloat(cs.columnGap) || 0;
   const need = 2 * Math.max(navL.scrollWidth, navR.scrollWidth) + navB.offsetWidth + 2 * gap + parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight);
   mast.classList.toggle('is-tight', need > navIn.clientWidth);
 }
-let fitRaf = 0;
-addEventListener('resize', () => { cancelAnimationFrame(fitRaf); fitRaf = requestAnimationFrame(fitNav); });
-fitNav();
-document.fonts && document.fonts.ready.then(fitNav);
+/* measured from a ResizeObserver, which runs after layout, so the first paint is not held up by a forced reflow */
+if (navIn && 'ResizeObserver' in window) new ResizeObserver(() => fitNav()).observe(navIn);
+else { addEventListener('resize', fitNav); fitNav(); }
+document.fonts && document.fonts.ready.then(() => requestAnimationFrame(fitNav));
 const secIO = new IntersectionObserver(es => es.forEach(en => {
   if (!en.isIntersecting) return;
   const map = { start: 'about', where: 'about', florence: 'projects', videos: 'updates' };

@@ -9,7 +9,7 @@ export default function Florence() {
           <path d="M0,480C260,430 480,380 700,410C920,440 1120,330 1440,290L1440,360C1160,380 960,500 720,500C480,500 280,470 0,540Z" fill="url(#rbB)" />
         </g>
         <g className="ribbon__b">
-          <image href="assets/img/rb-glow-blue.png" x="-40" y="0" width="1520" height="600" preserveAspectRatio="none" />
+          <image href="assets/img/rb-glow-blue.webp" x="-40" y="0" width="1520" height="600" preserveAspectRatio="none" />
           <path d="M0,430C240,360 420,300 640,340C860,380 1020,250 1440,170" fill="none" stroke="url(#rbL)" strokeWidth="1.4" />
           <path d="M0,525C300,475 560,425 820,452C1060,478 1240,402 1440,362" fill="none" stroke="url(#rbG)" strokeWidth="1.6" />
         </g>
@@ -21,7 +21,7 @@ export default function Florence() {
           <path d="M0,480C260,430 480,380 700,410C920,440 1120,330 1440,290L1440,360C1160,380 960,500 720,500C480,500 280,470 0,540Z" fill="url(#rbB)" />
         </g>
         <g className="ribbon__b">
-          <image href="assets/img/rb-glow-blue.png" x="-40" y="0" width="1520" height="600" preserveAspectRatio="none" />
+          <image href="assets/img/rb-glow-blue.webp" x="-40" y="0" width="1520" height="600" preserveAspectRatio="none" />
           <path d="M0,430C240,360 420,300 640,340C860,380 1020,250 1440,170" fill="none" stroke="url(#rbL)" strokeWidth="1.4" />
           <path d="M0,525C300,475 560,425 820,452C1060,478 1240,402 1440,362" fill="none" stroke="url(#rbG)" strokeWidth="1.6" />
         </g>
@@ -64,7 +64,7 @@ export default function Florence() {
                 <img src="assets/img/florence-3.webp" alt="Aerial view of the Azizi Florence masterplan" loading="lazy" className="is-on" />
                 <img src="assets/img/fl-m-comm.webp" alt="Azizi Florence community" aria-hidden="true" loading="lazy" />
                 <img src="assets/img/fl-m-park.webp" alt="Central park at Azizi Florence" aria-hidden="true" loading="lazy" />
-                <img src="assets/img/florence-park.webp" alt="Park at Azizi Florence" aria-hidden="true" loading="lazy" />
+                <img src="assets/img/florence-park.webp" srcSet="assets/img/florence-park-800.webp 800w, assets/img/florence-park.webp 1600w" sizes="(max-width: 900px) 60vw, 30vw" alt="Park at Azizi Florence" aria-hidden="true" loading="lazy" />
                 <span>Masterplan</span>
               </button>
             </div>

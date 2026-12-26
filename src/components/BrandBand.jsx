@@ -67,7 +67,7 @@ export default function BrandBand() {
           </div>
           {" "}
           <figure className="bb__img reveal-clip">
-            <img src="assets/img/dubai-poster.jpg" alt="Poster of Dubai landmarks rising out of a map: Burj Al Arab, Museum of the Future, Dubai Creek and the desert" loading="lazy" />
+            <img src="assets/img/dubai-poster.jpg" width="736" height="981" alt="Poster of Dubai landmarks rising out of a map: Burj Al Arab, Museum of the Future, Dubai Creek and the desert" loading="lazy" />
           </figure>
         </div>
       </div>
