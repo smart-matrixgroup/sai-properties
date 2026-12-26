@@ -18,7 +18,7 @@ export default function SiteHeader() {
             </span>
           </a>
           {" "}
-          <nav className="nav__links" aria-label="Main">
+          <nav className="nav__links nav__links--l" aria-label="Main">
             <a href="#home">
               <svg className="ni" aria-hidden="true">
                 <use href="#i-home" />
@@ -120,7 +120,10 @@ export default function SiteHeader() {
                 </div>
               </div>
             </div>
-            {" "}
+          </nav>
+          {" "}
+          <div className="nav__r">
+          <nav className="nav__links nav__links--r" aria-label="More">
             <a href="#updates">
               <svg className="ni" aria-hidden="true">
                 <use href="#p-updates" />
@@ -154,6 +157,7 @@ export default function SiteHeader() {
               <span />
               <span />
             </button>
+          </div>
           </div>
         </div>
       </div>

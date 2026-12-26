@@ -2950,3 +2950,34 @@ a.director__pf{font-size:13px!important;min-height:38px}
 .director__txt a.director__aw:hover{filter:brightness(1.08)}
 .director__aw svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 @media (max-width:640px){.director__txt a.director__aw{min-height:42px}}
+/* ===== header: three tracks, so the centre name never runs into the menus ===== */
+.nav__r{display:flex;align-items:center;height:100%;min-width:0}
+@media (min-width:1181px){
+  .mast .nav .nav__in{display:grid!important;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);grid-template-areas:"l b r";align-items:center;column-gap:clamp(24px,2.6vw,52px)!important}
+  .mast .nav .nav__logo{grid-area:b;position:static!important;left:auto;top:auto;transform:none!important}
+  .mast .nav .nav__links--l{grid-area:l;justify-self:start}
+  .mast .nav .nav__r{grid-area:r;justify-self:end;gap:clamp(22px,2.2vw,48px)}
+  .mast .nav .nav__links{flex:0 1 auto!important;min-width:0;gap:clamp(22px,2.2vw,48px)!important}
+  .mast .nav .nav__has{margin-right:0!important}
+  .mast .nav .nav__actions{margin-left:0!important}
+}
+/* narrower desktops: words only, a smaller name and button */
+@media (min-width:1181px) and (max-width:1599px){
+  .mast .nav .nav__links>a .ni,.mast .nav .nav__has>a .ni,.mast .nav .nav__cta .ni{display:none!important}
+  .mast .nav .nav__links{gap:clamp(18px,1.7vw,26px)!important}
+  .mast .nav .nav__r{gap:clamp(18px,1.7vw,26px)}
+  .mast .nav .nav__links>a,.mast .nav .nav__has>a{font-size:19px!important}
+  .mast .nav .nav__logo{gap:12px}
+  .mast .nav .nav__logo svg{width:54px!important;height:54px!important}
+  .mast .nav .nav__logo b{font-size:23px!important;letter-spacing:.1em!important}
+  .mast .nav .nav__logo small{margin-top:6px;font-size:15px!important}
+  .mast .nav .nav__actions .nav__cta{padding:0 18px!important;font-size:18px!important}
+}
+@media (max-width:1180px){
+  .mast .nav .nav__r{margin-left:auto}
+}
+@media (min-width:1181px){
+  .mast.is-tight .nav .nav__links{display:none!important}
+  .mast.is-tight .nav .nav__toggle{display:block!important}
+  .mast.is-tight .nav .nav__actions{gap:22px}
+}

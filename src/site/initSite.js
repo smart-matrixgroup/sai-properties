@@ -662,6 +662,20 @@ toggle.addEventListener('click', () => {
   menu.setAttribute('aria-hidden', !open);
 });
 addEventListener('keydown', e => { if (e.key === 'Escape') { closeMenu(); closeLb(); } });
+/* if the menus and the centre name cannot sit side by side (narrow window, zoom, large text, fonts still loading), use the menu button */
+const navIn = $('.mast .nav__in'), navL = $('.nav__links--l'), navR = $('.mast .nav__r'), navB = $('.mast .nav__logo');
+function fitNav() {
+  if (!navIn || !navL || !navR || !navB) return;
+  mast.classList.remove('is-tight');
+  if (innerWidth <= 1180) return;
+  const cs = getComputedStyle(navIn), gap = parseFloat(cs.columnGap) || 0;
+  const need = 2 * Math.max(navL.scrollWidth, navR.scrollWidth) + navB.offsetWidth + 2 * gap + parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight);
+  mast.classList.toggle('is-tight', need > navIn.clientWidth);
+}
+let fitRaf = 0;
+addEventListener('resize', () => { cancelAnimationFrame(fitRaf); fitRaf = requestAnimationFrame(fitNav); });
+fitNav();
+document.fonts && document.fonts.ready.then(fitNav);
 const secIO = new IntersectionObserver(es => es.forEach(en => {
   if (!en.isIntersecting) return;
   const map = { start: 'about', where: 'about', florence: 'projects', videos: 'updates' };
