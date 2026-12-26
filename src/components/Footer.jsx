@@ -1,4 +1,4 @@
-import { site, mapsQ, services } from '../data.js';
+import { site, placeLink, services } from '../data.js';
 import Address from './Address.jsx';
 
 export default function Footer() {
@@ -83,7 +83,7 @@ export default function Footer() {
                 </svg>
               </a>
               {" "}
-              <a href={site.googleProfile || `https://maps.google.com/?q=${mapsQ}`} target="_blank" rel="noopener" aria-label="SAI Properties on Google">
+              <a href={placeLink} target="_blank" rel="noopener" aria-label="SAI Properties on Google">
                 <svg aria-hidden="true">
                   <use href="#i-pin" />
                 </svg>
@@ -170,7 +170,7 @@ export default function Footer() {
                   </a>
                 </li>)}
               <li>
-                <a href={`https://maps.google.com/?q=${mapsQ}`} target="_blank" rel="noopener">
+                <a href={placeLink} target="_blank" rel="noopener">
                   <svg className="fi" aria-hidden="true">
                     <use href="#i-pin" />
                   </svg>

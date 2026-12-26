@@ -1,4 +1,4 @@
-import { site, mapsQ, devNames, andList, area } from '../data.js';
+import { site, mapsQ, placeLink, devNames, andList, area } from '../data.js';
 import Address from './Address.jsx';
 
 export default function Contact() {
@@ -298,7 +298,7 @@ export default function Contact() {
               <Address />
             </p>
             {" "}
-            <a className="btn btn--gold" href={`https://maps.google.com/?q=${mapsQ}`} target="_blank" rel="noopener">
+            <a className="btn btn--gold" href={placeLink} target="_blank" rel="noopener">
               <svg>
                 <use href="#i-pin" />
               </svg>

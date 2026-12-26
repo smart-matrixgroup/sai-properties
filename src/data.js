@@ -10,6 +10,8 @@ export const updateCount = dev => dev === 'All' ? updates.length : updates.filte
 
 // the address as Google Maps expects it in a link (spaces become +)
 export const mapsQ = encodeURIComponent(site.mapsSearch).replace(/%20/g, '+');
+// every "find us" link opens the Google Business Profile; without one, a Google Maps search for the address
+export const placeLink = site.googleProfile || `https://maps.google.com/?q=${mapsQ}`;
 
 // figures the copy quotes, worked out from the content so they stay right when projects change
 const priced = list => list.map(p => p.priceFrom).filter(n => n > 0);

@@ -23,7 +23,10 @@ if (!m) throw new Error('prerender: the structured data block was not found');
 const data = JSON.parse(m[1]), graph = data['@graph'], node = t => graph.find(n => n['@type'] === t);
 const agent = node('RealEstateAgent'), list = node('ItemList'), base = agent.url;
 agent.telephone = site.phone; agent.email = site.email;
-agent.address = { ...agent.address, streetAddress: addressOneLine.replace(/[,\s]*Dubai\.?([,\s]*(UAE|United Arab Emirates)\.?)?\s*$/i, '') };
+// the street part of the address: without the company name line and the closing "Dubai, United Arab Emirates"
+const street = addressOneLine.replace(/^\s*SAI PROPERTIES[^,]*,\s*/i, '').replace(/[,\s-]*Dubai\.?([,\s-]*(UAE|United Arab Emirates)\.?)?\s*$/i, '');
+agent.address = { ...agent.address, streetAddress: street };
+agent.hasMap = site.googleProfile || `https://maps.google.com/?q=${encodeURIComponent(site.mapsSearch)}`;
 agent.contactPoint = { ...agent.contactPoint, telephone: site.phone, url: 'https://wa.me/' + site.whatsapp };
 // the Google profile and the award, so Google ties the website to the business listing
 agent.sameAs = [site.googleProfile, 'https://www.vaikunthan.com/'].filter(Boolean);
