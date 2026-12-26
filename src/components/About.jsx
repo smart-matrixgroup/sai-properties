@@ -41,6 +41,11 @@ export default function About() {
                 {" "}
                 <p className="director__role">Director, SAI Properties FZ-LLC</p>
                 {" "}
+                <a className="director__aw" href="#awards">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8v6a4 4 0 0 1-8 0zM8 5H4.5a3.5 3.5 0 0 0 3.6 4.6M16 5h3.5a3.5 3.5 0 0 1-3.6 4.6M12 13v4M8.5 21h7M9.5 17h5l.5 4h-6z" /></svg>
+                  Azizi award
+                </a>
+                {" "}
                 <a className="director__pf" href="https://www.vaikunthan.com/" target="_blank" rel="noopener">
                   <svg>
                     <use href="#i-globe" />

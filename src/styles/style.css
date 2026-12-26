@@ -2944,3 +2944,8 @@ a.director__pf{font-size:13px!important;min-height:38px}
 }
 @media (prefers-reduced-motion:reduce){.aw__main,.aw__th,.aw__sound{transition:none}}
 .map__g{display:flex;align-items:center;gap:8px;margin-top:14px;font-size:13.5px;font-weight:600;color:var(--gold-d);text-decoration:underline;text-underline-offset:3px}.map__g svg{width:16px;height:16px;fill:#f5b301}
+/* the director's award: a small gold badge that leads to the Awards section */
+.director__txt a.director__aw{display:inline-flex;align-items:center;gap:6px;margin:8px 8px 0 0;min-height:38px;padding:0 14px 0 11px;border-radius:99px;font:700 13px/1 "Plus Jakarta Sans",sans-serif;color:#2b1a00;background:linear-gradient(135deg,#ffe6a3,#e0a52e);white-space:nowrap;transition:filter .25s}
+.director__txt a.director__aw:hover{filter:brightness(1.08)}
+.director__aw svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:640px){.director__txt a.director__aw{min-height:42px}}
