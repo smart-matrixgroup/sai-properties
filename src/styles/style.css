@@ -2559,6 +2559,7 @@ body{--tone:#ffffff}
 /* ===== v69 contact form ===== */
 .hp{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0}
 .form button[disabled]{opacity:.65;cursor:progress}
+.form button[data-wait]{opacity:1;cursor:pointer}
 .form__status a{color:#a9dbff;text-decoration:underline;text-underline-offset:3px}
 /* ===== v90 navigation: no box and no icons. The brand stands in the middle of the picture, set in the headline's own typeface ===== */
 .mast::before{content:"";position:absolute;inset:0 0 auto;height:190px;pointer-events:none;z-index:-1;background:linear-gradient(180deg,rgba(2,12,40,.84) 0%,rgba(2,12,40,.52) 42%,rgba(2,12,40,0) 100%);transition:opacity .5s}

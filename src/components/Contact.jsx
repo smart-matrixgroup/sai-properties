@@ -264,7 +264,7 @@ export default function Contact() {
             </div>
             {" "}
             <div className="btn-row">
-              <button className="btn btn--gold magnetic" type="submit" id="sendMail">
+              <button className="btn btn--gold magnetic" type="submit" id="sendMail" disabled data-wait="">
                 <svg>
                   <use href="#i-mail" />
                 </svg>
@@ -272,7 +272,7 @@ export default function Contact() {
                 <span>Send message</span>
               </button>
               {" "}
-              <button className="btn btn--ghost" type="button" id="sendWa">
+              <button className="btn btn--ghost" type="button" id="sendWa" disabled data-wait="">
                 <svg>
                   <use href="#i-wa" />
                 </svg>

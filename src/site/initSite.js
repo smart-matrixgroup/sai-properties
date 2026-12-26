@@ -1,5 +1,6 @@
 /* SAI Properties FZ-LLC — interactions (vanilla JS; Lenis for smooth scroll) */
 import Lenis from 'lenis';
+import { MAIL_SCRIPT } from '../mail-script.js';
 import { settings as site, projects as projectsData, services as servicesData, updates as updatesData, previewMode } from '../content.js';
 import { vcard } from '../data.js';
 import { initAwards } from './awards.js';
@@ -745,26 +746,37 @@ const compose = () => {
   const g = id => $('#' + id).value.trim();
   return `Hello SAI Properties,\n\nName: ${g('f-name')}\nEmail: ${g('f-email')}${g('f-phone') ? `\nPhone: ${g('f-phone')}` : ''}${g('f-int') ? `\nInterested in: ${g('f-int')}` : ''}\n\n${g('f-msg')}`;
 };
-/* the form emails itself through Web3Forms (key from the admin panel); if that cannot go out, the visitor still gets a way to send it */
+/* the form goes to the client through the Google script, or through Web3Forms (key from the admin panel) when that fails; if neither works, the visitor still gets a way to send it */
 const sendBtn = $('#sendMail'), sendLbl = $('span', sendBtn);
+/* the buttons stay off until now, so a message sent before this script is ready cannot get lost */
+[sendBtn, $('#sendWa')].forEach(b => { b.disabled = false; b.removeAttribute('data-wait'); }); sendLbl.textContent = 'Send message';
 form.addEventListener('submit', async e => {
   e.preventDefault();
   if (sendBtn.disabled) return;
   if (!check()) { fStatus.textContent = 'Please fix the highlighted fields.'; return; }
   const g = id => $('#' + id).value.trim(), su = 'Property enquiry from ' + g('f-name');
   sendBtn.disabled = true; sendLbl.textContent = 'Sending'; fStatus.textContent = '';
-  const stop = new AbortController(), t = setTimeout(() => stop.abort(), 20000);
+  const data = { name: g('f-name'), email: g('f-email'), phone: g('f-phone') || 'Not given', interest: g('f-int') || 'Not given', message: g('f-msg'), page: location.origin + location.pathname };
   let sent = false, why = '';
-  try {
-    if ($('#f-hp').value) sent = true; /* a bot filled the hidden field: drop it quietly */
-    else if (!site.formKey) why = 'No contact form key in the admin panel.';
-    else {
-      const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', signal: stop.signal, headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ access_key: site.formKey, subject: su, from_name: 'SAI Properties website', replyto: g('f-email'), name: g('f-name'), email: g('f-email'), phone: g('f-phone') || 'Not given', interest: g('f-int') || 'Not given', message: g('f-msg'), page: location.origin + location.pathname }) });
-      const d = await r.json(); sent = r.ok && d.success === true; if (!sent) why = d.message || d.body?.message || 'Error ' + r.status;
-    }
-  } catch (x) { why = x.name === 'AbortError' ? 'No answer from Web3Forms in 20 seconds.' : 'Web3Forms could not be reached.'; }
-  clearTimeout(t); sendBtn.disabled = false; sendLbl.textContent = 'Send message';
+  /* one service: true when it says the message went out; otherwise the reason is kept in why */
+  const post = async (who, url, headers, body) => {
+    const stop = new AbortController(), t = setTimeout(() => stop.abort(), 20000);
+    try {
+      const r = await fetch(url, { method: 'POST', signal: stop.signal, headers, body: JSON.stringify(body) }), d = await r.json();
+      if (r.ok && d.success === true) return true;
+      why = d.message || d.body?.message || 'Error ' + r.status;
+    } catch (x) { why = x.name === 'AbortError' ? `No answer from ${who} in 20 seconds.` : `${who} could not be reached.`; }
+    finally { clearTimeout(t); }
+    return false;
+  };
+  if ($('#f-hp').value) sent = true; /* a bot filled the hidden field: drop it quietly */
+  else {
+    /* text/plain, because a Google script cannot answer the browser's permission check for JSON */
+    if (MAIL_SCRIPT) sent = await post('The Google script', MAIL_SCRIPT, { 'Content-Type': 'text/plain;charset=utf-8' }, data);
+    if (!sent && site.formKey) sent = await post('Web3Forms', 'https://api.web3forms.com/submit', { 'Content-Type': 'application/json', Accept: 'application/json' }, { access_key: site.formKey, subject: su, from_name: 'SAI Properties website', replyto: data.email, ...data });
+    else if (!sent && !why) why = 'No contact form key in the admin panel.';
+  }
+  sendBtn.disabled = false; sendLbl.textContent = 'Send message';
   if (sent) { form.reset(); fStatus.textContent = 'Thank you. Your message has reached us, and we will reply within 24 hours.'; return; }
   const l = document.createElement('a'); l.className = 'link'; l.target = '_blank'; l.rel = 'noopener'; l.textContent = 'Send it from your own email';
   l.href = onPhone() ? `mailto:${MAIL}?subject=${encodeURIComponent(su)}&body=${encodeURIComponent(compose())}` : gmail(su, compose());
